@@ -1,0 +1,1480 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Osho Series • राजस्थान कला एवं संस्कृति • चित्तौड़गढ़ दुर्ग विशेषांक</title>
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   शाही थीम — Royal Classical Theme (Lightweight • No Red • No Sticky)
+   ═══════════════════════════════════════════════════════════════ */
+:root{
+  --bg:#120e26;
+  --ink:#f6eedb;
+  --ink-dim:#c9bfe4;
+  --gold:#f2b632;
+  --saff:#ff9d2e;
+  --acc:#ffc94d;          /* थीम-चक्र से बदलता है */
+  --acc2:#43d9c0;         /* थीम-चक्र से बदलता है */
+  --glow:rgba(255,201,77,.34);
+  --ok:#3ecf8e;
+  --warn:#ffb020;
+  --danger:#ff7a1a;       /* लाल नहीं — गहरा केसरिया */
+  --info:#5aa9ff;
+  --line:rgba(255,201,77,.28);
+  --card:rgba(255,255,255,.045);
+  --serif:"Noto Serif Devanagari","Tiro Devanagari Hindi","Kohinoor Devanagari",Georgia,serif;
+  --sans:"Noto Sans Devanagari","Mangal","Kohinoor Devanagari",system-ui,Segoe UI,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;line-height:1.7;
+  overflow-x:hidden;
+  position:relative;
+}
+/* हल्का दानेदार (grain) टेक्सचर — स्थिर, कोई filter नहीं */
+body::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='1' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
+}
+::selection{background:var(--acc);color:#1c1440}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+/* थीम-अनुरूप स्क्रॉलबार */
+html{scrollbar-color:var(--acc) #171233;scrollbar-width:thin}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:#171233}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--acc),#b8860b);border-radius:8px;border:2px solid #171233}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#ffe08a,var(--acc))}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(12px,3vw,28px);position:relative;z-index:1}
+
+/* ── मास्टहेड : स्थिर (static) — स्क्रॉल के साथ ऊपर चला जाता है ── */
+header.mast{position:relative;padding:18px 0 8px}
+.mast-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand .logo{width:52px;height:52px;color:var(--acc);flex:none;animation:spin 40s linear infinite;transform-origin:50% 50%}
+.brand-txt b{font-family:var(--serif);font-size:1.25rem;color:var(--acc);letter-spacing:.5px;display:block;line-height:1.3}
+.brand-txt span{font-size:.86rem;color:var(--ink-dim)}
+.controls{display:flex;flex-wrap:wrap;gap:8px}
+.btn{
+  font-family:var(--sans);font-size:.86rem;font-weight:700;cursor:pointer;
+  color:#241a05;background:linear-gradient(160deg,#ffe08a,var(--acc) 55%,#d99a17);
+  border:1px solid #8a6a12;border-radius:999px;padding:8px 16px;
+  box-shadow:0 2px 10px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.55);
+  transition:box-shadow .25s,transform .15s;
+}
+.btn:hover{box-shadow:0 0 16px var(--glow),0 2px 10px rgba(0,0,0,.35)}
+.btn:active{transform:scale(.96)}
+.btn.ghost{background:rgba(255,255,255,.06);color:var(--acc);border:1px solid var(--line);box-shadow:none}
+.btn.ghost:hover{background:rgba(255,201,77,.12)}
+.issue-line{
+  margin-top:12px;text-align:center;font-family:var(--serif);
+  color:var(--ink-dim);font-size:clamp(.9rem,1.4vw,1.05rem);letter-spacing:.4px;
+}
+.padharo{
+  text-align:center;margin:10px auto 4px;max-width:980px;
+  font-family:var(--serif);font-weight:800;
+  font-size:clamp(1.5rem,3.6vw,2.7rem);line-height:1.35;
+  background:linear-gradient(100deg,#ffe9ad,var(--acc) 35%,var(--saff) 60%,#ffe9ad 90%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  text-shadow:0 0 34px rgba(255,180,60,.14);
+}
+.padharo-flank{display:flex;justify-content:center;gap:22px;margin:2px 0 6px;color:var(--acc2)}
+.padharo-flank svg{width:34px;height:34px}
+.padharo-flank .f1{animation:bob 3.4s ease-in-out infinite}
+.padharo-flank .f2{animation:bob 3.4s ease-in-out .8s infinite}
+.padharo-flank .f3{animation:bob 3.4s ease-in-out 1.6s infinite}
+nav.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:10px 0 16px}
+nav.jump a{
+  color:var(--ink);text-decoration:none;font-size:.88rem;font-weight:600;
+  border:1px solid var(--line);border-radius:999px;padding:6px 16px;
+  background:rgba(255,255,255,.04);transition:background .25s,box-shadow .25s,border-color .25s;
+}
+nav.jump a:hover{background:rgba(255,201,77,.14);border-color:var(--acc);box-shadow:0 0 12px var(--glow)}
+
+/* ── पृष्ठ-शीट (हर पत्रक अलग शाही रंग-भूमि) ── */
+.sheet{
+  position:relative;border-radius:20px;margin:26px 0;padding:clamp(16px,3vw,34px);
+  border:1px solid var(--line);
+  box-shadow:0 18px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.07);
+  overflow:hidden;scroll-margin-top:14px;
+}
+.sheet::before,.sheet::after{content:"";position:absolute;width:30px;height:30px;pointer-events:none;z-index:2}
+.sheet::before{top:10px;left:10px;border-top:2px solid var(--acc);border-left:2px solid var(--acc);border-top-left-radius:10px}
+.sheet::after{bottom:10px;right:10px;border-bottom:2px solid var(--acc);border-right:2px solid var(--acc);border-bottom-right-radius:10px}
+.sheet .aura{position:absolute;width:520px;height:520px;border-radius:50%;pointer-events:none;opacity:.5;z-index:0;
+  background:radial-gradient(circle,var(--glow) 0%,transparent 62%);animation:auraDrift 26s ease-in-out infinite alternate}
+.sheet>*{position:relative;z-index:1}
+.p1{background:linear-gradient(160deg,#1d1440,#2a1a5e 48%,#191040)}
+.p2{background:linear-gradient(160deg,#0e1c3a,#133055 50%,#0d1b38)}
+.p2 .aura{background:radial-gradient(circle,rgba(90,169,255,.22) 0%,transparent 62%);right:-140px;top:-120px}
+.p3{background:linear-gradient(160deg,#0c2a21,#123a2c 52%,#0b241d)}
+.p3 .aura{background:radial-gradient(circle,rgba(62,207,142,.2) 0%,transparent 62%);left:-150px;bottom:-140px}
+.p1 .aura{left:-140px;top:-140px}
+.invite{background:linear-gradient(160deg,#f7ecd4,#efe0bd 60%,#f3e6c8);color:#2b2150;border-color:#c9a94f}
+.invite .aura{background:radial-gradient(circle,rgba(242,182,50,.4) 0%,transparent 62%);right:-120px;top:-120px}
+
+.arch{display:block;width:100%;height:52px;color:var(--acc);margin-bottom:6px}
+.invite .arch{color:#a8842c}
+.page-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;justify-content:space-between;
+  border-bottom:1px dashed var(--line);padding-bottom:12px;margin-bottom:18px}
+.page-head h2{font-family:var(--serif);font-size:clamp(1.15rem,2.3vw,1.6rem);color:var(--acc);font-weight:800;line-height:1.5}
+.page-no{font-size:.85rem;font-weight:700;color:var(--ink-dim);border:1px solid var(--line);border-radius:999px;padding:4px 14px;background:rgba(0,0,0,.22);white-space:nowrap}
+.invite .page-no{color:#5c4d86;background:rgba(255,255,255,.5);border-color:#c9a94f}
+
+/* ── विषय-कार्ड ── */
+.topic{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:clamp(14px,2.4vw,26px);margin:20px 0;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+  transition:box-shadow .3s,border-color .3s,transform .3s;
+}
+.topic:hover{border-color:var(--acc);box-shadow:0 0 22px var(--glow),inset 0 1px 0 rgba(255,255,255,.08);transform:translateY(-2px)}
+@media (hover:none){.topic:hover{transform:none}}
+.topic h3{font-family:var(--serif);font-size:clamp(1.05rem,2vw,1.35rem);color:var(--acc);line-height:1.55;font-weight:800}
+.topic h3 .en-t{display:block;font:italic 600 .72em/1.5 Georgia,"Noto Serif",serif;color:var(--ink-dim);margin-top:2px}
+.topic h4{font-family:var(--serif);color:var(--acc2);font-size:1.02rem;margin:16px 0 6px}
+.divider-lotus{display:flex;align-items:center;gap:10px;margin:10px 0 14px;color:var(--acc)}
+.divider-lotus::before,.divider-lotus::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line))}
+.divider-lotus::after{background:linear-gradient(90deg,var(--line),transparent)}
+.divider-lotus svg{width:22px;height:22px;animation:bob 3s ease-in-out infinite}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{
+  color:var(--acc);border:1px solid;border-radius:999px;padding:5px 14px;
+  font-size:.82rem;font-weight:700;background:rgba(0,0,0,.25);line-height:1.5;
+}
+.chip.alt{color:var(--acc2)}
+.chip small{display:block;font-weight:600;color:var(--ink-dim);font-size:.92em}
+
+/* ── द्वि-स्तंभ : चित्र + पाठ (छोटी स्क्रीन पर अपने-आप एक के नीचे एक) ── */
+.duo{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+.duo .art{flex:1 1 330px;max-width:470px;min-width:280px}
+.duo .txt{flex:2 1 420px;min-width:0}
+@media (max-width:900px){.duo .art{max-width:none;flex-basis:100%}}
+
+figure.art-fig{border:1px solid var(--line);border-radius:14px;background:
+  radial-gradient(120% 90% at 50% 0%,rgba(255,201,77,.09),transparent 55%),rgba(0,0,0,.28);
+  padding:12px;overflow:hidden}
+figure.art-fig svg.scene{display:block;width:100%;height:auto}
+figcaption{font-size:.8rem;line-height:1.6;color:var(--ink-dim);margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+figcaption .hi-cap{color:var(--acc);font-weight:700;display:block}
+
+/* ── हीरो 3D (शुद्ध CSS 3D — कोई बाहरी लाइब्रेरी नहीं) ── */
+.hero3d{perspective:1100px;margin:6px 0 18px}
+.h3d{position:relative;aspect-ratio:900/560;transform-style:preserve-3d;animation:sway3d 16s ease-in-out infinite alternate}
+.h3d svg.layer{position:absolute;inset:0;width:100%;height:100%}
+.h3d .back{transform:translateZ(-34px) scale(1.05)}
+.h3d .front{transform:translateZ(28px)}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transform:translateZ(40px)}
+.hero-cap{text-align:center;font-size:.85rem;color:var(--ink-dim);margin-top:10px;line-height:1.65}
+.hero-cap .hi-cap{color:var(--acc);font-weight:700;display:block;font-size:.95rem}
+
+/* ── सूची-बिंदु : हिलते-डुलते शाही प्रतीक ── */
+ul.royal{list-style:none;margin:6px 0}
+ul.royal li{display:flex;gap:12px;align-items:flex-start;padding:9px 4px;border-bottom:1px dashed rgba(255,201,77,.14)}
+ul.royal li:last-child{border-bottom:none}
+.bul{flex:none;width:24px;height:24px;margin-top:4px;color:var(--acc);transform-origin:50% 62%;animation:bulBob 2.8s ease-in-out infinite}
+ul.royal li:nth-child(2n) .bul{color:var(--acc2);animation-name:bulSway;animation-duration:3.2s}
+ul.royal li:nth-child(3n) .bul{animation-delay:.6s}
+ul.royal li:nth-child(4n) .bul{animation-delay:1.1s}
+ul.royal li:nth-child(5n) .bul{animation-delay:1.7s}
+li .hi{font-size:clamp(.95rem,1.1vw,1.04rem);line-height:1.8}
+li .hi b.lead{color:var(--acc);font-weight:800}
+.en{display:block;font:italic 500 .84em/1.6 Georgia,"Noto Serif",serif;color:var(--ink-dim);margin-top:3px}
+.invite .en{color:#6b5f86}
+
+/* ── ज्ञान-पेटी (तथ्य / ट्रिक / अतिरिक्त) — सब हमेशा खुली ── */
+.box{border-radius:12px;padding:14px 16px;margin:14px 0;border:1px solid var(--line);border-left-width:5px;background:rgba(0,0,0,.24)}
+.box h5{font-size:.95rem;font-weight:800;margin-bottom:6px;line-height:1.6}
+.box p{font-size:.92rem;line-height:1.8}
+.box .en{font-size:.8rem}
+.box.fact{border-left-color:var(--info);background:linear-gradient(120deg,rgba(90,169,255,.09),rgba(0,0,0,.22))}
+.box.fact h5{color:var(--info)}
+.box.trick{border-left-color:var(--warn);background:linear-gradient(120deg,rgba(255,176,32,.1),rgba(0,0,0,.22))}
+.box.trick h5{color:var(--warn)}
+.box.trick p{font-weight:600}
+.box.extra{border-left-color:var(--ok);background:linear-gradient(120deg,rgba(62,207,142,.09),rgba(0,0,0,.22))}
+.box.extra h5{color:var(--ok)}
+
+/* ── काव्य-पट्ट ── */
+.quote{border-inline-start:3px double var(--acc);background:rgba(255,201,77,.06);border-radius:0 12px 12px 0;padding:12px 16px;margin:10px 0;font-family:var(--serif)}
+.quote .hi{font-size:1rem;line-height:1.9}
+.verse{text-align:center;font-family:var(--serif);font-weight:700;font-size:clamp(1rem,1.6vw,1.14rem);line-height:2.1;color:#ffe9ad;padding:10px 6px;background:
+  radial-gradient(80% 100% at 50% 50%,rgba(255,201,77,.08),transparent 70%);border-radius:12px}
+.verse .en{font-weight:500}
+.meaning{font-size:.9rem;color:var(--ink-dim);line-height:1.8;margin-top:6px}
+
+/* ── साका-कालरेखा चिप्स ── */
+.saka-row{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}
+.saka-card{flex:1 1 200px;min-width:180px;text-align:center;border:1px solid var(--line);border-radius:14px;padding:12px 10px;background:rgba(0,0,0,.26);transition:box-shadow .3s,border-color .3s}
+.saka-card:hover{border-color:var(--acc);box-shadow:0 0 16px var(--glow)}
+.saka-card b{display:block;font-family:var(--serif);color:var(--acc);font-size:1.02rem}
+.saka-card .date{display:block;font-size:1.25rem;font-weight:800;color:#ffe9ad;margin:4px 0;font-family:var(--serif)}
+.saka-card span.who{font-size:.84rem;color:var(--ink-dim)}
+.saka-card svg{width:30px;height:30px;color:var(--acc2);margin-bottom:4px;animation:bulSway 3.4s ease-in-out infinite}
+
+/* ── पृष्ठ-पाद ── */
+.page-foot{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;align-items:center;border-top:1px dashed var(--line);margin-top:22px;padding-top:12px;font-size:.82rem;color:var(--ink-dim)}
+.page-foot b{color:var(--acc)}
+.invite .page-foot{color:#6b5f86;border-color:#c9a94f}
+.invite .page-foot b{color:#8a6a12}
+
+/* ── सांस्कृतिक बेल (सजावटी पट्टी) ── */
+.band{display:block;width:100%;height:46px;color:var(--acc);margin:4px 0}
+.band .m{animation:bob 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.band .m2{animation-delay:.7s}.band .m3{animation-delay:1.4s}.band .m4{animation-delay:2.1s}.band .m5{animation-delay:2.8s}
+
+/* ── आमंत्रण खंड ── */
+.invite h2.inv-title{font-family:var(--serif);text-align:center;color:#8a5a00;font-size:clamp(1.15rem,2.4vw,1.7rem);line-height:1.6}
+.invite .sub-hi{text-align:center;font-weight:700;color:#3a2f6b;margin-top:8px;font-size:1rem;line-height:1.8}
+.invite .sub-en{text-align:center;font:italic 500 .85rem/1.7 Georgia,serif;color:#6b5f86;margin-top:4px}
+.new-style{margin:18px auto;max-width:760px;text-align:center;border:1px solid #c9a94f;border-radius:16px;padding:16px;background:rgba(255,255,255,.5)}
+.new-style b{font-family:var(--serif);font-size:1.2rem;color:#8a5a00;display:block;margin-bottom:6px}
+.new-style p{color:#3a2f6b;font-weight:600;line-height:1.9}
+.inv-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px 0}
+.inv-chips span{border:1px solid #b8912f;border-radius:999px;padding:6px 16px;font-weight:700;font-size:.88rem;color:#5c4300;background:linear-gradient(160deg,#fff6dd,#f3e2b3)}
+.subscribe-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;margin:18px 0}
+.bell{font-size:2rem;display:inline-block;animation:ring 2.6s ease-in-out infinite;transform-origin:50% 12%;text-decoration:none}
+.sub-btn{
+  position:relative;overflow:hidden;text-decoration:none;font-weight:800;letter-spacing:1px;
+  color:#241a05;background:linear-gradient(160deg,#ffe08a,#f2b632 55%,#d99a17);
+  border:1px solid #8a6a12;border-radius:999px;padding:13px 34px;font-size:1.02rem;
+  box-shadow:0 4px 18px rgba(160,110,10,.4),inset 0 1px 0 rgba(255,255,255,.6);
+  transition:box-shadow .3s,transform .15s;
+}
+.sub-btn:hover{box-shadow:0 0 26px rgba(242,182,50,.75)}
+.sub-btn:active{transform:scale(.97)}
+.sub-btn::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);
+  transform:skewX(-20deg);animation:shine 3.8s ease-in-out infinite}
+.daily{text-align:center;font-weight:800;color:#8a5a00;margin:10px 0 2px}
+.daily-en{text-align:center;font:italic 500 .82rem/1.7 Georgia,serif;color:#6b5f86}
+.read-tip{margin:16px auto;max-width:820px;border:1px dashed #b8912f;border-radius:12px;padding:12px 16px;background:rgba(255,255,255,.45);font-size:.9rem;color:#3a2f6b;line-height:1.8}
+.backup-title{text-align:center;font-family:var(--serif);font-weight:800;color:#8a5a00;margin:16px 0 10px;font-size:1.05rem}
+.link-grid{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.link-card{
+  flex:1 1 210px;max-width:330px;display:flex;align-items:center;gap:10px;text-decoration:none;
+  border:1px solid #c9a94f;border-radius:14px;padding:12px 14px;background:rgba(255,255,255,.6);
+  color:#3a2f6b;font-weight:700;font-size:.88rem;line-height:1.55;overflow-wrap:anywhere;
+  transition:box-shadow .3s,border-color .3s,transform .3s;
+}
+.link-card:hover{border-color:#8a5a00;box-shadow:0 0 16px rgba(242,182,50,.55);transform:translateY(-2px)}
+.link-card .ic{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:1.15rem;
+  background:linear-gradient(160deg,#ffe9ad,#f2b632);border:1px solid #b8912f}
+.invite .jharokha-note{text-align:center;color:#6b5f86;font-size:.8rem;margin-top:14px}
+
+/* ── अंतिम चेतावनी / अस्वीकरण ── */
+.final-notes{margin:26px 0 40px}
+.sec-warn{border:1px solid rgba(255,122,26,.5);border-left:5px solid var(--danger);border-radius:12px;padding:14px 16px;background:linear-gradient(120deg,rgba(255,122,26,.08),rgba(0,0,0,.25));font-size:.9rem;line-height:1.85}
+.sec-warn .en{font-size:.78rem}
+.disclaimer{margin-top:14px;border:1px dashed var(--line);border-radius:12px;padding:14px 16px;background:rgba(0,0,0,.22);font-size:.85rem;color:var(--ink-dim);line-height:1.85}
+.disclaimer .en{font-size:.76rem}
+
+/* ── कीफ्रेम्स : केवल transform/opacity (हल्का, GPU-अनुकूल) ── */
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinRev{to{transform:rotate(-360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes bulBob{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-4px) rotate(6deg)}}
+@keyframes bulSway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes sway3d{0%{transform:rotateY(-3.2deg) rotateX(1.2deg)}100%{transform:rotateY(3.2deg) rotateX(-1.2deg)}}
+@keyframes auraDrift{0%{transform:translate(0,0)}100%{transform:translate(60px,40px)}}
+@keyframes wave{0%,100%{transform:skewX(0deg)}50%{transform:skewX(-10deg)}}
+@keyframes flick{0%,100%{transform:scaleY(1) scaleX(1);opacity:1}45%{transform:scaleY(1.22) scaleX(.9);opacity:.85}70%{transform:scaleY(.9) scaleX(1.06);opacity:1}}
+@keyframes drift{0%{transform:translate(0,0) rotate(0deg);opacity:0}12%{opacity:.9}88%{opacity:.9}100%{transform:translate(46px,-120px) rotate(140deg);opacity:0}}
+@keyframes dashmove{to{stroke-dashoffset:-60}}
+@keyframes recoil{0%,72%,100%{transform:translateX(0)}78%{transform:translateX(-7px)}86%{transform:translateX(1px)}}
+@keyframes puff{0%,70%{opacity:0;transform:translate(0,0) scale(.4)}78%{opacity:.7}100%{opacity:0;transform:translate(-34px,-20px) scale(1.5)}}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes coinUp{0%{opacity:0;transform:translateY(16px)}25%{opacity:1}75%{opacity:1}100%{opacity:0;transform:translateY(-26px)}}
+@keyframes fall{0%{opacity:0;transform:translateY(-6px)}20%{opacity:1}90%{opacity:1}100%{opacity:0;transform:translateY(34px)}}
+@keyframes tip{0%,55%,100%{transform:rotate(0deg)}70%,85%{transform:rotate(-38deg)}}
+@keyframes sweep{0%{transform:translateX(-140px) skewX(-18deg);opacity:0}12%{opacity:.3}45%{opacity:.3}60%,100%{transform:translateX(260px) skewX(-18deg);opacity:0}}
+@keyframes write{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes floatWord{0%{opacity:0;transform:translateY(8px)}25%{opacity:.9}75%{opacity:.9}100%{opacity:0;transform:translateY(-26px)}}
+@keyframes waveX{0%{transform:translateX(0)}100%{transform:translateX(-26px)}}
+@keyframes ring{0%,100%{transform:rotate(0)}12%{transform:rotate(14deg)}24%{transform:rotate(-12deg)}36%{transform:rotate(8deg)}48%{transform:rotate(-6deg)}60%{transform:rotate(0)}}
+@keyframes shine{0%,55%{left:-70%}85%,100%{left:130%}}
+@keyframes settle{from{transform:translateY(14px)}to{transform:translateY(0)}}
+.sheet{animation:settle .6s ease-out both}
+.p2{animation-delay:.08s}.p3{animation-delay:.14s}
+
+/* SVG समूह-एनीमेशन के लिए */
+.spin,.spinRev,.rays,.wave,.flick,.drift,.recoil,.puff,.twinkle,.coinUp,.fall,.tip,.sweep,.write,.floatWord,.bobG{transform-box:fill-box;transform-origin:center}
+.spin{animation:spin 46s linear infinite}
+.spinRev{animation:spinRev 70s linear infinite}
+.rays{animation:spin 120s linear infinite}
+.wave{animation:wave 3s ease-in-out infinite;transform-origin:0% 50%}
+.flick{animation:flick 1.7s ease-in-out infinite;transform-origin:50% 100%}
+.f2{animation-delay:.5s}.f3{animation-delay:1s}
+.drift{animation:drift 13s linear infinite}
+.d2{animation-delay:3s;animation-duration:16s}.d3{animation-delay:6s;animation-duration:14s}.d4{animation-delay:9s;animation-duration:18s}
+.dashline{stroke-dasharray:8 7;animation:dashmove 3.2s linear infinite}
+.recoil{animation:recoil 4.4s ease-in-out infinite}
+.puff{animation:puff 4.4s ease-out infinite}
+.pf2{animation-delay:.25s}.pf3{animation-delay:.5s}
+.twinkle{animation:twinkle 2.6s ease-in-out infinite}
+.tw2{animation-delay:1.2s}
+.coinUp{animation:coinUp 3.6s ease-in-out infinite}
+.c2{animation-delay:1.2s}.c3{animation-delay:2.4s}
+.fall{animation:fall 2.2s linear infinite}
+.fl2{animation-delay:.7s}.fl3{animation-delay:1.4s}
+.tip{animation:tip 4.4s ease-in-out infinite;transform-origin:80% 80%}
+.sweep{animation:sweep 7s ease-in-out infinite}
+.write{animation:write 2.4s ease-in-out infinite;transform-origin:20% 90%}
+.floatWord{animation:floatWord 6s ease-in-out infinite}
+.fw2{animation-delay:3s}
+.bobG{animation:bob 4s ease-in-out infinite}
+.bobG2{animation-delay:1.3s}
+.waveX{animation:waveX 3.4s linear infinite alternate}
+
+/* ── विराम-मोड (हल्का डिवाइस) ── */
+body.calm *,body.calm *::before,body.calm *::after{animation-play-state:paused!important}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+
+/* ═══════════ PRINT / PDF — A4 Landscape, सब कुछ दृश्य ═══════════ */
+@page{size:A4 landscape;margin:9mm}
+@media print{
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;animation:none!important;transition:none!important;box-shadow:none!important}
+  html{scroll-behavior:auto}
+  body{background:#171233;font-size:11.5px}
+  body::after{display:none}
+  .controls,nav.jump,#dust,.aura{display:none!important}
+  .h3d{transform:none!important}
+  .h3d .back,.h3d .front{transform:none!important}
+  .sheet{break-inside:auto;border-radius:12px;margin:0 0 8mm;padding:6mm}
+  .p2,.p3,.invite{break-before:page}
+  .topic,figure.art-fig,.box,.saka-card,.quote,.verse,.new-style,.link-card,.sec-warn,.disclaimer,.read-tip{break-inside:avoid}
+  .topic:hover{transform:none}
+  figure.art-fig svg.scene{max-height:62mm}
+  .h3d{aspect-ratio:900/430;max-height:70mm}
+  .duo{gap:12px}
+  .duo .art{flex:1 1 240px;max-width:340px}
+  a{color:inherit;text-decoration:none}
+  .sub-btn::after{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ साझा SVG प्रतीक-भंडार (एक बार बनाएँ, हर जगह पुनः प्रयोग — हल्का) ═══ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe9ad"/><stop offset=".55" stop-color="#f2b632"/><stop offset="1" stop-color="#c98a12"/>
+    </linearGradient>
+    <linearGradient id="gSaff" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#ff9d2e"/>
+    </linearGradient>
+    <linearGradient id="gStone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8d9b8"/><stop offset="1" stop-color="#b99c6b"/>
+    </linearGradient>
+    <linearGradient id="gTeal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7ce8d5"/><stop offset="1" stop-color="#1fa88f"/>
+    </linearGradient>
+    <linearGradient id="gSand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9c98f"/><stop offset="1" stop-color="#a8763a"/>
+    </linearGradient>
+    <radialGradient id="gHalo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffe9ad" stop-opacity=".9"/><stop offset=".6" stop-color="#f2b632" stop-opacity=".28"/><stop offset="1" stop-color="#f2b632" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="jaliPat" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M9 0L18 9L9 18L0 9Z" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/>
+      <circle cx="9" cy="9" r="1.4" fill="currentColor" opacity=".7"/>
+    </pattern>
+
+    <symbol id="lotus" viewBox="0 0 24 24">
+      <path d="M12 3c1.8 2.4 2.6 4.8 2.6 7.2 0 2.8-1.1 5-2.6 6.4-1.5-1.4-2.6-3.6-2.6-6.4C9.4 7.8 10.2 5.4 12 3Z" fill="currentColor"/>
+      <path d="M4.5 8.5c2.6.6 4.5 2 5.6 3.9 1 1.8 1.2 3.7.8 5.4-2.3-.3-4.3-1.5-5.5-3.4-1.1-1.8-1.4-3.9-.9-5.9Z" fill="currentColor" opacity=".75"/>
+      <path d="M19.5 8.5c.5 2-.2 4.1-1.3 5.9-1.2 1.9-3.2 3.1-5.5 3.4-.4-1.7-.2-3.6.8-5.4 1.1-1.9 3-3.3 6-3.9Z" fill="currentColor" opacity=".75"/>
+      <path d="M3 15.5c2.4 2.6 5.5 3.9 9 3.9s6.6-1.3 9-3.9c-1.2 3.6-4.6 5.9-9 5.9s-7.8-2.3-9-5.9Z" fill="currentColor" opacity=".9"/>
+    </symbol>
+    <symbol id="sword" viewBox="0 0 24 24">
+      <path d="M19.5 2.5c-4.8 1.2-9.4 4.4-12.6 8.6l-1.6 2.1 1.9 1.9 2.1-1.6c4.2-3.2 7.4-7.8 8.6-12.6l.8-.9Z" fill="currentColor"/>
+      <path d="M5 14.2l4.8 4.8-1.4 1.4-1.6-1.6-2.5 2.5-1.6-1.6 2.5-2.5-1.6-1.6Z" fill="currentColor" opacity=".8"/>
+    </symbol>
+    <symbol id="shield" viewBox="0 0 24 24">
+      <path d="M12 2c3.4 1.6 6.4 2.3 9 2.3 0 8.5-3 14.6-9 17.7C6 18.9 3 12.8 3 4.3c2.6 0 5.6-.7 9-2.3Z" fill="currentColor" opacity=".9"/>
+      <circle cx="8.4" cy="8.4" r="1.3" fill="#1c1440"/><circle cx="15.6" cy="8.4" r="1.3" fill="#1c1440"/>
+      <circle cx="8.4" cy="14.4" r="1.3" fill="#1c1440"/><circle cx="15.6" cy="14.4" r="1.3" fill="#1c1440"/>
+    </symbol>
+    <symbol id="pagdi" viewBox="0 0 24 24">
+      <path d="M4 14c0-5 3.6-8.6 8-8.6s8 3.6 8 8.6c-2.6-1.7-5.2-2.5-8-2.5s-5.4.8-8 2.5Z" fill="currentColor"/>
+      <path d="M3.4 14.6c2.8-1.9 5.6-2.8 8.6-2.8s5.8.9 8.6 2.8l-.7 2.6c-2.6-1.6-5.2-2.4-7.9-2.4s-5.3.8-7.9 2.4Z" fill="currentColor" opacity=".75"/>
+      <path d="M12 5.4 13.4 2l1.4 3.4-1.4 1.2Z" fill="currentColor"/>
+      <circle cx="13.4" cy="2.4" r="1" fill="currentColor"/>
+    </symbol>
+    <symbol id="camel" viewBox="0 0 24 24">
+      <path d="M3 18v-4.2c0-.8.5-1.5 1.2-1.8.6-2 1.7-3.2 3-3.2 1 0 1.8.7 2.3 1.8.5-1.6 1.5-2.6 2.8-2.6 1.5 0 2.6 1.3 3.1 3.4l1.9.8c.9.4 1.5 1.2 1.5 2.2V18h-1.8l-.6-2.6h-1.5L15 18h-1.8l-.5-2.6H8.2L7.7 18H6l-.5-2.6H4.6L4.2 18Z" fill="currentColor"/>
+      <path d="M18.2 9.6c.4-1.5 1.2-2.4 2.3-2.6l.5 1.4-1.2.6-.4 2.2Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="diya" viewBox="0 0 24 24">
+      <path d="M12 4c1.5 1.8 2.2 3.3 2.2 4.6 0 1.6-1 2.7-2.2 2.7s-2.2-1.1-2.2-2.7C9.8 7.3 10.5 5.8 12 4Z" fill="#ffb020"/>
+      <path d="M3.5 13.5h17c-.6 3.4-4.2 5.5-8.5 5.5s-7.9-2.1-8.5-5.5Z" fill="currentColor"/>
+      <path d="M2.5 13.5h19" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="kalash" viewBox="0 0 24 24">
+      <path d="M12 2l1.6 3.2h-3.2Z" fill="currentColor"/>
+      <circle cx="12" cy="7.4" r="2.2" fill="currentColor"/>
+      <path d="M7.5 10.5h9l-1 2.2c1.6 1.2 2.5 2.8 2.5 4.6 0 2.7-2.7 4.7-6 4.7s-6-2-6-4.7c0-1.8.9-3.4 2.5-4.6Z" fill="currentColor" opacity=".9"/>
+    </symbol>
+    <symbol id="peacock" viewBox="0 0 24 24">
+      <path d="M12 2c4 3.4 6 7.4 6 11.4 0 4.4-2.4 7.6-6 8.6-3.6-1-6-4.2-6-8.6C6 9.4 8 5.4 12 2Z" fill="currentColor" opacity=".55"/>
+      <ellipse cx="12" cy="10.5" rx="3.4" ry="4.6" fill="currentColor"/>
+      <ellipse cx="12" cy="10" rx="1.7" ry="2.4" fill="#1c1440"/>
+      <circle cx="12" cy="9.4" r=".9" fill="#7ce8d5"/>
+    </symbol>
+    <symbol id="chhatri" viewBox="0 0 24 24">
+      <path d="M4 10c0-4.4 3.6-7.4 8-7.4s8 3 8 7.4Z" fill="currentColor"/>
+      <path d="M12 2.6V1M11 1h2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M5.4 10v9M9.8 10v9M14.2 10v9M18.6 10v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M3.6 19.4h16.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="rakhi" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4.2" fill="currentColor"/>
+      <g fill="currentColor" opacity=".7">
+        <ellipse cx="12" cy="4.6" rx="2" ry="3"/><ellipse cx="12" cy="19.4" rx="2" ry="3"/>
+        <ellipse cx="4.6" cy="12" rx="3" ry="2"/><ellipse cx="19.4" cy="12" rx="3" ry="2"/>
+        <ellipse cx="6.8" cy="6.8" rx="2.4" ry="1.7" transform="rotate(45 6.8 6.8)"/>
+        <ellipse cx="17.2" cy="6.8" rx="2.4" ry="1.7" transform="rotate(-45 17.2 6.8)"/>
+        <ellipse cx="6.8" cy="17.2" rx="2.4" ry="1.7" transform="rotate(-45 6.8 17.2)"/>
+        <ellipse cx="17.2" cy="17.2" rx="2.4" ry="1.7" transform="rotate(45 17.2 17.2)"/>
+      </g>
+      <circle cx="12" cy="12" r="1.6" fill="#1c1440"/>
+    </symbol>
+    <symbol id="coin" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.4" fill="url(#gGold)" stroke="#8a6a12" stroke-width="1.2"/>
+      <circle cx="12" cy="12" r="6.6" fill="none" stroke="#8a6a12" stroke-width=".9" stroke-dasharray="2 2"/>
+      <path d="M12 7.6l1.3 2.8 3 .4-2.2 2.1.6 3-2.7-1.5-2.7 1.5.6-3-2.2-2.1 3-.4Z" fill="#8a5a00"/>
+    </symbol>
+    <symbol id="leaf" viewBox="0 0 12 12"><path d="M6 1C9 3.4 10.4 6.4 9.6 10.6 5.4 9.8 3 7.4 2.4 4.4 3.4 2.8 4.6 1.7 6 1Z" fill="currentColor"/></symbol>
+    <symbol id="mandalaLogo" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 3"/>
+      <circle cx="24" cy="24" r="15" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <g fill="currentColor">
+        <ellipse cx="24" cy="12.5" rx="2.6" ry="5"/><ellipse cx="24" cy="35.5" rx="2.6" ry="5"/>
+        <ellipse cx="12.5" cy="24" rx="5" ry="2.6"/><ellipse cx="35.5" cy="24" rx="5" ry="2.6"/>
+        <ellipse cx="15.9" cy="15.9" rx="4.2" ry="2.2" transform="rotate(45 15.9 15.9)"/>
+        <ellipse cx="32.1" cy="15.9" rx="4.2" ry="2.2" transform="rotate(-45 32.1 15.9)"/>
+        <ellipse cx="15.9" cy="32.1" rx="4.2" ry="2.2" transform="rotate(-45 15.9 32.1)"/>
+        <ellipse cx="32.1" cy="32.1" rx="4.2" ry="2.2" transform="rotate(45 32.1 32.1)"/>
+      </g>
+      <circle cx="24" cy="24" r="4.6" fill="currentColor"/>
+      <circle cx="24" cy="24" r="2" fill="#1c1440"/>
+    </symbol>
+    <symbol id="archStrip" viewBox="0 0 900 70" preserveAspectRatio="none">
+      <path d="M0 66 H60 C70 30 96 12 128 12 C150 12 166 22 176 38 C186 22 202 12 224 12 C256 12 282 30 292 66 H330 C340 30 366 12 398 12 C420 12 436 22 446 38 C456 22 472 12 494 12 C526 12 552 30 562 66 H600 C610 30 636 12 668 12 C690 12 706 22 716 38 C726 22 742 12 764 12 C796 12 822 30 832 66 H900"
+        fill="none" stroke="currentColor" stroke-width="2.4" opacity=".9"/>
+      <path d="M0 70 H900" stroke="currentColor" stroke-width="1" opacity=".4"/>
+      <circle cx="176" cy="42" r="3.4" fill="currentColor"/><circle cx="446" cy="42" r="3.4" fill="currentColor"/><circle cx="716" cy="42" r="3.4" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+
+  <!-- ═══════════ मास्टहेड (static — चिपका नहीं) ═══════════ -->
+  <header class="mast">
+    <div class="mast-row">
+      <div class="brand">
+        <svg class="logo" aria-hidden="true"><use href="#mandalaLogo"/></svg>
+        <div class="brand-txt">
+          <b>Osho Series</b>
+          <span>प्रस्तुतकर्ता :- अभिषेक</span>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="btn ghost" id="themeBtn" type="button">🎨 थीम: शाही स्वर्ण</button>
+        <button class="btn ghost" id="calmBtn" type="button">✨ एनीमेशन: चालू</button>
+        <button class="btn" id="printBtn" type="button">🖨️ A4 Landscape PDF सेव करें</button>
+      </div>
+    </div>
+    <p class="issue-line">राजस्थान कला एवं संस्कृति • चित्तौड़गढ़ दुर्ग विशेषांक</p>
+    <h1 class="padharo">पधारो म्हारे देस - राजस्थान की भव्य कला एवं संस्कृति</h1>
+    <div class="padharo-flank" aria-hidden="true">
+      <svg class="f1"><use href="#camel"/></svg>
+      <svg class="f2"><use href="#lotus"/></svg>
+      <svg class="f3"><use href="#peacock"/></svg>
+    </div>
+    <nav class="jump" aria-label="पत्रक नेविगेशन">
+      <a href="#patrak1">📜 पत्रक 1</a>
+      <a href="#patrak2">📜 पत्रक 2</a>
+      <a href="#patrak3">📜 पत्रक 3</a>
+      <a href="#amantran">✨ आमंत्रण</a>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════ पत्रक 1 ═══════════════════ -->
+  <section class="sheet p1" id="patrak1">
+    <div class="aura" aria-hidden="true"></div>
+    <svg class="arch" aria-hidden="true"><use href="#archStrip"/></svg>
+    <div class="page-head">
+      <h2>अध्याय-पत्रक 1 : जैन कीर्ति स्तम्भ एवं प्रथम साका</h2>
+      <span class="page-no">पृष्ठ संख्या : 347</span>
+    </div>
+
+    <!-- ── भव्य हीरो चित्र : कीर्ति-मंडल (CSS 3D + SVG + Canvas) ── -->
+    <figure class="hero3d">
+      <div class="h3d">
+        <svg class="layer back" viewBox="0 0 900 560" aria-hidden="true">
+          <circle cx="450" cy="270" r="240" fill="url(#gHalo)"/>
+          <g class="rays" opacity=".5" fill="url(#gSaff)">
+            <path d="M450 270 L436 30 L464 30 Z"/><path d="M450 270 L436 30 L464 30 Z" transform="rotate(30 450 270)"/>
+            <path d="M450 270 L436 30 L464 30 Z" transform="rotate(60 450 270)"/><path d="M450 270 L436 30 L464 30 Z" transform="rotate(90 450 270)"/>
+            <path d="M450 270 L436 30 L464 30 Z" transform="rotate(120 450 270)"/><path d="M450 270 L436 30 L464 30 Z" transform="rotate(150 450 270)"/>
+            <path d="M450 270 L436 30 L464 30 Z" transform="rotate(180 450 270)"/><path d="M450 270 L436 30 L464 30 Z" transform="rotate(210 450 270)"/>
+            <path d="M450 270 L436 30 L464 30 Z" transform="rotate(240 450 270)"/><path d="M450 270 L436 30 L464 30 Z" transform="rotate(270 450 270)"/>
+            <path d="M450 270 L436 30 L464 30 Z" transform="rotate(300 450 270)"/><path d="M450 270 L436 30 L464 30 Z" transform="rotate(330 450 270)"/>
+          </g>
+          <g class="spin" style="color:#f2b632">
+            <use href="#lotus" x="438" y="52" width="24" height="24"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(22.5 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(45 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(67.5 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(90 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(112.5 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(135 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(157.5 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(180 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(202.5 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(225 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(247.5 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(270 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(292.5 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(315 450 270)"/>
+            <use href="#lotus" x="438" y="52" width="24" height="24" transform="rotate(337.5 450 270)"/>
+          </g>
+          <g class="spinRev">
+            <circle cx="450" cy="270" r="182" fill="none" stroke="#43d9c0" stroke-width="1.6" stroke-dasharray="4 10" opacity=".8"/>
+            <circle cx="450" cy="270" r="205" fill="none" stroke="#f2b632" stroke-width="1" stroke-dasharray="1 7" opacity=".7"/>
+          </g>
+          <circle cx="450" cy="270" r="150" fill="none" stroke="#f2b632" stroke-width="1.4" opacity=".5"/>
+        </svg>
+
+        <svg class="layer front" viewBox="0 0 900 560" aria-hidden="true">
+          <!-- समीपस्थ ऊँचे चबूतरे पर जैन मंदिर -->
+          <g>
+            <rect x="620" y="470" width="180" height="26" rx="5" fill="url(#gStone)"/>
+            <rect x="636" y="452" width="148" height="20" rx="4" fill="#cdb287"/>
+            <rect x="668" y="382" width="84" height="72" rx="4" fill="url(#gStone)"/>
+            <path d="M676 384 C676 330 700 300 710 288 C720 300 744 330 744 384 Z" fill="url(#gGold)"/>
+            <circle cx="710" cy="284" r="8" fill="#f2b632"/>
+            <path d="M710 276 l5 -12 h-10 Z" fill="#ffe9ad"/>
+            <path d="M697 454 v-40 a13 15 0 0 1 26 0 v40 Z" fill="#3a2f6b"/>
+            <path d="M710 262 v-16 l20 6 -20 6" fill="#ff9d2e" class="wave"/>
+            <circle cx="684" cy="404" r="3" fill="#8a5a00"/><circle cx="736" cy="404" r="3" fill="#8a5a00"/>
+          </g>
+          <!-- 7 मंजिला कीर्ति स्तम्भ -->
+          <g>
+            <ellipse cx="450" cy="512" rx="150" ry="14" fill="#000" opacity=".35"/>
+            <rect x="330" y="486" width="240" height="26" rx="6" fill="url(#gStone)"/>
+            <rect x="348" y="466" width="204" height="22" rx="5" fill="#cdb287"/>
+            <g fill="url(#gGold)" stroke="#8a6a12" stroke-width="1">
+              <path d="M368 466 L532 466 L524 428 L376 428 Z"/>
+              <path d="M378 428 L522 428 L514 392 L386 392 Z"/>
+              <path d="M388 392 L512 392 L505 358 L395 358 Z"/>
+              <path d="M397 358 L503 358 L497 326 L403 326 Z"/>
+              <path d="M405 326 L495 326 L489 296 L411 296 Z"/>
+              <path d="M413 296 L487 296 L482 268 L418 268 Z"/>
+              <path d="M420 268 L480 268 L476 242 L424 242 Z"/>
+            </g>
+            <g fill="#3a2f6b" opacity=".85">
+              <path d="M400 462 v-20 a8 9 0 0 1 16 0 v20 Z"/><path d="M442 462 v-20 a8 9 0 0 1 16 0 v20 Z"/><path d="M484 462 v-20 a8 9 0 0 1 16 0 v20 Z"/>
+              <path d="M410 424 v-18 a7 8 0 0 1 14 0 v18 Z"/><path d="M443 424 v-18 a7 8 0 0 1 14 0 v18 Z"/><path d="M476 424 v-18 a7 8 0 0 1 14 0 v18 Z"/>
+              <path d="M419 388 v-17 a6 8 0 0 1 12 0 v17 Z"/><path d="M444 388 v-17 a6 8 0 0 1 12 0 v17 Z"/><path d="M469 388 v-17 a6 8 0 0 1 12 0 v17 Z"/>
+              <path d="M427 354 v-16 a6 7 0 0 1 12 0 v16 Z"/><path d="M461 354 v-16 a6 7 0 0 1 12 0 v16 Z"/>
+              <path d="M433 322 v-15 a5 7 0 0 1 10 0 v15 Z"/><path d="M457 322 v-15 a5 7 0 0 1 10 0 v15 Z"/>
+              <path d="M438 292 v-14 a5 6 0 0 1 10 0 v14 Z"/><path d="M452 292 v-14 a5 6 0 0 1 10 0 v14 Z"/>
+              <path d="M444 264 v-13 a5 6 0 0 1 10 0 v13 Z"/>
+            </g>
+            <rect x="428" y="230" width="44" height="12" rx="4" fill="#cdb287"/>
+            <circle cx="450" cy="220" r="11" fill="url(#gGold)" stroke="#8a6a12"/>
+            <path d="M450 209 l6 -14 h-12 Z" fill="#ffe9ad"/>
+            <path d="M450 195 v-34 l40 10 -40 12" fill="#ff9d2e" class="wave"/>
+            <circle cx="450" cy="222" r="30" fill="url(#gHalo)" class="twinkle"/>
+            <!-- कमल-पीठ -->
+            <g style="color:#f2b632">
+              <use href="#lotus" x="356" y="492" width="26" height="26"/><use href="#lotus" x="398" y="496" width="26" height="26"/>
+              <use href="#lotus" x="437" y="498" width="26" height="26"/><use href="#lotus" x="476" y="496" width="26" height="26"/>
+              <use href="#lotus" x="518" y="492" width="26" height="26"/>
+            </g>
+          </g>
+          <!-- दीप-स्तंभ -->
+          <g>
+            <rect x="212" y="452" width="10" height="52" rx="3" fill="#c98a12"/>
+            <path d="M196 452 h42 l-6 12 h-30 Z" fill="url(#gGold)"/>
+            <path class="flick" d="M217 428 c8 10 12 17 12 23 0 7-5 12-12 12 s-12-5-12-12 c0-6 4-13 12-23Z" fill="url(#gSaff)"/>
+            <rect x="576" y="452" width="10" height="52" rx="3" fill="#c98a12"/>
+            <path d="M560 452 h42 l-6 12 h-30 Z" fill="url(#gGold)"/>
+            <path class="flick f2" d="M581 428 c8 10 12 17 12 23 0 7-5 12-12 12 s-12-5-12-12 c0-6 4-13 12-23Z" fill="url(#gSaff)"/>
+          </g>
+          <!-- तैरती कमल-पंखुड़ियाँ -->
+          <g style="color:#ffd166">
+            <use href="#lotus" class="drift" x="250" y="360" width="20" height="20"/>
+            <use href="#lotus" class="drift d2" x="640" y="330" width="18" height="18"/>
+            <use href="#lotus" class="drift d3" x="320" y="240" width="16" height="16"/>
+            <use href="#lotus" class="drift d4" x="560" y="200" width="18" height="18"/>
+          </g>
+          <path d="M120 522 H820" stroke="#f2b632" stroke-width="1.4" opacity=".45"/>
+          <path d="M120 528 H820" stroke="#43d9c0" stroke-width=".8" opacity=".3"/>
+        </svg>
+        <canvas id="dust" aria-hidden="true"></canvas>
+      </div>
+      <figcaption class="hero-cap">
+        <span class="hi-cap">2D/3D आरेख: 7 मंजिला जैन कीर्ति स्तम्भ (75 फीट) एवं समीपस्थ ऊँचे चबूतरे पर स्थित जैन मंदिर</span>
+        2D/3D Diagram: 7-storey Jain Kirti Stambh (75 ft) and nearby Jain temple on a raised platform.
+      </figcaption>
+    </figure>
+
+    <!-- ── विषय 1 ── -->
+    <article class="topic">
+      <h3>1. जैन कीर्ति स्तम्भ – चित्तौड़ दुर्ग (चित्तौड़गढ़ जिला, उदयपुर संभाग)
+        <span class="en-t">1. Jain Kirti Stambh – Chittorgarh Fort (Chittorgarh District, Udaipur Division)</span>
+      </h3>
+      <div class="divider-lotus" aria-hidden="true"><svg><use href="#lotus"/></svg></div>
+      <div class="chips">
+        <span class="chip">75 फीट</span>
+        <span class="chip alt">7 मंजिला</span>
+        <span class="chip">जैन कीर्ति स्तम्भ (1301 ई.)</span>
+        <span class="chip alt">ऊँचा चबूतरा + 14वीं सदी जैन मंदिर</span>
+      </div>
+      <ul class="royal">
+        <li><svg class="bul" aria-hidden="true"><use href="#lotus"/></svg>
+          <div class="hi">चित्तौड़गढ़ दुर्ग (चित्तौड़गढ़ जिला, उदयपुर संभाग) में खड़ा यह भव्य स्तम्भ कुल 75 फीट ऊँचा तथा 7 मंजिला इमारत है (स्रोत संदर्भ: राजस्थान सुजस, पृष्ठ क्र. 1234)।
+            <span class="en">Standing in Chittorgarh Fort (Chittorgarh district, Udaipur division), this grand pillar is 75 feet tall and 7 storeys high (Source Ref: Rajasthan Sujas, Page Ref. 1234).</span></div></li>
+        <li><svg class="bul" aria-hidden="true"><use href="#kalash"/></svg>
+          <div class="hi"><b class="lead">पुरातत्त्व विभाग [प्राचीन स्मारकों की खोज व संरक्षण करने वाला विभाग]</b> के अनुसार, इसका निर्माण 1301 ई. में जैन व्यापारी बघेरवाल जीजा और उनके सुपुत्र पुण्य सिंह ने करवाया था।
+            <span class="en">According to the Archaeology Department, it was built in 1301 AD by Jain merchant Bagherwal Jija and his son Punya Singh.</span></div></li>
+        <li><svg class="bul" aria-hidden="true"><use href="#lotus"/></svg>
+          <div class="hi">यह ऐतिहासिक स्मारक प्रथम जैन तीर्थंकर भगवान आदिनाथ (ऋषभदेव) को समर्पित [अर्पित किया हुआ] है।
+            <span class="en">This historic monument is dedicated to the first Jain Tirthankara, Lord Adinath (Rishabhdev).</span></div></li>
+        <li><svg class="bul" aria-hidden="true"><use href="#diya"/></svg>
+          <div class="hi">इस कीर्ति स्तम्भ के बिल्कुल समीप [पास] ही एक ऊँचे चबूतरे [पक्के मंच] पर 14वीं शताब्दी में निर्मित एक जैन मंदिर भी बना हुआ है।
+            <span class="en">Right near this pillar, a 14th-century Jain temple stands upon an elevated raised platform.</span></div></li>
+      </ul>
+      <div class="box fact">
+        <h5>🔍 ऐतिहासिक तथ्य सुधार (AI रीचेक — छात्र स्वयं भी जाँच लेवें)</h5>
+        <p>किताबों में गलती / तथ्य स्पष्टीकरण व सुधारा गया (छात्र भी जाँच लेवें): कई मानक इतिहासकार व भारतीय पुरातत्त्व अभिलेख जैन कीर्ति स्तम्भ के आरंभिक निर्माण को 12वीं शताब्दी ईस्वी (रावल कुमार सिंह के समय) का मानते हैं तथा इसका पूर्ण विकास/संरक्षण 1301 ई. के आसपास (जीजा बघेरवाल व पुत्र पुण्य सिंह) माना जाता है।
+          <span class="en">Fact Clarification / Corrected from books (students should also verify): While Rajasthan Sujas cites 1301 AD, several archaeological and historical accounts date the initial construction of Jain Kirti Stambh by Jija Bagherwal to the 12th century AD.</span></p>
+      </div>
+      <div class="box trick">
+        <h5>💡 याद रखने की आसान ट्रिक (Memory Trick)</h5>
+        <p>“जीजा-पुण्य की 7 मंजिला कीर्ति, 1301 में 75 फीट आदिनाथ मूर्ति!” (जीजा-पुण्य सिंह = निर्माता, 1301 ई., 7 मंजिल, 75 फीट, आदिनाथ जी)।
+          <span class="en">Trick: "Jija-Punya's 7-storey fame, 75 ft Adinath tower in 1301 AD!"</span></p>
+      </div>
+      <div class="box extra">
+        <h5>📚 शिक्षक की अतिरिक्त जानकारी (Extra Knowledge)</h5>
+        <p>परीक्षा में विजय स्तम्भ (9 मंजिला, 122 फीट, राणा कुम्भा) और जैन कीर्ति स्तम्भ (7 मंजिला, 75 फीट, बघेरवाल जीजा) के बीच अंतर अक्सर पूछा जाता है; इसे 'मानस्तम्भ' भी कहते हैं।
+          <span class="en">Exams often contrast Vijay Stambh (9 storeys, 122 ft, Rana Kumbha) with Jain Kirti Stambh (7 storeys, 75 ft, Bagherwal Jija); it is also called Manastambh.</span></p>
+      </div>
+    </article>
+
+    <!-- ── विषय 2 : तीन साके ── -->
+    <article class="topic">
+      <h3>2. चित्तौड़ के इतिहास प्रसिद्ध तीन साके — प्रथम साका (1303 ई.)
+        <span class="en-t">2. Three Famous Sakas of Chittorgarh History — First Saka (1303 AD)</span>
+      </h3>
+      <div class="divider-lotus" aria-hidden="true"><svg><use href="#sword"/></svg></div>
+
+      <div class="saka-row">
+        <div class="saka-card"><svg aria-hidden="true"><use href="#shield"/></svg><b>प्रथम साका</b><span class="date">26 अगस्त 1303</span><span class="who">रतनसिंह / खिलजी</span></div>
+        <div class="saka-card"><svg aria-hidden="true"><use href="#rakhi"/></svg><b>दूसरा साका</b><span class="date">8 मार्च 1535</span><span class="who">कर्मावती / बहादुरशाह</span></div>
+        <div class="saka-card"><svg aria-hidden="true"><use href="#sword"/></svg><b>तीसरा साका</b><span class="date">25 फरवरी 1568</span><span class="who">जयमल-पत्ता / अकबर</span></div>
+      </div>
+
+      <div class="duo">
+        <figure class="art art-fig">
+          <svg class="scene" viewBox="0 0 460 260" role="img" aria-label="तीन साकों का कालक्रम">
+            <path class="dashline" d="M40 190 H420" fill="none" stroke="#f2b632" stroke-width="2.4"/>
+            <g>
+              <path d="M92 60 v-26 l30 8 -30 9" fill="#ff9d2e" class="wave"/>
+              <circle cx="100" cy="130" r="52" fill="url(#gHalo)"/>
+              <circle cx="100" cy="130" r="44" fill="#241a4f" stroke="#f2b632" stroke-width="2"/>
+              <use href="#shield" x="78" y="106" width="44" height="44" style="color:#f2b632"/>
+              <path class="flick" d="M100 92 c5 6 7 10 7 14 0 4-3 7-7 7 s-7-3-7-7 c0-4 2-8 7-14Z" fill="url(#gSaff)"/>
+              <text x="100" y="228" text-anchor="middle" fill="#ffe9ad" font-size="17" font-weight="700">1303 ई.</text>
+            </g>
+            <g>
+              <path d="M222 60 v-26 l30 8 -30 9" fill="#ff9d2e" class="wave f2"/>
+              <circle cx="230" cy="130" r="52" fill="url(#gHalo)"/>
+              <circle cx="230" cy="130" r="44" fill="#123055" stroke="#43d9c0" stroke-width="2"/>
+              <g transform="translate(206 112)">
+                <rect x="4" y="14" width="36" height="11" rx="5" fill="url(#gGold)" transform="rotate(-14 22 20)"/>
+                <circle cx="14" cy="32" r="9" fill="#c98a12"/><circle cx="14" cy="32" r="3.4" fill="#3a2f6b"/>
+              </g>
+              <use href="#rakhi" x="238" y="100" width="26" height="26" style="color:#ff9d2e" class="spin"/>
+              <text x="230" y="228" text-anchor="middle" fill="#ffe9ad" font-size="17" font-weight="700">1535 ई.</text>
+            </g>
+            <g>
+              <path d="M352 60 v-26 l30 8 -30 9" fill="#ff9d2e" class="wave f3"/>
+              <circle cx="360" cy="130" r="52" fill="url(#gHalo)"/>
+              <circle cx="360" cy="130" r="44" fill="#123a2c" stroke="#f2b632" stroke-width="2"/>
+              <use href="#sword" x="342" y="104" width="36" height="36" style="color:#f2b632" transform="rotate(-12 360 122)"/>
+              <use href="#sword" x="342" y="104" width="36" height="36" style="color:#43d9c0" transform="scale(-1 1) translate(-720 0) rotate(-12 360 122)"/>
+              <use href="#chhatri" x="346" y="132" width="28" height="28" style="color:#ffd166"/>
+              <text x="360" y="228" text-anchor="middle" fill="#ffe9ad" font-size="17" font-weight="700">1568 ई.</text>
+            </g>
+            <rect x="30" y="244" width="400" height="8" fill="url(#jaliPat)" style="color:#f2b632" opacity=".5"/>
+          </svg>
+          <figcaption>
+            <span class="hi-cap">2D/3D आरेख: मेसा पठार दुर्ग पर चित्तौड़ के तीन ऐतिहासिक साकों का कालक्रम</span>
+            2D/3D Diagram: Chronology of the three historic Sakas at Chittorgarh Fort.
+          </figcaption>
+        </figure>
+        <div class="txt">
+          <ul class="royal">
+            <li><svg class="bul" aria-hidden="true"><use href="#shield"/></svg>
+              <div class="hi"><b class="lead">अवधि व प्रमुख पक्ष:</b> वर्ष 1303 ई. में दिल्ली सुल्तान अलाउद्दीन खिलजी के आक्रमण के समय चित्तौड़गढ़ (चित्तौड़गढ़ जिला, उदयपुर संभाग) के शासक रावल रतनसिंह थे।
+                <span class="en">Period &amp; Key Figures: During Sultan Alauddin Khalji's invasion in 1303 AD, the ruler of Chittorgarh (Chittorgarh district, Udaipur division) was Rawal Ratan Singh.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#pagdi"/></svg>
+              <div class="hi"><b class="lead">ऐतिहासिक साक्ष्य:</b> इस संग्राम का आँखों देखा वर्णन प्रसिद्ध लेखक अमीर खुसरो की कृति ‘तारीख-ए-अलाई’ में मिलता है।
+                <span class="en">Historical Source: The account of this battle is recorded in 'Tarikh-e-Alai' authored by Amir Khusrau.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#diya"/></svg>
+              <div class="hi"><b class="lead">जौहर व केसरिया:</b> 26 अगस्त, 1303 को महारानी पद्मिनी व अन्य रानियों द्वारा जौहर [आत्मसम्मान रक्षा हेतु अग्निकुंड में सामूहिक आत्मबलिदान] किया गया तथा रतनसिंह के सेनापति गोरा और बादल (रिश्ते में चाचा-भतीजा) युद्ध में वीरगति को प्राप्त हुए।
+                <span class="en">Jauhar &amp; Kesariya: On 26 August 1303, Queen Padmini and other queens performed Jauhar, while Ratan Singh's commanders Gora and Badal (uncle and nephew) attained martyrdom.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#sword"/></svg>
+              <div class="hi"><b class="lead">विजय के बाद ‘खिज्राबाद’:</b> किले पर कब्जे के पश्चात् अलाउद्दीन खिलजी ने इसका शासन अपने पुत्र खिज्र खाँ को सौंपकर दुर्ग का नया नाम ‘खिज्राबाद’ रख दिया।
+                <span class="en">Post-Victory 'Khizrabad': After conquering the fort, Alauddin Khalji entrusted it to his son Khizr Khan and renamed it 'Khizrabad'.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#camel"/></svg>
+              <div class="hi"><b class="lead">हम्मीर द्वारा पुनः विजय:</b> कुछ समय उपरांत यह दुर्ग जालौर (जालौर जिला, जोधपुर संभाग) के कान्हड़दे चौहान के भाई मालदेव मूंछाला को सौंपा गया; बाद में 1326 ई. में सिसोदा (राजसमंद जिला, उदयपुर संभाग) के हम्मीर ने सोनगरा चौहानों से चित्तौड़ किला पुनः छीन लिया।
+                <span class="en">Reconquest by Hammir: Later it was handed to Maldev Munchhala, brother of Kanhaddev Chauhan of Jalore (Jalore district, Jodhpur division); in 1326 AD, Hammir of Sisoda (Rajsamand district, Udaipur division) recaptured Chittor Fort from the Songara Chauhans.</span></div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="box trick">
+        <h5>💡 याद रखने की ट्रिक (Memory Trick)</h5>
+        <p>“1303 में खिलजी आया, पद्मिनी-रतन, गोरा-बादल सँवरे; खिज्राबाद से मालदेव तक, 1326 में सिसोदा के हम्मीर उभरे!”
+          <span class="en">Trick: "In 1303 Khalji came; Padmini-Ratan &amp; Gora-Badal shone; via Khizrabad &amp; Maldev, Hammir of Sisoda reclaimed it in 1326!"</span></p>
+      </div>
+      <div class="box extra">
+        <h5>📚 अतिरिक्त ज्ञान (Extra Knowledge)</h5>
+        <p>साका [जब पुरुष केसरिया बाना पहनकर मरने-मारने उतरें और स्त्रियाँ जौहर करें]; राणा हम्मीर ने ही 1326 ई. में मेवाड़ में 'सिसोदिया' शाखा व 'राणा' उपाधि की शुरुआत की, अतः उन्हें 'मेवाड़ का उद्धारक' कहते हैं।
+          <span class="en">Saka combines men's Kesariya sacrifice with women's Jauhar; Rana Hammir started the Sisodia branch in 1326 AD and is called the 'Saviour of Mewar'.</span></p>
+      </div>
+    </article>
+
+    <div class="page-foot">
+      <span><b>Osho Series</b> • प्रस्तुतकर्ता :- अभिषेक</span>
+      <span>चित्तौड़गढ़ दुर्ग: कीर्ति स्तम्भ एवं प्रथम साका</span>
+      <span>पृष्ठ क्रमांक : 347</span>
+    </div>
+  </section>
+
+  <!-- सांस्कृतिक बेल -->
+  <svg class="band" viewBox="0 0 900 46" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <rect x="0" y="18" width="900" height="12" fill="url(#jaliPat)" opacity=".45"/>
+    <g class="m"><use href="#camel" x="150" y="8" width="30" height="30"/></g>
+    <g class="m m2"><use href="#peacock" x="300" y="8" width="30" height="30"/></g>
+    <g class="m m3"><use href="#lotus" x="435" y="8" width="30" height="30"/></g>
+    <g class="m m4"><use href="#diya" x="570" y="8" width="30" height="30"/></g>
+    <g class="m m5"><use href="#pagdi" x="710" y="8" width="30" height="30"/></g>
+  </svg>
+
+  <!-- ═══════════════════ आमंत्रण ═══════════════════ -->
+  <section class="sheet invite" id="amantran">
+    <div class="aura" aria-hidden="true"></div>
+    <svg class="arch" aria-hidden="true"><use href="#archStrip"/></svg>
+    <h2 class="inv-title">✨ विशेष आमंत्रण • आधिकारिक डिजिटल अध्ययन मंच ✨</h2>
+    <p class="sub-hi">Reading with Abhishek चैनल को सब्सक्राइब करें और विषय को और भी ज्यादा गहराई से पढ़ें</p>
+    <p class="sub-en">Subscribe to the Reading with Abhishek YouTube channel and study every topic in much greater depth.</p>
+
+    <div class="new-style">
+      <b>पढ़ाई का नया अंदाज़</b>
+      <p>रटने वालों से नहीं, समझने वालों से पढ़ाई होती है।<br>यहाँ हर विषय मिलेगा — गहराई से, आसानी से!</p>
+      <p class="sub-en">A new style of learning: True education comes from understanding, not rote memorization. Here every subject is taught deeply and effortlessly!</p>
+    </div>
+
+    <div class="inv-chips">
+      <span>📖 गहराई से पढ़ाई</span><span>🎯 Exam Focused</span><span>💡 आसान भाषा</span>
+    </div>
+
+    <div class="subscribe-row">
+      <a class="bell" href="http://www.youtube.com/@Reading_with__Abhishek" target="_blank" rel="noopener" aria-label="YouTube चैनल">🔔</a>
+      <a class="sub-btn" href="http://www.youtube.com/@Reading_with__Abhishek" target="_blank" rel="noopener">SUBSCRIBE NOW</a>
+    </div>
+    <p class="daily">⚡ हर दिन नया वीडियो — मिस मत कीजिए! ⚡</p>
+    <p class="daily-en">Click to open official YouTube channel • New educational video every day — Don't miss out!</p>
+
+    <div class="read-tip">
+      🔍 पढ़ने का विशेष निर्देश: मोबाइल व कंप्यूटर पर हर शब्द को साफ़ और आराम से देखने के लिए पेज को ज़ूम इन करके पढ़ें।
+      <span class="en">Reading Tip: Please zoom in on the page to read every bilingual note clearly.</span>
+    </div>
+
+    <p class="backup-title">बैकअप चैनल</p>
+    <div class="link-grid">
+      <a class="link-card" href="https://youtube.com/@reading_with__abhishek__2.0" target="_blank" rel="noopener"><span class="ic">▶️</span>हमारे दूसरे बैकअप चैनल को भी सब्सक्राइब करें (Reading with Abhishek 2.0)</a>
+      <a class="link-card" href="https://www.instagram.com/reading__with__abhishek" target="_blank" rel="noopener"><span class="ic">📸</span>Instagram</a>
+      <a class="link-card" href="https://whatsapp.com/channel/0029Vaxf8513AzNR2Ct7gx2G" target="_blank" rel="noopener"><span class="ic">💬</span>WhatsApp चैनल</a>
+      <a class="link-card" href="https://t.me/ReadingWithAbhishek912" target="_blank" rel="noopener"><span class="ic">✈️</span>Telegram चैनल</a>
+      <a class="link-card" href="https://github.com/ReadingwithAbhishek" target="_blank" rel="noopener"><span class="ic">🐙</span>GitHub Page</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ पत्रक 2 ═══════════════════ -->
+  <section class="sheet p2" id="patrak2">
+    <div class="aura" aria-hidden="true"></div>
+    <svg class="arch" aria-hidden="true"><use href="#archStrip"/></svg>
+    <div class="page-head">
+      <h2>अध्याय-पत्रक 2 : द्वितीय एवं तृतीय साका तथा मोहर मगरी</h2>
+      <span class="page-no">पृष्ठ संख्या : 348</span>
+    </div>
+
+    <!-- ── दूसरा साका ── -->
+    <article class="topic">
+      <h3>चित्तौड़ का दूसरा साका (1535 ई.)
+        <span class="en-t">Second Saka of Chittorgarh (1535 AD)</span>
+      </h3>
+      <div class="divider-lotus" aria-hidden="true"><svg><use href="#rakhi"/></svg></div>
+      <div class="duo">
+        <figure class="art art-fig">
+          <svg class="scene" viewBox="0 0 460 300" role="img" aria-label="तोप एवं राखी प्रसंग">
+            <use href="#shield" x="60" y="60" width="150" height="150" style="color:#123055" opacity=".9"/>
+            <use href="#shield" x="70" y="70" width="130" height="130" style="color:#f2b632" opacity=".28"/>
+            <g class="recoil">
+              <rect x="96" y="150" width="120" height="26" rx="13" fill="url(#gGold)" stroke="#8a6a12" transform="rotate(-14 156 163)"/>
+              <rect x="196" y="128" width="18" height="10" rx="4" fill="#c98a12" transform="rotate(-14 205 133)"/>
+              <circle cx="140" cy="204" r="26" fill="#c98a12" stroke="#8a6a12" stroke-width="2"/>
+              <path d="M140 182 v44 M118 204 h44 M125 189 l30 30 M155 189 l-30 30" stroke="#3a2f6b" stroke-width="3"/>
+              <circle cx="140" cy="204" r="7" fill="#3a2f6b"/>
+              <path d="M110 196 h74 l-8 18 h-58 Z" fill="#8a5a00"/>
+            </g>
+            <circle class="puff" cx="228" cy="128" r="12" fill="#cfd8ea"/>
+            <circle class="puff pf2" cx="236" cy="120" r="9" fill="#e6ecf7"/>
+            <circle class="puff pf3" cx="222" cy="118" r="7" fill="#cfd8ea"/>
+            <g>
+              <path d="M330 60 q30 -18 60 0" stroke="#c98a12" stroke-width="2" fill="none"/>
+              <use href="#rakhi" x="330" y="86" width="64" height="64" style="color:#ff9d2e" class="spin"/>
+              <path d="M362 150 q-6 26 4 44" stroke="#f2b632" stroke-width="3" fill="none" class="wave"/>
+              <path d="M366 194 l6 16 -12 0 Z" fill="#f2b632" class="wave"/>
+            </g>
+            <path class="twinkle" d="M300 210 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z" fill="#ffe9ad"/>
+            <path class="twinkle tw2" d="M410 60 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" fill="#7ce8d5"/>
+            <path d="M40 262 H420" stroke="#43d9c0" stroke-width="1.4" opacity=".5"/>
+            <rect x="40" y="270" width="380" height="10" fill="url(#jaliPat)" style="color:#43d9c0" opacity=".5"/>
+          </svg>
+        </figure>
+        <div class="txt">
+          <ul class="royal">
+            <li><svg class="bul" aria-hidden="true"><use href="#sword"/></svg>
+              <div class="hi"><b class="lead">आक्रमणकारी व तोपची:</b> 1535 ई. में गुजरात के सुल्तान बहादुरशाह ने चित्तौड़ पर आक्रमण किया, जिसका प्रमुख सेनापति रूमी खाँ था।
+                <span class="en">Invader &amp; Commander: In 1535 AD, Sultan Bahadur Shah of Gujarat attacked Chittor, with Rumi Khan as his commander.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#pagdi"/></svg>
+              <div class="hi"><b class="lead">शासक व ननिहाल प्रस्थान:</b> तब चित्तौड़ के शासक महाराणा विक्रमादित्य थे; हमले से पूर्व ही अल्पवय [कम उम्र / नाबालिग] विक्रमादित्य एवं उनके छोटे भाई उदयसिंह को उनके ननिहाल बूँदी (बूँदी जिला, कोटा संभाग) भेज दिया गया था।
+                <span class="en">Ruler &amp; Safe Relocation: Maharana Vikramaditya was the ruler; before the attack, young Vikramaditya and his younger brother Udai Singh were sent to their maternal home in Bundi (Bundi district, Kota division).</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#rakhi"/></svg>
+              <div class="hi"><b class="lead">जौहर एवं हुमायूँ प्रसंग:</b> 8 मार्च, 1535 ई. को रानी कर्मावती तथा विक्रमादित्य की रानी जवाहर बाई के नेतृत्व में जौहर संपन्न हुआ। (कर्मावती ने मुगल सम्राट हुमायूँ को राखी भेजकर मदद चाही थी, किंतु हुमायूँ से समय पर सहायता नहीं मिली।)
+                <span class="en">Jauhar &amp; Humayun Episode: On 8 March 1535 AD, Jauhar was led by Rani Karmavati and Jawahar Bai (Vikramaditya's queen); Karmavati had sent a rakhi to Humayun, but received no help.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#shield"/></svg>
+              <div class="hi"><b class="lead">मेवाड़ी सेनापति की वीरगति:</b> युद्ध में मेवाड़ी सेना का नेतृत्व रावत बाघसिंह (प्रतापगढ़ जिला, उदयपुर संभाग) ने किया, जो शत्रु से जूझते हुए वीरगति को प्राप्त हुए।
+                <span class="en">Mewar Commander's Martyrdom: The Mewar army was led by Rawat Bagh Singh (Pratapgarh district, Udaipur division), who died fighting heroically.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#lotus"/></svg>
+              <div class="hi"><b class="lead">ग्रंथ उल्लेख:</b> इस युद्ध और बलिदान का विस्तृत विवरण श्यामलदास रचित ग्रंथ ‘वीर विनोद’ में प्राप्त होता है।
+                <span class="en">Literary Source: This war is documented in the historic text 'Vir Vinod' written by Shyamaldas.</span></div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="box fact">
+        <h5>🔍 ऐतिहासिक तथ्य सुधार (AI रीचेक — छात्र स्वयं भी जाँच लेवें)</h5>
+        <p>किताबों में गलती व सुधारा गया (छात्र भी जाँच लेवें): (1) रूमी खाँ मुख्यतः बहादुरशाह का प्रमुख तोपची / तोपखाने का अध्यक्ष था। (2) कवीराजा श्यामलदास कृत ‘वीर विनोद’ के अनुसार राणा सांगा की राठौड़ रानी जवाहर बाई ने जौहर के बजाय शस्त्र धारण कर स्त्रियों की टुकड़ी के साथ रणभूमि में प्रत्यक्ष युद्ध करते हुए वीरगति पाई थी (जौहर राजमाता कर्मावती के नेतृत्व में हुआ)। (3) रावत बाघसिंह का संबंध देवलिया (प्रतापगढ़ जिला, उदयपुर संभाग) से था।
+          <span class="en">Corrected from books (students should also verify): (1) Rumi Khan was Bahadur Shah's Chief Artillery Officer (gunner). (2) Per 'Vir Vinod', Rana Sanga's Rathore queen Jawahar Bai donned armor and died fighting on the battlefield, while Queen Mother Karmavati led the Jauhar. (3) Rawat Bagh Singh hailed from Deolia (Pratapgarh).</span></p>
+      </div>
+      <div class="box trick">
+        <h5>💡 ट्रिक (Second Saka Trick)</h5>
+        <p>“35 में बहादुर-रूमी आए, कर्मा-जवाहर ने जौहर रचाए; बाघसिंह प्रतापगढ़ से लड़े, श्यामलदास ने वीर विनोद गढ़े!”
+          <span class="en">Trick: "In 1535 Bahadur-Rumi came; Karma-Jawahar led Jauhar; Bagh Singh of Pratapgarh fought; Shyamaldas wrote Vir Vinod!"</span></p>
+      </div>
+    </article>
+
+    <!-- ── तीसरा साका ── -->
+    <article class="topic">
+      <h3>चित्तौड़ का तीसरा साका (1568 ई.)
+        <span class="en-t">Third Saka of Chittorgarh (1568 AD)</span>
+      </h3>
+      <div class="divider-lotus" aria-hidden="true"><svg><use href="#chhatri"/></svg></div>
+      <div class="duo">
+        <figure class="art art-fig">
+          <svg class="scene" viewBox="0 0 460 300" role="img" aria-label="जयमल-पत्ता शौर्य, छतरी एवं गजारूढ़ प्रतीक">
+            <path d="M120 44 q110 -26 220 0" stroke="#f2b632" stroke-width="2" fill="none"/>
+            <path d="M150 40 v-22 l26 7 -26 8" fill="#ff9d2e" class="wave"/>
+            <path d="M290 36 v-22 l26 7 -26 8" fill="#ff9d2e" class="wave f2"/>
+            <!-- गजारूढ़ प्रतीक -->
+            <g class="bobG">
+              <path d="M60 210 c0-34 26-56 60-56 30 0 52 18 56 44 l14 6 c8 4 12 10 12 18 v14 h-14 l-6-14 h-12 l-4 14 h-14 l-4-14 h-40 l-4 14 h-14 l-4-14 h-10 l-6 14 Z" fill="#5a7bb8"/>
+              <path d="M186 196 c8-14 18-20 28-20 l4 12 -12 8 -6 22 Z" fill="#5a7bb8"/>
+              <circle cx="196" cy="188" r="3" fill="#1c1440"/>
+              <rect x="92" y="132" width="52" height="26" rx="5" fill="url(#gGold)" stroke="#8a6a12"/>
+              <path d="M98 132 c0-12 10-20 20-20 s20 8 20 20 Z" fill="#f2b632"/>
+              <path d="M118 112 v-10" stroke="#f2b632" stroke-width="3"/>
+            </g>
+            <!-- पगड़ी + दो तलवारें -->
+            <use href="#pagdi" x="228" y="70" width="52" height="52" style="color:#f2b632" class="bobG bobG2"/>
+            <circle cx="254" cy="96" r="40" fill="url(#gHalo)" class="twinkle"/>
+            <use href="#sword" x="216" y="128" width="60" height="60" style="color:#f2b632" transform="rotate(-16 246 158)"/>
+            <use href="#sword" x="232" y="128" width="60" height="60" style="color:#43d9c0" transform="scale(-1 1) translate(-524 0) rotate(-16 262 158)"/>
+            <!-- छतरी -->
+            <g>
+              <use href="#chhatri" x="330" y="120" width="96" height="96" style="color:#ffd166"/>
+              <path d="M336 236 h84" stroke="#c98a12" stroke-width="4" stroke-linecap="round"/>
+            </g>
+            <!-- दीप-पंक्ति -->
+            <g>
+              <use href="#diya" x="120" y="252" width="30" height="30" style="color:#f2b632"/>
+              <path class="flick" d="M135 246 c4 5 6 8 6 11 0 3-3 6-6 6 s-6-3-6-6 c0-3 2-6 6-11Z" fill="url(#gSaff)"/>
+              <use href="#diya" x="216" y="252" width="30" height="30" style="color:#f2b632"/>
+              <path class="flick f2" d="M231 246 c4 5 6 8 6 11 0 3-3 6-6 6 s-6-3-6-6 c0-3 2-6 6-11Z" fill="url(#gSaff)"/>
+              <use href="#diya" x="312" y="252" width="30" height="30" style="color:#f2b632"/>
+              <path class="flick f3" d="M327 246 c4 5 6 8 6 11 0 3-3 6-6 6 s-6-3-6-6 c0-3 2-6 6-11Z" fill="url(#gSaff)"/>
+            </g>
+          </svg>
+        </figure>
+        <div class="txt">
+          <ul class="royal">
+            <li><svg class="bul" aria-hidden="true"><use href="#pagdi"/></svg>
+              <div class="hi"><b class="lead">अकबर का आक्रमण व उदयसिंह:</b> 1568 ई. में मुगल सम्राट अकबर का आक्रमण हुआ; तब चित्तौड़ के शासक महाराणा उदयसिंह थे, जो किले का भार जयमल राठौड़ को सौंपकर स्वयं गोगुन्दा की पहाड़ियों (उदयपुर जिला, उदयपुर संभाग) में चले गए थे।
+                <span class="en">Akbar's Invasion &amp; Udai Singh: In 1568 AD Akbar attacked; ruler Maharana Udai Singh entrusted the fort to Jaimal Rathore and moved to the hills of Gogunda (Udaipur district, Udaipur division).</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#sword"/></svg>
+              <div class="hi"><b class="lead">वीर सेनापति व जौहर तिथि:</b> यह संग्राम अकबर की सेना तथा उदयसिंह के सेनापतियों जयमल राठौड़ व पत्ता सिसोदिया के बीच हुआ। 25 फरवरी, 1568 ई. को जयमल और पत्ता वीरगति को प्राप्त हुए तथा पत्ता की रानी फूलकंवर के नेतृत्व में स्त्रियों ने जौहर किया।
+                <span class="en">Commanders &amp; Jauhar Date: The battle took place between Akbar's army and Jaimal Rathore &amp; Patta Sisodia; both fell on 25 February 1568 AD, and women performed Jauhar under Patta's queen Phoolkanwar.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#shield"/></svg>
+              <div class="hi"><b class="lead">कल्ला जी राठौड़ का बलिदान:</b> इसी युद्ध में वीर कल्ला जी राठौड़ दूल्हे के भेष में युद्ध करते हुए वीरगति को प्राप्त हुए।
+                <span class="en">Sacrifice of Kalla Ji Rathore: In this battle, Kalla Ji Rathore attained martyrdom while fighting dressed as a bridegroom.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#chhatri"/></svg>
+              <div class="hi"><b class="lead">कत्ल-ए-आम एवं स्मारक:</b> विजय के बाद अकबर ने कत्ल-ए-आम [सामूहिक नरसंहार] का आदेश दिया, जिसमें 30,000 लोग मारे गए। दुर्ग में जयमल राठौड़ व कल्ला राठौड़ की छतरियाँ [वीर स्मारक] बनी हैं, तथा अंतिम द्वार (रामपोल) के सामने पत्ता सिसोदिया का स्मारक बना हुआ है।
+                <span class="en">Massacre &amp; Memorials: Akbar ordered a massacre in which 30,000 people were killed. Cenotaphs (chhatris) of Jaimal and Kalla Rathore stand inside the fort, and Patta Sisodia's memorial stands opposite the final gate (Rampol).</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#camel"/></svg>
+              <div class="hi"><b class="lead">अकबरनामा व परवर्ती प्रस्थान:</b> इस युद्ध का वर्णन अबुल फजल कृत ‘अकबरनामा’ में मिलता है; युद्ध पश्चात् आसफ खाँ को चित्तौड़ किले का भार सौंपकर अकबर अजमेर (अजमेर जिला, अजमेर संभाग) चला गया।
+                <span class="en">Akbarnama &amp; Aftermath: Described by Abul Fazl in 'Akbarnama'; after the war, Akbar handed fort charge to Asaf Khan and departed for Ajmer (Ajmer district, Ajmer division).</span></div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="box fact">
+        <h5>🔍 ऐतिहासिक तथ्य सुधार (AI रीचेक — छात्र स्वयं भी जाँच लेवें)</h5>
+        <p>किताबों में गलती / सूक्ष्म ऐतिहासिक तिथि व स्थान (छात्र भी जाँच लेवें): अकबरनामा आदि स्रोतों के अनुसार अकबर की ‘संग्राम’ बंदूक की गोली से जयमल 23 फरवरी 1568 की रात घायल हुए, 23–24 फरवरी की रात्रि को रानी फूलकंवर (पत्ता की पत्नी व जयमल की बहन) के नेतृत्व में जौहर हुआ तथा 24–25 फरवरी 1568 को केसरिया व मुगलों का पूर्ण अधिकार हुआ। दुर्ग में जयमल व कल्ला राठौड़ की छतरियाँ भैरवपोल व हनुमानपोल के मध्य स्थित हैं (और किताब के शब्द ‘दुल्हे’ की शुद्ध वर्तनी ‘दूल्हे’ है)।
+          <span class="en">Clarified from historical sources (students should also verify): Jaimal was shot on the night of 23 Feb 1568, Jauhar took place on the night of 23–24 Feb under Phoolkanwar (Patta's wife &amp; Jaimal's sister), and final capture completed on 24–25 Feb 1568. Jaimal &amp; Kalla's chhatris lie between Bhairav Pol and Hanuman Pol.</span></p>
+      </div>
+    </article>
+
+    <!-- ── चित्तौड़ी बुर्ज व मोहर मगरी ── -->
+    <article class="topic">
+      <h3>3. चित्तौड़ी बुर्ज व मोहर मगरी (चित्तौड़गढ़ जिला, उदयपुर संभाग)
+        <span class="en-t">3. Chittori Burj &amp; Mohar Magri (Chittorgarh District, Udaipur Division)</span>
+      </h3>
+      <div class="divider-lotus" aria-hidden="true"><svg><use href="#coin"/></svg></div>
+      <div class="chips">
+        <span class="chip">चित्तौड़ी बुर्ज <small>(अंतिम दक्षिणी बुर्ज)</small></span>
+        <span class="chip alt">1 मोहर</span>
+        <span class="chip">1 तगारी = 1 मोहर</span>
+        <span class="chip alt">मोहर मगरी (1567 ई.)</span>
+        <span class="chip">अकबर निर्मित कृत्रिम टीला</span>
+      </div>
+      <div class="duo">
+        <figure class="art art-fig">
+          <svg class="scene" viewBox="0 0 460 300" role="img" aria-label="कृत्रिम टीला, तोप, तगारी एवं स्वर्ण मोहर">
+            <path d="M40 260 C120 150 200 128 250 128 C310 128 380 170 430 260 Z" fill="url(#gSand)"/>
+            <path d="M40 260 C120 150 200 128 250 128" fill="none" stroke="#ffe9ad" stroke-width="2" opacity=".6"/>
+            <path d="M120 236 q30 -14 60 0 M210 210 q30 -14 60 0 M290 226 q30 -14 60 0" stroke="#8a5a00" stroke-width="1.6" fill="none" opacity=".6"/>
+            <g class="recoil">
+              <rect x="196" y="96" width="86" height="20" rx="10" fill="url(#gGold)" stroke="#8a6a12" transform="rotate(-18 239 106)"/>
+              <circle cx="228" cy="128" r="15" fill="#c98a12" stroke="#8a6a12" stroke-width="2"/>
+              <path d="M228 116 v24 M216 128 h24" stroke="#3a2f6b" stroke-width="2.6"/>
+              <path d="M210 124 h52 l-6 12 h-40 Z" fill="#8a5a00"/>
+            </g>
+            <circle class="puff" cx="288" cy="82" r="10" fill="#cfd8ea"/>
+            <circle class="puff pf2" cx="296" cy="76" r="7" fill="#e6ecf7"/>
+            <!-- तगारी से मिट्टी -->
+            <g class="tip">
+              <path d="M330 96 h56 l-10 22 h-36 Z" fill="#b99c6b" stroke="#8a5a00" stroke-width="1.6"/>
+              <path d="M330 96 h56" stroke="#8a5a00" stroke-width="3"/>
+            </g>
+            <circle class="fall" cx="342" cy="122" r="4" fill="#a8763a"/>
+            <circle class="fall fl2" cx="352" cy="120" r="3.4" fill="#8a5a00"/>
+            <circle class="fall fl3" cx="360" cy="124" r="3" fill="#a8763a"/>
+            <!-- स्वर्ण मोहरें -->
+            <use href="#coin" class="coinUp" x="120" y="180" width="30" height="30"/>
+            <use href="#coin" class="coinUp c2" x="160" y="196" width="26" height="26"/>
+            <use href="#coin" class="coinUp c3" x="96" y="206" width="24" height="24"/>
+            <ellipse cx="392" cy="252" rx="26" ry="7" fill="#c98a12"/>
+            <ellipse cx="392" cy="245" rx="26" ry="7" fill="#f2b632"/>
+            <ellipse cx="392" cy="238" rx="26" ry="7" fill="#ffe9ad"/>
+            <path class="twinkle" d="M404 208 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z" fill="#ffe9ad"/>
+            <path d="M30 268 H436" stroke="#f2b632" stroke-width="1.4" opacity=".5"/>
+          </svg>
+          <figcaption>
+            <span class="hi-cap">2D/3D आरेख: अंतिम दक्षिणी 'चित्तौड़ी बुर्ज' तथा अकबर की तोपों हेतु निर्मित 'मोहर मगरी' टीला</span>
+            2D/3D Diagram: Southernmost 'Chittori Burj' bastion &amp; Akbar's artificial 'Mohar Magri' artillery mound.
+          </figcaption>
+        </figure>
+        <div class="txt">
+          <ul class="royal">
+            <li><svg class="bul" aria-hidden="true"><use href="#shield"/></svg>
+              <div class="hi"><b class="lead">अंतिम दक्षिणी बुर्ज:</b> चित्तौड़गढ़ दुर्ग (चित्तौड़गढ़ जिला, उदयपुर संभाग) का सबसे अंतिम दक्षिणी बुर्ज [किले की दीवार की ऊँची रक्षात्मक मीनार] ही ‘चित्तौड़ी बुर्ज’ कहलाता है।
+                <span class="en">Southernmost Bastion: The southernmost defense tower (bastion) of Chittorgarh Fort (Chittorgarh district, Udaipur division) is called 'Chittori Burj'.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#camel"/></svg>
+              <div class="hi"><b class="lead">कृत्रिम पहाड़ी (मोहर मगरी):</b> इस बुर्ज के नीचे स्थित छोटी-सी पहाड़ी वास्तव में एक कृत्रिम टीला [मानव निर्मित मिट्टी का ऊँचा ढेर] है।
+                <span class="en">Artificial Mound: The small hillock situated right below this bastion is actually a man-made artificial mound.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#sword"/></svg>
+              <div class="hi"><b class="lead">1567 ई. निर्माण व तोपें:</b> 1567 ई. के आक्रमण के समय अकबर ने किले पर हमला बोलने के लिए इसे तैयार करवाया, ताकि वह अपनी भारी तोपें इस पर रखकर किले के अंदर गोले दाग सके।
+                <span class="en">1567 AD Construction &amp; Cannons: Built by Akbar during the 1567 siege so his cannons could be placed atop it to bombard the inside of the fort.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#coin"/></svg>
+              <div class="hi"><b class="lead">मजदूरों को एक मोहर मज़दूरी:</b> इसे बनवाने हेतु अकबर ने प्रत्येक मजदूर को मिट्टी की एक-एक तगारी [तसला] डालने के बदले एक-एक सोने की मोहर प्रदान की थी।
+                <span class="en">One Gold Coin Wage: Akbar paid each labourer one gold coin (mohar) for every single basket (tagari) of soil deposited.</span></div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="box trick">
+        <h5>💡 ट्रिक (Mohar Magri Trick)</h5>
+        <p>“दक्षिण के चित्तौड़ी बुर्ज के नीचे 1567 की मोहर मगरी, जहाँ अकबर ने तोपें धरीं — एक तगारी की एक मोहर खड़ी!”
+          <span class="en">Trick: "Below southern Chittori Burj lies 1567's Mohar Magri where Akbar placed cannons—one gold mohar per soil basket!"</span></p>
+      </div>
+      <div class="box extra">
+        <h5>📚 अतिरिक्त ज्ञान (Third Saka &amp; Mohar Magri)</h5>
+        <p>कल्ला जी राठौड़ को ‘चार हाथों वाले लोकदेवता’ कहते हैं (घायल जयमल को कंधों पर बैठाकर लड़े थे); इसी 1567-68 के घेराव में अकबर ने सुरक्षित रास्ता ‘साबात’ भी बनवाया था तथा बाद में जयमल-पत्ता की गजारूढ़ मूर्तियाँ आगरा किले के द्वार पर लगवाईं।
+          <span class="en">Kalla Ji is revered as the 'four-armed folk deity' (he carried injured Jaimal on his shoulders); Akbar also built a covered trench 'Sabat' in this siege and later installed statues of Jaimal-Patta at Agra Fort.</span></p>
+      </div>
+    </article>
+
+    <div class="page-foot">
+      <span><b>Osho Series</b> • प्रस्तुतकर्ता :- अभिषेक</span>
+      <span>द्वितीय व तृतीय साका तथा चित्तौड़ी बुर्ज-मोहर मगरी</span>
+      <span>पृष्ठ क्रमांक : 348</span>
+    </div>
+  </section>
+
+  <!-- सांस्कृतिक बेल -->
+  <svg class="band" viewBox="0 0 900 46" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <rect x="0" y="18" width="900" height="12" fill="url(#jaliPat)" opacity=".45"/>
+    <g class="m"><use href="#diya" x="150" y="8" width="30" height="30"/></g>
+    <g class="m m2"><use href="#kalash" x="300" y="8" width="30" height="30"/></g>
+    <g class="m m3"><use href="#peacock" x="435" y="8" width="30" height="30"/></g>
+    <g class="m m4"><use href="#lotus" x="570" y="8" width="30" height="30"/></g>
+    <g class="m m5"><use href="#camel" x="710" y="8" width="30" height="30"/></g>
+  </svg>
+
+  <!-- ═══════════════════ पत्रक 3 ═══════════════════ -->
+  <section class="sheet p3" id="patrak3">
+    <div class="aura" aria-hidden="true"></div>
+    <svg class="arch" aria-hidden="true"><use href="#archStrip"/></svg>
+    <div class="page-head">
+      <h2>अध्याय-पत्रक 3 : विश्व विरासत, 971 ई. अभिलेख, काव्य एवं साहित्यिक ग्रंथ</h2>
+      <span class="page-no">पृष्ठ संख्या : 349</span>
+    </div>
+
+    <!-- ── विषय 4 ── -->
+    <article class="topic">
+      <h3>4. प्रमुख कथन, विश्व विरासत सम्मान एवं आयोजन (चित्तौड़गढ़ जिला, उदयपुर संभाग)
+        <span class="en-t">4. Famous Quotes, World Heritage Status &amp; Cultural Events (Chittorgarh District, Udaipur Division)</span>
+      </h3>
+      <div class="divider-lotus" aria-hidden="true"><svg><use href="#lotus"/></svg></div>
+      <div class="duo">
+        <figure class="art art-fig">
+          <svg class="scene" viewBox="0 0 460 300" role="img" aria-label="विश्व विरासत गौरव, डाक टिकट एवं उत्सव पताकाएँ">
+            <path d="M30 40 q100 26 200 8 q100 -18 200 8" stroke="#f2b632" stroke-width="1.6" fill="none"/>
+            <path d="M70 48 l14 24 14 -20 Z" fill="#ff9d2e" class="wave"/>
+            <path d="M150 56 l14 24 14 -22 Z" fill="#43d9c0" class="wave f2"/>
+            <path d="M230 52 l14 24 14 -22 Z" fill="#ffd166" class="wave f3"/>
+            <path d="M310 46 l14 24 14 -20 Z" fill="#ff9d2e" class="wave"/>
+            <path d="M390 50 l14 24 14 -22 Z" fill="#43d9c0" class="wave f2"/>
+            <!-- भूगोल-गोलक -->
+            <g>
+              <circle cx="150" cy="170" r="62" fill="#123a2c" stroke="#f2b632" stroke-width="2.4"/>
+              <g class="spin" style="transform-origin:150px 170px">
+                <ellipse cx="150" cy="170" rx="62" ry="24" fill="none" stroke="#43d9c0" stroke-width="1.4" opacity=".8"/>
+                <ellipse cx="150" cy="170" rx="24" ry="62" fill="none" stroke="#43d9c0" stroke-width="1.4" opacity=".8"/>
+                <ellipse cx="150" cy="170" rx="46" ry="62" fill="none" stroke="#f2b632" stroke-width="1" opacity=".6"/>
+              </g>
+              <path d="M88 170 h124 M96 146 h108 M96 194 h108" stroke="#f2b632" stroke-width="1" opacity=".6"/>
+              <path class="twinkle" d="M150 84 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z" fill="#ffe9ad"/>
+            </g>
+            <!-- विजय-पत्र (लॉरेल) -->
+            <g style="color:#3ecf8e">
+              <use href="#leaf" x="66" y="212" width="16" height="16" transform="rotate(40 74 220)"/>
+              <use href="#leaf" x="56" y="192" width="16" height="16" transform="rotate(20 64 200)"/>
+              <use href="#leaf" x="52" y="170" width="16" height="16"/>
+              <use href="#leaf" x="56" y="148" width="16" height="16" transform="rotate(-20 64 156)"/>
+              <use href="#leaf" x="66" y="128" width="16" height="16" transform="rotate(-40 74 136)"/>
+              <use href="#leaf" x="218" y="212" width="16" height="16" transform="scale(-1 1) translate(-452 0) rotate(40 74 220)"/>
+              <use href="#leaf" x="228" y="192" width="16" height="16" transform="scale(-1 1) translate(-472 0) rotate(20 64 200)"/>
+              <use href="#leaf" x="232" y="170" width="16" height="16" transform="scale(-1 1) translate(-480 0)"/>
+              <use href="#leaf" x="228" y="148" width="16" height="16" transform="scale(-1 1) translate(-472 0) rotate(-20 64 156)"/>
+              <use href="#leaf" x="218" y="128" width="16" height="16" transform="scale(-1 1) translate(-452 0) rotate(-40 74 136)"/>
+            </g>
+            <!-- डाक टिकट -->
+            <g class="bobG">
+              <rect x="298" y="104" width="120" height="150" rx="6" fill="#f6ead2" stroke="#c9a94f" stroke-width="2" stroke-dasharray="4 4"/>
+              <rect x="310" y="116" width="96" height="106" rx="4" fill="#123055"/>
+              <g fill="url(#gGold)">
+                <path d="M340 210 L376 210 L372 192 L344 192 Z"/><path d="M345 192 L371 192 L368 176 L348 176 Z"/>
+                <path d="M349 176 L367 176 L364 162 L352 162 Z"/><path d="M353 162 L363 162 L361 150 L355 150 Z"/>
+              </g>
+              <circle cx="358" cy="144" r="5" fill="#ffe9ad"/>
+              <path d="M358 139 v-12 l14 4 -14 5" fill="#ff9d2e" class="wave"/>
+              <text x="358" y="242" text-anchor="middle" fill="#8a5a00" font-size="17" font-weight="800">₹12</text>
+              <text x="398" y="130" text-anchor="end" fill="#6b5f86" font-size="10" font-weight="700">2018</text>
+            </g>
+            <path d="M30 276 H430" stroke="#f2b632" stroke-width="1.4" opacity=".5"/>
+          </svg>
+        </figure>
+        <div class="txt">
+          <ul class="royal">
+            <li><svg class="bul" aria-hidden="true"><use href="#diya"/></svg>
+              <div class="hi"><b class="lead">जौहर मेला व फोर्ट फेस्टिवल:</b> चित्तौड़गढ़ दुर्ग में प्रतिवर्ष चैत्र कृष्ण एकादशी को प्रसिद्ध जौहर मेला भरता है, वहीं फरवरी 2019 में चित्तौड़गढ़ में प्रथम फोर्ट फेस्टिवल आयोजित किया गया।
+                <span class="en">Jauhar Mela &amp; Fort Festival: The Jauhar Fair is held annually at Chittorgarh Fort on Chaitra Krishna Ekadashi, while the first Fort Festival took place in February 2019.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#lotus"/></svg>
+              <div class="hi"><b class="lead">यूनेस्को विरासत व डाक टिकट:</b> 21 जून, 2013 को चित्तौड़ दुर्ग को यूनेस्को (UNESCO) विश्व विरासत स्थल घोषित किया गया, तथा 2018 ई. में इस किले पर 12 रुपये का डाक टिकट जारी हुआ।
+                <span class="en">UNESCO Heritage &amp; Postage Stamp: Declared a UNESCO World Heritage Site on 21 June 2013, and a ₹12 postage stamp was issued on this fort in 2018 AD.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#kalash"/></svg>
+              <div class="hi"><b class="lead">जौहर स्थल की वर्तमान स्थिति:</b> किले के भीतर स्थित प्राचीन जौहर स्थल को वर्तमान में मिट्टी से भर दिया गया है।
+                <span class="en">Present State of Jauhar Sthal: The Jauhar site inside the fort has currently been filled up with soil.</span></div></li>
+          </ul>
+          <div class="quote">
+            <div class="hi"><b class="lead">हयून केसन का कथन:</b> “चित्तौड़ के सुनसान परित्यक्त [त्यागे हुए / निर्जन] किले में विचरण [घूमते] करते समय मुझे ऐसा लगता है मानो मैं किसी भीमकाय [अत्यंत विशाल] जहाज की छत पर चल रहा हूँ।”
+              <span class="en">Quote by Huen Cason (Sir Hugh Casson): "While wandering through the deserted, abandoned fort of Chittor, I feel as though I am walking on the deck of a gigantic ship."</span></div>
+            <svg viewBox="0 0 160 64" width="150" height="60" aria-hidden="true" style="display:block;margin:8px auto 0">
+              <g class="bobG">
+                <path d="M30 40 h100 l-14 16 h-72 Z" fill="#c98a12"/>
+                <path d="M56 40 v-26 M96 40 v-30" stroke="#8a5a00" stroke-width="3"/>
+                <path d="M56 16 l26 8 -26 8 Z" fill="#f6ead2"/><path d="M96 12 l24 8 -24 8 Z" fill="#ffe9ad"/>
+                <path d="M56 12 v-8 l12 3 -12 4" fill="#ff9d2e" class="wave"/>
+              </g>
+              <path class="waveX" d="M-10 56 q14 -8 28 0 t28 0 t28 0 t28 0 t28 0 t28 0" stroke="#43d9c0" stroke-width="2.4" fill="none"/>
+              <path class="waveX" style="animation-delay:1.2s" d="M-16 62 q14 -7 28 0 t28 0 t28 0 t28 0 t28 0 t28 0" stroke="#5aa9ff" stroke-width="1.6" fill="none" opacity=".7"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="box fact">
+        <h5>🔍 नाम एवं वर्तनी सुधार (AI रीचेक — छात्र स्वयं भी जाँच लेवें)</h5>
+        <p>किताबों में टाइपिंग गलती व सुधारा गया (छात्र भी जाँच लेवें): किताबों में छपा नाम ‘हयून केसन’ गलत वर्तनी है; इनका शुद्ध ऐतिहासिक नाम प्रसिद्ध ब्रिटिश वास्तुकार ‘सर ह्यूज कैसन’ (Sir Hugh Casson) है। (नोट: चित्तौड़ दुर्ग पर ₹12 का डाक टिकट 29 दिसंबर, 2018 को जारी हुआ था।)
+          <span class="en">Typing error corrected (students should also verify): 'Huen Cason' printed in books is a transliteration error for British architect Sir Hugh Casson. (Note: The ₹12 stamp was issued on 29 December 2018.)</span></p>
+      </div>
+      <div class="box extra">
+        <h5>📚 अतिरिक्त ज्ञान (UNESCO Hill Forts Trick)</h5>
+        <p>21 जून 2013 को यूनेस्को में राजस्थान के 6 पहाड़ी दुर्ग शामिल हुए (ट्रिक: “चीकू गाजर आम” = चित्तौड़गढ़, कुंभलगढ़, गागरोन, जैसलमेर, रणथंभौर, आमेर)।
+          <span class="en">On 21 June 2013, 6 hill forts of Rajasthan entered UNESCO (Trick: Chittorgarh, Kumbhalgarh, Gagron, Jaisalmer, Ranthambore, Amer).</span></p>
+      </div>
+    </article>
+
+    <!-- ── विषय 5 : 971 ई. अभिलेख ── -->
+    <article class="topic">
+      <h3>5. विशेष – चित्तौड़ का लेख (971 ई.) (चित्तौड़गढ़ जिला, उदयपुर संभाग)
+        <span class="en-t">5. Special Highlight – Chittor Inscription (971 AD) (Chittorgarh District, Udaipur Division)</span>
+      </h3>
+      <div class="divider-lotus" aria-hidden="true"><svg><use href="#kalash"/></svg></div>
+      <div class="duo">
+        <figure class="art art-fig">
+          <svg class="scene" viewBox="0 0 460 300" role="img" aria-label="971 ई. शिलालेख एवं महावीर जिनालय">
+            <g style="color:#f2b632">
+              <use href="#kalash" x="106" y="34" width="24" height="24"/>
+              <use href="#kalash" x="146" y="28" width="28" height="28"/>
+              <use href="#kalash" x="190" y="34" width="24" height="24"/>
+            </g>
+            <path d="M84 70 h150 l14 14 v168 a8 8 0 0 1 -8 8 h-156 a8 8 0 0 1 -8 -8 v-174 Z" fill="url(#gStone)" stroke="#8a5a00" stroke-width="2"/>
+            <path d="M234 70 l14 14 h-14 Z" fill="#8a5a00" opacity=".55"/>
+            <g fill="#6b4f2a" opacity=".8">
+              <rect x="100" y="92" width="118" height="5" rx="2.5"/><rect x="100" y="108" width="104" height="5" rx="2.5"/>
+              <rect x="100" y="124" width="122" height="5" rx="2.5"/><rect x="100" y="140" width="96" height="5" rx="2.5"/>
+              <rect x="100" y="156" width="114" height="5" rx="2.5"/><rect x="100" y="172" width="88" height="5" rx="2.5"/>
+              <rect x="100" y="188" width="120" height="5" rx="2.5"/><rect x="100" y="204" width="72" height="5" rx="2.5"/>
+              <rect x="100" y="228" width="60" height="6" rx="3" fill="#8a5a00"/>
+            </g>
+            <rect class="sweep" x="90" y="72" width="34" height="188" fill="#fff" opacity=".25"/>
+            <path class="twinkle" d="M236 96 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z" fill="#ffe9ad"/>
+            <!-- महावीर जिनालय -->
+            <g>
+              <rect x="292" y="238" width="130" height="18" rx="4" fill="url(#gStone)"/>
+              <rect x="312" y="176" width="90" height="64" rx="4" fill="url(#gStone)" stroke="#8a5a00"/>
+              <path d="M320 178 C320 128 344 100 357 88 C370 100 394 128 394 178 Z" fill="url(#gGold)" stroke="#8a6a12"/>
+              <circle cx="357" cy="84" r="8" fill="#f2b632"/>
+              <path d="M357 76 l5 -12 h-10 Z" fill="#ffe9ad"/>
+              <path d="M357 62 v-16 l22 6 -22 7" fill="#ff9d2e" class="wave"/>
+              <path d="M342 240 v-36 a15 17 0 0 1 30 0 v36 Z" fill="#123a2c"/>
+              <use href="#lotus" x="345" y="196" width="24" height="24" style="color:#f2b632" class="bobG"/>
+              <circle cx="322" cy="196" r="3" fill="#8a5a00"/><circle cx="392" cy="196" r="3" fill="#8a5a00"/>
+            </g>
+            <path d="M30 272 H430" stroke="#3ecf8e" stroke-width="1.4" opacity=".5"/>
+            <rect x="30" y="280" width="400" height="9" fill="url(#jaliPat)" style="color:#3ecf8e" opacity=".5"/>
+          </svg>
+        </figure>
+        <div class="txt">
+          <ul class="royal">
+            <li><svg class="bul" aria-hidden="true"><use href="#kalash"/></svg>
+              <div class="hi"><b class="lead">अनोखी विशेषता (राजस्थान का एकमात्र):</b> इस प्रशस्ति [प्रशंसापरक शिलालेख] में देवालयों [मंदिरों] के भीतर स्त्रियों के प्रवेश को निषिद्ध [वर्जित / मना] बताया गया है — यह संपूर्ण राजस्थान का एकमात्र शिलालेख है, जिसमें स्त्रियों के मंदिर-प्रवेश को निषिद्ध बताया गया है।
+                <span class="en">Unique Feature (Only One in Rajasthan): This eulogistic inscription prohibits the entry of women into temples; it is the sole inscription in Rajasthan stating this restriction.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#lotus"/></svg>
+              <div class="hi"><b class="lead">प्राप्ति व संग्रहण स्थान:</b> 971 ई. का यह अभिलेख मूलतः चित्तौड़ (चित्तौड़गढ़ जिला, उदयपुर संभाग) से प्राप्त हुआ था, किंतु वर्तमान में यह अहमदाबाद (गुजरात) में संग्रहीत [सुरक्षित संकलित] है।
+                <span class="en">Discovery &amp; Repository: Dated 971 AD, this inscription was obtained from Chittor (Chittorgarh district, Udaipur division) and is presently preserved in Ahmedabad (Gujarat).</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#diya"/></svg>
+              <div class="hi"><b class="lead">महावीर जिनालय निर्माण:</b> इस शिलालेख में चित्तौड़ के तत्कालीन शासक नरवर्मा द्वारा महावीर जिनालय [भगवान महावीर का जैन मंदिर] बनवाने का स्पष्ट उल्लेख मिलता है।
+                <span class="en">Construction of Mahavir Jinalaya: It records the construction of a Mahavir Jinalaya (Jain temple) by Chittor's contemporary ruler Naravarma.</span></div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="box fact">
+        <h5>🔍 ऐतिहासिक कालक्रम सुधार (AI रीचेक — छात्र स्वयं भी जाँच लेवें)</h5>
+        <p>किताबों में गलती / कालक्रम स्पष्टीकरण (छात्र भी जाँच लेवें): मालवा के परमार शासक नरवर्मा का शासनकाल ऐतिहासिक रूप से 1094–1133 ई. (11वीं–12वीं सदी) था। प्रतीत होता है कि पुस्तकों में 971 ई. (वि.सं. 1028) की एकलिंगजी स्थित गुहिल शासक नरवाहन की ‘नाथ प्रशस्ति’ के साथ इसकी तिथि का मिश्रण हो गया है। (यह लेख अहमदाबाद के भारतीय मंदिर में संग्रहीत है।)
+          <span class="en">Chronology clarification (students should also verify): Paramara ruler Naravarman ruled Malwa during 1094–1133 AD; the 971 AD date in guides appears mixed up with the 971 AD (VS 1028) Eklingji Nath Prashasti of Naravahana. Preserved in Bharatiya Mandir, Ahmedabad.</span></p>
+      </div>
+      <div class="box trick">
+        <h5>💡 ट्रिक (971 AD Inscription Trick)</h5>
+        <p>“971 में नरवर्मा ने महावीर जिनालय रचाया; अहमदाबाद में सुरक्षित लेख ने स्त्रियों का मंदिर प्रवेश निषिद्ध बताया!”
+          <span class="en">Trick: "In 971 Naravarma built Mahavir Jinalaya; preserved in Ahmedabad, it alone prohibits women's temple entry!"</span></p>
+      </div>
+    </article>
+
+    <!-- ── विषय 6 : काव्य ── -->
+    <article class="topic">
+      <h3>6. इतिहासकार यदुनाथ सरकार एवं चित्तौड़गढ़ विषयक प्रसिद्ध काव्य
+        <span class="en-t">6. Historian Jadunath Sarkar &amp; Famous Verses on Chittorgarh Fort</span>
+      </h3>
+      <div class="divider-lotus" aria-hidden="true"><svg><use href="#peacock"/></svg></div>
+      <div class="duo">
+        <figure class="art art-fig">
+          <svg class="scene" viewBox="0 0 460 300" role="img" aria-label="काव्य-पोथी, मोरपंखी लेखनी एवं दीप">
+            <path d="M70 210 C120 190 180 190 228 206 L228 258 C180 242 120 242 70 260 Z" fill="#f6ead2" stroke="#c9a94f" stroke-width="2"/>
+            <path d="M390 210 C340 190 280 190 232 206 L232 258 C280 242 340 242 390 260 Z" fill="#efe0bd" stroke="#c9a94f" stroke-width="2"/>
+            <path d="M228 206 h4 v52 h-4 Z" fill="#8a5a00"/>
+            <g fill="#6b5f86" opacity=".75">
+              <rect x="92" y="216" width="104" height="4" rx="2"/><rect x="92" y="228" width="90" height="4" rx="2"/><rect x="92" y="240" width="110" height="4" rx="2"/>
+              <rect x="258" y="216" width="104" height="4" rx="2"/><rect x="258" y="228" width="90" height="4" rx="2"/><rect x="258" y="240" width="70" height="4" rx="2"/>
+            </g>
+            <path class="dashline" d="M258 252 h96" stroke="#8a5a00" stroke-width="2" fill="none"/>
+            <!-- मोरपंखी लेखनी -->
+            <g class="write">
+              <path d="M310 60 C336 84 344 128 330 176 L318 196 L312 174 C300 130 300 90 310 60 Z" fill="url(#gTeal)"/>
+              <path d="M312 66 C322 96 326 136 320 176" stroke="#0e5f52" stroke-width="2" fill="none"/>
+              <ellipse cx="318" cy="92" rx="7" ry="11" fill="#123a2c"/>
+              <circle cx="318" cy="90" r="3.6" fill="#ffd166"/>
+              <path d="M318 196 l-6 14 8 -2 Z" fill="#8a5a00"/>
+            </g>
+            <path d="M296 214 q10 -8 22 -4" stroke="#3a2f6b" stroke-width="2" fill="none"/>
+            <rect x="286" y="216" width="26" height="18" rx="4" fill="#3a2f6b"/>
+            <ellipse cx="299" cy="216" rx="13" ry="4" fill="#5a4a9b"/>
+            <!-- दीप -->
+            <use href="#diya" x="104" y="150" width="44" height="44" style="color:#f2b632"/>
+            <path class="flick" d="M126 138 c7 9 10 14 10 19 0 6-4 10-10 10 s-10-4-10-10 c0-5 3-10 10-19Z" fill="url(#gSaff)"/>
+            <circle cx="126" cy="152" r="26" fill="url(#gHalo)" class="twinkle"/>
+            <!-- तैरते शब्द -->
+            <text class="floatWord" x="180" y="120" fill="#ffd166" font-size="20" font-weight="800" font-family="serif">वीर</text>
+            <text class="floatWord fw2" x="230" y="90" fill="#7ce8d5" font-size="18" font-weight="800" font-family="serif">शौर्य</text>
+            <path class="twinkle tw2" d="M400 120 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" fill="#ffe9ad"/>
+            <path d="M40 278 H420" stroke="#f2b632" stroke-width="1.4" opacity=".5"/>
+          </svg>
+        </figure>
+        <div class="txt">
+          <h4>🖋️ इतिहासकार यदुनाथ सरकार का कथन</h4>
+          <div class="quote">
+            <div class="hi">“मेवाड़ में यदि किसी ने हल्दीघाटी (राजसमंद जिला, उदयपुर संभाग) और चित्तौड़गढ़ (चित्तौड़गढ़ जिला, उदयपुर संभाग) को देख लिया तो समझ लो, उसने सब कुछ देख लिया और यदि इन्हें नहीं देखा तो सब कुछ देखने पर भी समझो उसने कुछ नहीं देखा।”
+              <span class="en">"In Mewar, if someone has seen Haldighati (Rajsamand district, Udaipur division) and Chittorgarh (Chittorgarh district, Udaipur division), understand that they have seen everything; and if they haven't seen these, despite seeing all else, they have seen nothing."</span></div>
+          </div>
+          <h4>📜 चित्तौड़गढ़ दुर्ग पर प्रसिद्ध लोक-दोहा</h4>
+          <div class="verse">
+            “जठे झड़या जयमल कल्ला, छतरी छतरां मोड़।<br>कमधज कट बणियां कमंध, गढ़ थारे चित्तौड़॥”
+            <span class="en">"Where Jaimal and Kalla fell, adorned by chhatris like crowns of warriors; where Rathores (Kamdhaj) fought on even as headless trunks (Kamandh)—such is your fort, O Chittor!"</span>
+          </div>
+          <p class="meaning">[सरल अर्थ: हे चित्तौड़गढ़! जहाँ जयमल व कल्ला वीरता से लड़े और क्षत्रियों के सिरमौर रूपी छतरियाँ सुशोभित हैं; जहाँ कमधज [राठौड़ वीर] कटकर बिना सिर के धड़ [कमंध] बनकर भी लड़े।]
+            <span class="en">Simple meaning: Honours Jaimal and Kalla Rathore who fought valiantly even after fatal wounds at Chittorgarh.</span></p>
+          <h4>🎶 श्यामनारायण पाण्डेय की कविता ‘पूजन’</h4>
+          <div class="verse">
+            “इधर प्रयाग न गंगासागर, इधर न रामेश्वर काशी<br>इधर कहाँ है तीर्थ तुम्हारा, कहाँ चले तुम सन्यासी।<br>मुझे न जाना गंगासागर, मुझे न रामेश्वर काशी<br>तीर्थराज चित्तौड़ देखने को, मेरी आँखे प्यासी॥”
+            <span class="en">"Here lies neither Prayag nor Gangasagar, neither Rameshwar nor Kashi; where is your pilgrimage here, O ascetic? — I wish not to go to Gangasagar, Rameshwar or Kashi; my eyes thirst only to behold Chittor, the King of Pilgrimages."</span>
+          </div>
+        </div>
+      </div>
+      <div class="box fact">
+        <h5>🔍 कविता वर्तनी व मूल ग्रंथ सुधार (AI रीचेक — छात्र स्वयं भी जाँच लेवें)</h5>
+        <p>किताबों में वर्तनी गलती व सुधारा गया (छात्र भी जाँच लेवें): (1) शुद्ध वर्तनी: ‘सन्यासी’ → ‘संन्यासी’ तथा ‘आँखे’ → ‘आँखें’। (2) दूसरी पंक्ति का मूल काव्य पाठ: “कहाँ किधर है तीर्थ तुम्हारा, कहाँ चले तुम संन्यासी?”। (3) यह अंश मूलतः श्यामनारायण पाण्डेय के महाकाव्य ‘जौहर’ (1944 ई.) की ‘पहली चिनगारी’ से है (संकलनों में इसे ‘पूजन’ शीर्षक भी मिलता है)।
+          <span class="en">Spelling &amp; source corrected (students should also verify): 'सन्यासी' → 'संन्यासी', 'आँखे' → 'आँखें'; original line 2 reads "कहाँ किधर है तीर्थ तुम्हारा..."; originally from 'Pehli Chingari' of Shyamnarayan Pandey's epic 'Jauhar' (1944).</span></p>
+      </div>
+    </article>
+
+    <!-- ── विषय 7 : गोरा-बादल साहित्य ── -->
+    <article class="topic">
+      <h3>7. गोरा-बादल विषयक प्रमुख साहित्यिक रचनाएँ (अंतिम खंड)
+        <span class="en-t">7. Major Literary Works on Gora-Badal (Final Section)</span>
+      </h3>
+      <div class="divider-lotus" aria-hidden="true"><svg><use href="#pagdi"/></svg></div>
+      <div class="duo">
+        <figure class="art art-fig">
+          <svg class="scene" viewBox="0 0 460 300" role="img" aria-label="गोरा-बादल : दो पगड़ियाँ, भाले एवं चउपई पोथी">
+            <path d="M150 210 L310 70 M310 210 L150 70" stroke="#c98a12" stroke-width="5" stroke-linecap="round"/>
+            <path d="M310 70 l16 -18 -4 24 Z" fill="#f2b632"/><path d="M150 70 l-16 -18 4 24 Z" fill="#f2b632"/>
+            <circle cx="230" cy="140" r="58" fill="url(#gHalo)"/>
+            <use href="#pagdi" x="150" y="86" width="64" height="64" style="color:#f2b632" class="bobG"/>
+            <use href="#pagdi" x="248" y="86" width="64" height="64" style="color:#43d9c0" class="bobG bobG2"/>
+            <path class="twinkle" d="M182 74 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" fill="#ffe9ad"/>
+            <path class="twinkle tw2" d="M282 74 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" fill="#ffe9ad"/>
+            <!-- चउपई पोथी -->
+            <g>
+              <path d="M120 216 C170 200 290 200 340 216 L340 262 C290 246 170 246 120 262 Z" fill="#f6ead2" stroke="#c9a94f" stroke-width="2"/>
+              <circle cx="120" cy="238" r="12" fill="#e8d9b8" stroke="#c9a94f"/><circle cx="340" cy="238" r="12" fill="#e8d9b8" stroke="#c9a94f"/>
+              <g fill="#6b5f86" opacity=".8">
+                <rect x="150" y="218" width="160" height="4.6" rx="2.3"/><rect x="150" y="230" width="140" height="4.6" rx="2.3"/>
+                <rect x="150" y="242" width="152" height="4.6" rx="2.3"/><rect x="150" y="254" width="110" height="4.6" rx="2.3"/>
+              </g>
+            </g>
+            <use href="#peacock" x="366" y="150" width="52" height="52" style="color:#43d9c0" class="bobG"/>
+            <use href="#sword" x="66" y="150" width="44" height="44" style="color:#f2b632" class="bobG bobG2"/>
+            <path d="M40 280 H420" stroke="#3ecf8e" stroke-width="1.4" opacity=".5"/>
+          </svg>
+        </figure>
+        <div class="txt">
+          <ul class="royal">
+            <li><svg class="bul" aria-hidden="true"><use href="#pagdi"/></svg>
+              <div class="hi"><b class="lead">गोरा बादल पद्मिणी चउपई</b> — इस ऐतिहासिक काव्य के रचयिता हेमरत्न हैं।
+                <span class="en">Gora Badal Padmini Chaupai — Authored by Hemratna.</span></div></li>
+            <li><svg class="bul" aria-hidden="true"><use href="#sword"/></svg>
+              <div class="hi"><b class="lead">गोरा बादल (कविता)</b> — इस वीर रस कविता के रचयिता पं. नरेन्द्र मिश्रा हैं।
+                <span class="en">Gora Badal (Poem) — Composed by Pt. Narendra Mishra.</span></div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="box fact">
+        <h5>🔍 रचनाकार नाम सुधार (AI रीचेक — छात्र स्वयं भी जाँच लेवें)</h5>
+        <p>किताबों में गलती / नाम सुधारा गया (छात्र भी जाँच लेवें): मेवाड़ के राजकवि व ‘गोरा बादल’ खंडकाव्य के रचयिता का शुद्ध साहित्यिक नाम पं. नरेन्द्र मिश्र है (न कि मिश्रा), तथा ‘गोरा बादल पद्मिणी चउपई’ के रचयिता हेमरत्न सूरि (1589 ई.) हैं।
+          <span class="en">Name corrected (students should also verify): The poet's standard literary name is Pt. Narendra Mishra (not मिश्रा), and Hemratna's full name is Hemratna Suri (1589 AD).</span></p>
+      </div>
+      <div class="box trick">
+        <h5>💡 ट्रिक (Literary Works Trick)</h5>
+        <p>“चउपई हेम (हेमरत्न) ने गाई, कविता नरेन्द्र (पं. नरेन्द्र मिश्र) ने सुनाई!”
+          <span class="en">Trick: "Hemratna composed the Chaupai; Pt. Narendra Mishra composed the poem!"</span></p>
+      </div>
+      <div class="box extra">
+        <h5>📚 अतिरिक्त ज्ञान (Extra Literary Knowledge)</h5>
+        <p>कवि हेमरत्न (हेमरत्न सूरि) द्वारा 1589 ई. के आसपास रचित 'गोरा बादल पद्मिणी चउपई' राजस्थानी डिंगल परंपरा का अमूल्य काव्य है; वहीं श्यामनारायण पाण्डेय के महाकाव्य 'हल्दीघाटी' व 'जौहर' भी इसी मेवाड़ी शौर्य को समर्पित हैं।
+          <span class="en">Hemratna Suri's 'Gora Badal Padmini Chaupai' (c. 1589 AD) is a gem of Rajasthani literature, while Shyamnarayan Pandey's epics 'Haldighati' and 'Jauhar' also celebrate Mewar's valour.</span></p>
+      </div>
+    </article>
+
+    <div class="page-foot">
+      <span><b>Osho Series</b> • प्रस्तुतकर्ता :- अभिषेक</span>
+      <span>विश्व विरासत, 971 ई. लेख, काव्य एवं साहित्य</span>
+      <span>पृष्ठ क्रमांक : 349</span>
+    </div>
+  </section>
+
+  <!-- ═══ अंतिम नोट ═══ -->
+  <div class="final-notes">
+    <div class="sec-warn">
+      🔒 सुरक्षा चेतावनी: सुरक्षा के लिए केवल हमारे आधिकारिक Telegram चैनल से डाउनलोड किए गए HTML का ही उपयोग करें; किसी अन्य स्रोत या व्यक्ति से प्राप्त HTML को न खोलें, उसमें वायरस या फ़ोन हैक होने का ख़तरा हो सकता है
+      <span class="en">Security Warning: For your safety, use only HTML files downloaded from our official Telegram channel; do not open HTML files received from any other source or person, as they may carry the risk of viruses or phone hacking.</span>
+    </div>
+    <div class="disclaimer">
+      नोट- अस्वीकरण (Disclaimer): इस वीडियो या html में दी गई जानकारी पूरी तरह से रिसर्च पर आधारित है, फिर भी हम इसकी शत-प्रतिशत सटीकता का दावा नहीं करते। इसे देखने के बाद किए गए किसी भी कार्य या उससे होने वाली हानि के लिए यह चैनल या क्रिएटर उत्तरदायी नहीं है।
+      <span class="en">Note - Disclaimer: The information provided in this video or HTML is entirely based on research; however, we do not claim 100% accuracy. This channel or creator is not responsible for any action taken or loss incurred after viewing it.</span>
+    </div>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  "use strict";
+  /* ── थीम-चक्र : शाही रंग बदल-बदल कर (लाल नहीं) ── */
+  var themes=[
+    {name:"शाही स्वर्ण", acc:"#ffc94d", acc2:"#43d9c0", glow:"rgba(255,201,77,.34)", line:"rgba(255,201,77,.28)"},
+    {name:"नीलम दरबार", acc:"#7db4ff", acc2:"#ffc94d", glow:"rgba(125,180,255,.32)", line:"rgba(125,180,255,.3)"},
+    {name:"पन्ना लोक",  acc:"#43d9a0", acc2:"#ffd166", glow:"rgba(67,217,160,.3)",  line:"rgba(67,217,160,.3)"},
+    {name:"केसरिया सभा",acc:"#ff9d2e", acc2:"#ffd166", glow:"rgba(255,157,46,.32)", line:"rgba(255,157,46,.3)"}
+  ];
+  var ti=0, root=document.documentElement;
+  var themeBtn=document.getElementById("themeBtn");
+  themeBtn.addEventListener("click",function(){
+    ti=(ti+1)%themes.length; var t=themes[ti];
+    root.style.setProperty("--acc",t.acc);
+    root.style.setProperty("--acc2",t.acc2);
+    root.style.setProperty("--glow",t.glow);
+    root.style.setProperty("--line",t.line);
+    themeBtn.textContent="🎨 थीम: "+t.name;
+  });
+
+  /* ── एनीमेशन विराम (हल्का डिवाइस मोड) ── */
+  var calmBtn=document.getElementById("calmBtn");
+  var calm=false;
+  function setCalm(v){
+    calm=v;
+    document.body.classList.toggle("calm",calm);
+    calmBtn.textContent=calm?"🌙 एनीमेशन: विराम":"✨ एनीमेशन: चालू";
+    if(calm){stopDust();}else{startDust();}
+  }
+  calmBtn.addEventListener("click",function(){setCalm(!calm);});
+  if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches){setCalm(true);}
+
+  /* ── PDF ── */
+  document.getElementById("printBtn").addEventListener("click",function(){window.print();});
+
+  /* ── हीरो स्वर्ण-रज कण : अति हल्का Canvas (22 कण, 30fps, DPR≤1.5) ── */
+  var cv=document.getElementById("dust"), ctx=null, W=0, H=0, parts=[], raf=0, last=0, visible=true, running=false;
+  try{ctx=cv.getContext("2d");}catch(e){ctx=null;}
+  function sizeCanvas(){
+    if(!cv||!ctx)return;
+    var r=cv.parentElement.getBoundingClientRect();
+    var dpr=Math.min(window.devicePixelRatio||1,1.5);
+    W=Math.max(1,Math.round(r.width)); H=Math.max(1,Math.round(r.height));
+    cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  function seed(){
+    parts=[];
+    for(var i=0;i<22;i++){
+      parts.push({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*2.2,
+        s:.15+Math.random()*.35,ph:Math.random()*6.28,tw:.5+Math.random()*1.5});
+    }
+  }
+  function frame(t){
+    if(!running)return;
+    raf=requestAnimationFrame(frame);
+    if(t-last<33)return; /* ~30fps */
+    last=t;
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<parts.length;i++){
+      var p=parts[i];
+      p.y-=p.s; p.ph+=.02*p.tw;
+      p.x+=Math.sin(p.ph)*.3;
+      if(p.y<-6){p.y=H+6;p.x=Math.random()*W;}
+      var a=.25+.55*Math.abs(Math.sin(p.ph*1.4));
+      ctx.beginPath();
+      ctx.fillStyle="rgba(255,214,110,"+a.toFixed(2)+")";
+      ctx.arc(p.x,p.y,p.r,0,6.283);
+      ctx.fill();
+    }
+  }
+  function startDust(){
+    if(!ctx||running||calm||document.hidden||!visible)return;
+    running=true; last=0; raf=requestAnimationFrame(frame);
+  }
+  function stopDust(){
+    running=false;
+    if(raf){cancelAnimationFrame(raf);raf=0;}
+    if(ctx)ctx.clearRect(0,0,W,H);
+  }
+  if(ctx){
+    sizeCanvas(); seed();
+    var rT=0;
+    window.addEventListener("resize",function(){
+      clearTimeout(rT);
+      rT=setTimeout(function(){sizeCanvas();seed();},180);
+    },{passive:true});
+    document.addEventListener("visibilitychange",function(){
+      if(document.hidden){stopDust();}else{startDust();}
+    });
+    if("IntersectionObserver" in window){
+      /* केवल सजावटी कण रोकने हेतु — सामग्री सदैव दृश्य रहती है */
+      new IntersectionObserver(function(en){
+        visible=en[0].isIntersecting;
+        if(visible){startDust();}else{stopDust();}
+      },{threshold:.04}).observe(cv.parentElement);
+    }
+    startDust();
+  }
+})();
+</script>
+</body>
+</html>
