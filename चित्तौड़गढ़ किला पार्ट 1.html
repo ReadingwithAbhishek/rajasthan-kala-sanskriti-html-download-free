@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Osho Series | चित्तौड़गढ़ दुर्ग - राजस्थान कला एवं संस्कृति</title>
+<style>
+/* ═══════════════ शाही रंग-प्रणाली (Royal Palette — No Red) ═══════════════ */
+:root{
+  --bg0:#171233; --bg1:#241b52; --bg2:#0e2a3f;
+  --gold:#e9b949; --gold2:#f6d87c; --gold3:#b98a2f; --goldDk:#7a5a10;
+  --saff:#ef9422; --amber:#c97a12;
+  --peacock:#12707a; --peacock2:#1ba8a0; --blue:#2f6fb3;
+  --emerald:#2e8b57; --emerald2:#3fae6e;
+  --paper:#f7edd8; --paper2:#efe0c2; --ivory:#fdf6e6;
+  --ink:#2c2150; --ink2:#5a4a80; --ink3:#7a6aa0;
+  --ok:#2e8b57; --warn:#c97a12; --danger:#b45309; --info:#12707a;
+  --line:rgba(185,138,47,.4); --glass:rgba(255,255,255,.055);
+  --shadow:0 24px 60px -28px rgba(5,3,20,.75);
+  --hiFont:"Nirmala UI","Noto Sans Devanagari","Mangal","Kokila",system-ui,"Segoe UI",sans-serif;
+  --enFont:Georgia,"Palatino Linotype","Times New Roman",serif;
+}
+body[data-theme="usha"]{ --bg0:#4a3212; --bg1:#6e4a16; --bg2:#20443a; }
+body[data-theme="neelam"]{ --bg0:#0c2b33; --bg1:#12414c; --bg2:#1a2a52; }
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:14px;scrollbar-color:var(--gold) #14102e}
+body{
+  font-family:var(--hiFont); color:var(--ink); background-color:var(--bg0);
+  transition:background-color 2.4s ease; position:relative;
+  overflow-x:clip; line-height:1.8; -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--gold);color:#241a08}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:#14102e;border-left:1px solid rgba(233,185,73,.25)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--gold2),var(--gold3));border-radius:8px;border:2px solid #14102e}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--saff),var(--amber))}
+a{color:var(--peacock2)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+img,svg,canvas{max-width:100%;display:block}
+
+/* ═══ पृष्ठभूमि सजावट (static, ultra-light) ═══ */
+.bg-decor{position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+   radial-gradient(1100px 560px at 88% -4%, rgba(233,185,73,.16), transparent 62%),
+   radial-gradient(900px 520px at -8% 26%, rgba(27,168,160,.14), transparent 60%),
+   radial-gradient(1000px 640px at 55% 108%, rgba(239,148,34,.12), transparent 62%),
+   radial-gradient(700px 420px at 12% 74%, rgba(47,111,179,.12), transparent 60%),
+   linear-gradient(163deg,var(--bg1),var(--bg0) 46%,var(--bg2));
+  transition:opacity 2s;
+}
+.bg-decor::after{content:"";position:absolute;inset:0;opacity:.5;
+  background-image:radial-gradient(rgba(233,185,73,.10) 1px, transparent 1.6px);
+  background-size:34px 34px;}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(12px,2.5vw,28px)}
+
+/* ═══ शीर्ष पट्टी — static (स्क्रॉल के साथ ऊपर जाती है, चिपकती नहीं) ═══ */
+.topbar{position:relative;z-index:5;border-bottom:1px solid rgba(233,185,73,.35);
+  background:linear-gradient(180deg,rgba(20,14,48,.85),rgba(20,14,48,.55));}
+.topbar-in{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;color:var(--gold2);text-decoration:none}
+.brand .logo{width:44px;height:44px;color:var(--gold);animation:spin 26s linear infinite}
+.brand b{font-size:19px;letter-spacing:.5px;display:block;line-height:1.3}
+.brand small{color:#cbbde9;font-size:12px;display:block}
+.brand .om{font-size:26px;color:var(--saff);text-shadow:0 0 14px rgba(239,148,34,.7);animation:glowPulse 3.4s ease-in-out infinite}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.nav a{color:#e8ddc4;text-decoration:none;font-size:14px;font-weight:600;padding:7px 12px;border-radius:999px;border:1px solid transparent;transition:.25s}
+.nav a:hover{color:var(--gold2);border-color:rgba(233,185,73,.5);background:rgba(233,185,73,.08)}
+.nav a[aria-current="true"]{color:#241a08;background:linear-gradient(135deg,var(--gold2),var(--saff));border-color:var(--gold3)}
+.top-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.theme-dots{display:flex;gap:6px;padding:5px 8px;border:1px solid rgba(233,185,73,.35);border-radius:999px;background:rgba(0,0,0,.25)}
+.theme-dots button{width:22px;height:22px;border-radius:50%;border:2px solid rgba(255,255,255,.35);cursor:pointer;transition:.25s;padding:0}
+.theme-dots button:hover{transform:scale(1.15)}
+.theme-dots button[aria-pressed="true"]{border-color:var(--gold2);box-shadow:0 0 0 3px rgba(233,185,73,.35)}
+.td-ratri{background:linear-gradient(135deg,#241b52,#0e2a3f)}
+.td-usha{background:linear-gradient(135deg,#8a5a1c,#2a4a3a)}
+.td-neelam{background:linear-gradient(135deg,#12414c,#1a2a52)}
+.btn{font-family:var(--hiFont);cursor:pointer;border-radius:999px;font-weight:700;font-size:13.5px;padding:8px 15px;border:1px solid var(--gold3);transition:transform .2s, box-shadow .2s;text-decoration:none;display:inline-flex;align-items:center;gap:7px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px -8px rgba(233,185,73,.6)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--saff));color:#241a08}
+.btn-ghost{background:rgba(233,185,73,.1);color:var(--gold2)}
+
+/* ═══ नायक शीर्षक (Hero) ═══ */
+.hero{position:relative;text-align:center;padding:clamp(34px,6vw,72px) 0 clamp(30px,5vw,56px);overflow:clip}
+.hero-mandala{position:absolute;left:50%;top:52%;width:min(680px,92vw);aspect-ratio:1;transform:translate(-50%,-50%);color:var(--gold);opacity:.16;pointer-events:none}
+.hero-mandala.m1{animation:spin 90s linear infinite}
+.hero-mandala.m2{width:min(460px,70vw);color:var(--peacock2);opacity:.14;animation:spinRev 70s linear infinite}
+.hero-om{font-size:clamp(34px,5vw,52px);color:var(--saff);text-shadow:0 0 22px rgba(239,148,34,.8),0 0 46px rgba(233,185,73,.4);animation:glowPulse 3.2s ease-in-out infinite;position:relative}
+.hero h1{position:relative;font-size:clamp(30px,6.2vw,64px);line-height:1.35;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(100deg,var(--gold2) 10%,var(--saff) 38%,var(--gold) 62%,var(--peacock2) 95%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 3px 14px rgba(233,185,73,.35));padding:6px 0;}
+.hero h1 .h-sub{display:block;font-size:clamp(19px,3.4vw,34px);font-weight:700}
+.hero-tag{position:relative;color:#e8ddc4;font-size:clamp(13px,1.6vw,16px);margin-top:8px}
+.hero-chips{position:relative;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.hero-chips a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--gold2);font-weight:700;font-size:13.5px;padding:8px 16px;border-radius:999px;border:1px solid rgba(233,185,73,.5);background:rgba(20,14,48,.55);transition:.25s}
+.hero-chips a:hover{background:linear-gradient(135deg,rgba(233,185,73,.25),rgba(27,168,160,.2));transform:translateY(-2px)}
+.hero-chips svg{width:17px;height:17px}
+.diya-float{position:absolute;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle,var(--gold2),var(--saff));box-shadow:0 0 12px 3px rgba(239,148,34,.55);animation:floatUp 13s ease-in-out infinite;pointer-events:none}
+.df1{left:8%;top:70%}.df2{left:16%;top:30%;animation-delay:-4s;animation-duration:16s}
+.df3{right:9%;top:64%;animation-delay:-8s}.df4{right:18%;top:26%;animation-delay:-2s;animation-duration:18s}
+.df5{left:44%;top:82%;animation-delay:-6s;animation-duration:15s}.df6{right:38%;top:14%;animation-delay:-10s}
+.scroll-cue{margin:26px auto 0;width:26px;height:40px;border:2px solid rgba(233,185,73,.6);border-radius:14px;position:relative}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:7px;width:5px;height:9px;margin-left:-2.5px;border-radius:4px;background:var(--gold2);animation:cue 1.8s ease-in-out infinite}
+
+/* ═══ पृष्ठ-शीट (Royal Paper Sheets) ═══ */
+.sheet{position:relative;margin:clamp(22px,4vw,44px) auto;border-radius:18px;border:1px solid var(--gold3);
+  background:linear-gradient(180deg,#fbf4e4,var(--paper) 140px,var(--paper2));
+  box-shadow:var(--shadow), inset 0 0 0 1px rgba(255,255,255,.55);
+  padding:clamp(16px,3vw,42px);scroll-margin-top:14px;}
+.sheet::before{content:"";position:absolute;inset:9px;border:1px dashed rgba(185,138,47,.55);border-radius:12px;pointer-events:none}
+.sheet::after{content:"";position:absolute;right:0;bottom:0;width:0;height:0;border-style:solid;border-width:0 0 34px 34px;border-color:transparent transparent rgba(185,138,47,.35) transparent;border-radius:0 0 18px 0;pointer-events:none}
+.corner{position:absolute;width:52px;height:52px;color:var(--gold3);opacity:.9;pointer-events:none}
+.c-tl{top:5px;left:5px}.c-tr{top:5px;right:5px;transform:scaleX(-1)}
+.c-bl{bottom:5px;left:5px;transform:scaleY(-1)}.c-br{bottom:5px;right:5px;transform:scale(-1)}
+.jali-band{width:100%;height:24px;color:var(--gold3);opacity:.85;margin-bottom:12px}
+.sheet-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:6px 4px 16px;border-bottom:2px solid var(--line);margin-bottom:18px}
+.sh-brand{display:flex;align-items:center;gap:10px}
+.sh-brand .om{font-size:30px;color:var(--amber);text-shadow:0 1px 0 #fff;animation:glowPulse 3.6s ease-in-out infinite}
+.sh-brand b{color:var(--goldDk);font-size:17px;display:block;line-height:1.4}
+.sh-brand small{color:var(--ink2);font-size:12.5px;display:block}
+.sh-title{flex:1 1 260px;text-align:center;min-width:220px}
+.sh-title h2{font-size:clamp(17px,2.4vw,24px);color:var(--ink);line-height:1.5}
+.sh-title .ribbon{display:inline-block;margin-top:5px;height:5px;width:min(240px,70%);border-radius:4px;background:linear-gradient(90deg,transparent,var(--gold),var(--saff),var(--peacock2),transparent)}
+.page-badge{background:linear-gradient(135deg,var(--gold2),var(--saff));color:#241a08;font-weight:800;font-size:13.5px;padding:8px 16px;border-radius:12px;border:1px solid var(--gold3);box-shadow:0 5px 14px -6px rgba(185,138,47,.7);white-space:nowrap;animation:badgeGlow 4s ease-in-out infinite}
+.sheet-foot{margin-top:26px;padding-top:14px;border-top:2px solid var(--line);display:flex;gap:10px 22px;flex-wrap:wrap;justify-content:space-between;color:var(--ink2);font-size:13px;font-weight:600}
+.sheet-foot .fp{color:var(--goldDk)}
+
+/* ═══ दृश्य-चित्र (Scenes) ═══ */
+.scene-wrap{position:relative;border-radius:14px;overflow:hidden;border:2px solid var(--gold3);box-shadow:0 14px 34px -18px rgba(20,14,48,.6), inset 0 0 0 1px rgba(255,255,255,.3);background:#1c1540}
+.scene-wrap svg{width:100%;height:auto}
+.stat-chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:16px 0 10px}
+.stat-chip{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,#fff8e6,#f3e2ba);border:1px solid var(--gold3);border-left:5px solid var(--saff);color:var(--ink);font-weight:700;font-size:clamp(12.5px,1.5vw,15px);padding:9px 16px;border-radius:999px;box-shadow:0 6px 16px -8px rgba(185,138,47,.55);transition:transform .25s, box-shadow .25s}
+.stat-chip:hover{transform:translateY(-2px) scale(1.01);box-shadow:0 10px 24px -8px rgba(233,185,73,.7)}
+.stat-chip svg{width:19px;height:19px;color:var(--amber);animation:bob 2.8s ease-in-out infinite}
+.fig-cap{text-align:center;margin:12px auto 4px;max-width:900px}
+.fig-cap .hi{font-size:clamp(14px,1.7vw,16.5px)}
+.fig-cap .en{border:none;padding-top:2px}
+
+/* ═══ खंड शीर्षक (Jharokha Arch Heads) ═══ */
+.arch-head{position:relative;text-align:center;margin:34px auto 20px;padding:20px 14px 14px;max-width:760px}
+.arch-head .arch-bg{position:absolute;inset:0;width:100%;height:100%;color:var(--gold3);opacity:.5;pointer-events:none}
+.arch-head h3{position:relative;font-size:clamp(17px,2.5vw,23px);color:var(--goldDk);line-height:1.6}
+.arch-head .en-sub{position:relative;font-family:var(--enFont);font-style:italic;color:var(--peacock);font-size:clamp(12px,1.5vw,14.5px);margin-top:3px}
+.arch-head .tassels{display:flex;justify-content:center;gap:26px;margin-top:6px}
+.arch-head .tassels svg{width:15px;height:22px;color:var(--saff);animation:swing 3.2s ease-in-out infinite;transform-origin:top center}
+.arch-head .tassels svg:nth-child(2){animation-delay:-1.1s;color:var(--peacock2)}
+.arch-head .tassels svg:nth-child(3){animation-delay:-2.2s}
+
+/* ═══ बिंदु-सूचियाँ (Animated Royal Bullets) ═══ */
+.duo{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,.9fr);gap:20px;align-items:start}
+.pts{list-style:none;display:grid;gap:13px}
+.pt{display:flex;gap:13px;align-items:flex-start;padding:13px 16px;border-radius:12px;border:1px solid rgba(185,138,47,.35);border-left:4px solid var(--gold);
+  background:linear-gradient(180deg,rgba(255,255,255,.7),rgba(255,244,214,.42));
+  transition:transform .25s ease, box-shadow .25s ease;}
+.pt:hover{transform:translateY(-2px) scale(1.006);box-shadow:0 12px 26px -14px rgba(185,138,47,.75),0 0 0 1px rgba(233,185,73,.4)}
+.mk{flex:0 0 30px;width:30px;height:30px;color:var(--amber);margin-top:3px;animation:bob 2.7s ease-in-out infinite;filter:drop-shadow(0 2px 3px rgba(185,138,47,.45))}
+.mk svg{width:100%;height:100%;animation:spin 9s linear infinite}
+.pt:nth-child(2n) .mk{animation-delay:-1.3s}
+.pt:nth-child(3n) .mk{animation-delay:-.7s;color:var(--peacock)}
+.pt:nth-child(3n) .mk svg{animation-duration:12s}
+.mk.sway svg{animation:sway 3.4s ease-in-out infinite}
+.mk.sway2 svg{animation:sway 4.2s ease-in-out infinite reverse}
+.hi{font-weight:600;color:var(--ink);line-height:1.9;font-size:clamp(14.5px,1.6vw,17px)}
+.en{color:var(--ink2);font-family:var(--enFont);font-style:italic;line-height:1.65;font-size:clamp(12.5px,1.25vw,14px);margin-top:7px;border-top:1px dotted rgba(90,74,128,.4);padding-top:6px}
+.side-art{display:grid;gap:16px;position:relative}
+.art-card{border-radius:14px;border:1px solid rgba(185,138,47,.45);background:linear-gradient(160deg,#fffaf0,#f4e6c6);padding:12px;box-shadow:0 10px 24px -14px rgba(20,14,48,.4);transition:transform .25s, box-shadow .25s}
+.art-card:hover{transform:scale(1.015);box-shadow:0 14px 30px -12px rgba(233,185,73,.6)}
+.art-card svg{width:100%;height:auto}
+.art-label{text-align:center;font-size:12.5px;font-weight:700;color:var(--goldDk);margin-top:8px;letter-spacing:.3px}
+
+/* ═══ ज्ञान-पेटियाँ (Boxes) ═══ */
+.box{position:relative;border-radius:14px;padding:16px 18px 15px;margin-top:18px;border:1px solid;transition:transform .25s, box-shadow .25s}
+.box:hover{transform:translateY(-2px);box-shadow:0 14px 30px -16px rgba(20,14,48,.5)}
+.box-title{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(14.5px,1.8vw,17px);line-height:1.7;margin-bottom:9px}
+.box-title .b-ic{flex:0 0 26px;width:26px;height:26px;animation:swing 3s ease-in-out infinite;transform-origin:top center}
+.box p{font-size:clamp(13.5px,1.5vw,15.5px);line-height:1.9;color:var(--ink)}
+.box p + p{margin-top:8px}
+.box .en{font-size:clamp(12px,1.2vw,13.5px)}
+.box-fix{background:linear-gradient(160deg,#fff6dd,#fbe9bd);border-color:#d9a83f;border-left:6px solid var(--warn)}
+.box-fix .box-title{color:#8a5a10}.box-fix .b-ic{color:var(--warn)}
+.box-trick{background:linear-gradient(150deg,#eafaf0,#fdf6df);border-color:#4d9b70;border-left:6px solid var(--ok)}
+.box-trick .box-title{color:#1d5c3a}.box-trick .b-ic{color:var(--emerald)}
+.box-extra{background:linear-gradient(150deg,#e4f5f5,#efe9fb);border-color:#3d8a92;border-left:6px solid var(--info)}
+.box-extra .box-title{color:#0d4a52}.box-extra .b-ic{color:var(--peacock)}
+.fix-line{display:flex;gap:10px;align-items:flex-start}
+.fix-line .mini{flex:0 0 20px;width:20px;height:20px;color:var(--warn);margin-top:5px;animation:bob 2.5s ease-in-out infinite}
+.fix-line:nth-child(odd) .mini{animation-delay:-1.2s}
+.trick-quote{font-weight:800;color:var(--goldDk);background:rgba(233,185,73,.16);border:1px dashed var(--gold3);border-radius:10px;padding:10px 14px;font-size:clamp(14px,1.7vw,16.5px)}
+.box-extra .with-art{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.box-extra .with-art .txt{flex:1 1 300px;min-width:240px}
+.box-extra .mini-art{flex:0 0 120px;width:120px}
+.medal-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;justify-content:center}
+.medal{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--gold3);background:radial-gradient(circle at 32% 28%,#fff6dd,#efd9a4);box-shadow:0 5px 12px -5px rgba(185,138,47,.7);animation:glowPulse 3.2s ease-in-out infinite}
+.medal svg{width:26px;height:26px;color:var(--goldDk)}
+.medal:nth-child(2){animation-delay:-.5s}.medal:nth-child(3){animation-delay:-1s}
+.medal:nth-child(4){animation-delay:-1.5s}.medal:nth-child(5){animation-delay:-2s}
+.medal.dim{opacity:.45;animation:none;border-style:dashed;position:relative}
+.medal.dim::after{content:"✕";position:absolute;inset:0;display:grid;place-items:center;color:var(--danger);font-weight:900;font-size:22px}
+
+/* ═══ 3D दर्शक (Canvas Viewer) ═══ */
+.viewer{margin:22px 0 8px;border-radius:16px;border:2px solid var(--gold3);overflow:hidden;background:linear-gradient(180deg,#191243,#0e2a3f);box-shadow:var(--shadow)}
+.viewer-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:13px 18px;border-bottom:1px solid rgba(233,185,73,.4);background:linear-gradient(90deg,rgba(233,185,73,.14),rgba(27,168,160,.12))}
+.viewer-head svg{width:26px;height:26px;color:var(--gold2);animation:spin 12s linear infinite}
+.viewer-head b{color:var(--gold2);font-size:clamp(15px,2vw,18px)}
+.viewer-head small{color:#cbbde9;font-size:12.5px}
+.canvas-holder{position:relative}
+#gl3d{width:100%;height:auto;touch-action:pan-y;cursor:grab;display:block}
+#gl3d:active{cursor:grabbing}
+.canvas-fallback{padding:26px;text-align:center;color:#e8ddc4}
+.canvas-fallback svg{width:130px;margin:0 auto 12px;color:var(--gold2)}
+.v-controls{display:flex;gap:12px 18px;flex-wrap:wrap;align-items:center;padding:13px 16px;border-top:1px solid rgba(233,185,73,.4);background:rgba(10,7,30,.55)}
+.vc-group{display:flex;align-items:center;gap:8px;color:#e8ddc4;font-size:12.5px;font-weight:700}
+.vc-group output{color:var(--gold2);min-width:34px;text-align:center;font-size:12px}
+.v-controls input[type="range"]{-webkit-appearance:none;appearance:none;width:104px;height:6px;border-radius:4px;background:linear-gradient(90deg,var(--peacock),var(--gold));outline-offset:4px;cursor:pointer}
+.v-controls input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;width:17px;height:17px;border-radius:50%;background:radial-gradient(circle at 32% 30%,var(--gold2),var(--amber));border:2px solid #241a08;box-shadow:0 0 8px rgba(233,185,73,.8);cursor:pointer}
+.v-controls input[type="range"]::-moz-range-thumb{width:15px;height:15px;border-radius:50%;background:var(--gold);border:2px solid #241a08;cursor:pointer}
+.v-check{display:inline-flex;align-items:center;gap:6px;cursor:pointer;color:#e8ddc4;font-size:12.5px;font-weight:700}
+.v-check input{accent-color:var(--saff);width:16px;height:16px;cursor:pointer}
+.v-controls select{font-family:var(--hiFont);background:#241b52;color:var(--gold2);border:1px solid var(--gold3);border-radius:8px;padding:5px 8px;font-size:12.5px;font-weight:700;cursor:pointer}
+.v-btn{cursor:pointer;font-family:var(--hiFont);font-weight:800;font-size:12.5px;padding:7px 13px;border-radius:999px;border:1px solid var(--gold3);background:linear-gradient(135deg,var(--gold2),var(--saff));color:#241a08;transition:transform .2s}
+.v-btn:hover{transform:translateY(-2px)}
+.v-btn.alt{background:rgba(233,185,73,.12);color:var(--gold2)}
+.v-hint{padding:8px 16px 12px;color:#9d8fc4;font-size:11.5px;text-align:center;background:rgba(10,7,30,.55)}
+
+/* ═══ समयरेखा (Timeline) ═══ */
+.timeline{list-style:none;position:relative;padding-left:36px;display:grid;gap:14px}
+.timeline::before{content:"";position:absolute;left:13px;top:8px;bottom:8px;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--gold),var(--saff),var(--peacock2),var(--emerald))}
+.tl{position:relative}
+.tl::before{content:"";position:absolute;left:-30px;top:22px;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 32% 30%,var(--gold2),var(--amber));border:2px solid #fff8e6;box-shadow:0 0 0 3px rgba(233,185,73,.35);animation:nodePulse 2.6s ease-in-out infinite}
+.tl:nth-child(2n)::before{animation-delay:-1.3s}
+.yr{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,var(--gold2),var(--saff));color:#241a08;font-weight:800;padding:2px 12px;border-radius:999px;font-size:12px;margin-bottom:7px;box-shadow:0 3px 8px -3px rgba(185,138,47,.8)}
+.yr svg{width:13px;height:13px}
+.chain{display:flex;gap:6px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+.chain svg{width:22px;height:22px;color:var(--emerald);animation:chevFlow 1.6s ease-in-out infinite}
+.chain svg:nth-child(2){animation-delay:.2s}.chain svg:nth-child(3){animation-delay:.4s}
+.chain svg:nth-child(4){animation-delay:.6s}.chain svg:nth-child(5){animation-delay:.8s}
+.saka-row{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.saka{display:grid;justify-items:center;gap:6px}
+.saka svg{width:74px;height:88px}
+.saka .yr{margin:0}
+
+/* ═══ स्टडी हब (Dark Glass Sheet) ═══ */
+.hub{background:linear-gradient(168deg,rgba(36,27,82,.96),rgba(14,42,63,.97));color:#f3e9d2;border-color:var(--gold)}
+.hub::before{border-color:rgba(233,185,73,.5)}
+.hub .sh-brand b{color:var(--gold2)}
+.hub .sh-brand small{color:#cbbde9}
+.hub .sh-brand .om{color:var(--saff)}
+.hub .sh-title h2{color:#f3e9d2}
+.hub .sheet-foot{color:#cbbde9;border-top-color:rgba(233,185,73,.4)}
+.hub .sheet-foot .fp{color:var(--gold2)}
+.hub .en{color:#cbbde9;border-top-color:rgba(203,189,233,.35)}
+.hub .hi{color:#f3e9d2}
+.zoom-banner{display:flex;gap:16px;align-items:center;flex-wrap:wrap;border:1px solid rgba(233,185,73,.5);border-left:6px solid var(--saff);border-radius:14px;padding:15px 18px;background:linear-gradient(120deg,rgba(233,185,73,.12),rgba(27,168,160,.1))}
+.zoom-banner .phone{flex:0 0 64px;width:64px}
+.zoom-banner .txt{flex:1 1 300px;min-width:240px}
+.hub-style{text-align:center;font-size:clamp(20px,3.4vw,30px);font-weight:800;margin:26px 0 18px;color:var(--gold2);text-shadow:0 0 18px rgba(233,185,73,.45);animation:glowPulse 3.8s ease-in-out infinite}
+.yt-card{position:relative;overflow:hidden;border-radius:16px;border:1px solid rgba(233,185,73,.55);padding:clamp(18px,3vw,30px);background:linear-gradient(140deg,rgba(233,185,73,.1),rgba(47,111,179,.12) 55%,rgba(27,168,160,.12));text-align:center}
+.yt-play{width:110px;margin:0 auto 12px;position:relative}
+.yt-quote{font-size:clamp(15px,2vw,19px);font-weight:700;color:var(--gold2);max-width:760px;margin:14px auto 4px;line-height:1.9}
+.yt-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.yt-links a{display:inline-flex;align-items:center;gap:8px;color:var(--gold2);font-weight:800;text-decoration:none;font-size:clamp(14px,1.8vw,17px);border-bottom:2px dotted rgba(233,185,73,.6);padding:4px 6px;transition:.25s}
+.yt-links a:hover{color:var(--saff);transform:translateY(-2px)}
+.sub-btn{position:relative;display:inline-flex;align-items:center;gap:12px;margin:16px auto 6px;text-decoration:none;font-weight:900;font-size:clamp(15px,2.2vw,20px);color:#241a08;background:linear-gradient(135deg,var(--gold2),var(--saff));padding:14px 30px;border-radius:999px;border:2px solid var(--gold3);box-shadow:0 12px 30px -10px rgba(239,148,34,.7);transition:transform .25s}
+.sub-btn:hover{transform:scale(1.04)}
+.sub-btn::after{content:"";position:absolute;inset:-7px;border-radius:999px;border:2px solid rgba(233,185,73,.55);animation:ringPop 2.2s ease-out infinite;pointer-events:none}
+.sub-btn .bell{display:inline-block;animation:swing 1.6s ease-in-out infinite;transform-origin:top center}
+.daily{font-weight:800;color:var(--saff);margin-top:10px;font-size:clamp(13.5px,1.7vw,16px);animation:glowPulse 2.6s ease-in-out infinite}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;margin-top:22px}
+.feat{border-radius:14px;border:1px solid rgba(233,185,73,.45);background:var(--glass);padding:20px 16px;text-align:center;transition:transform .25s, box-shadow .25s, border-color .25s}
+.feat:hover{transform:translateY(-4px) scale(1.02);border-color:var(--gold2);box-shadow:0 16px 34px -14px rgba(233,185,73,.55)}
+.feat .f-emoji{font-size:40px;display:block;animation:bob 3s ease-in-out infinite;filter:drop-shadow(0 4px 10px rgba(233,185,73,.4))}
+.feat:nth-child(2) .f-emoji{animation-delay:-1s}.feat:nth-child(3) .f-emoji{animation-delay:-2s}
+.feat b{display:block;color:var(--gold2);font-size:16.5px;margin-top:8px}
+.feat span{display:block;color:#cbbde9;font-family:var(--enFont);font-style:italic;font-size:13px;margin-top:4px}
+.backup{margin-top:24px;text-align:center;border:1px dashed rgba(233,185,73,.5);border-radius:14px;padding:16px}
+.backup .hi{font-size:15.5px}
+.backup-chip{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:linear-gradient(135deg,rgba(233,185,73,.2),rgba(27,168,160,.2));border:1px solid var(--gold3);color:var(--gold2);font-weight:800;padding:8px 20px;border-radius:999px;font-size:14px}
+.backup-chip svg{width:17px;height:17px;animation:swing 2.4s ease-in-out infinite;transform-origin:top center}
+.social-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:22px}
+.social{display:flex;align-items:center;gap:13px;text-decoration:none;border-radius:14px;border:1px solid rgba(233,185,73,.4);background:var(--glass);padding:15px 16px;transition:transform .25s, box-shadow .25s, border-color .25s}
+.social:hover{transform:translateY(-4px) scale(1.02);border-color:var(--gold2);box-shadow:0 14px 30px -14px rgba(233,185,73,.6)}
+.social .s-ic{flex:0 0 46px;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;animation:bob 3.4s ease-in-out infinite}
+.social:nth-child(2) .s-ic{animation-delay:-.8s}.social:nth-child(3) .s-ic{animation-delay:-1.6s}.social:nth-child(4) .s-ic{animation-delay:-2.4s}
+.social .s-ic svg{width:26px;height:26px;color:#fff8e6}
+.s-insta{background:linear-gradient(135deg,var(--peacock),var(--gold3),var(--saff))}
+.s-wa{background:linear-gradient(135deg,#1d7a4a,var(--emerald2))}
+.s-tg{background:linear-gradient(135deg,#1e5f9e,var(--peacock2))}
+.s-gh{background:linear-gradient(135deg,#3a3160,#5a4a80)}
+.social b{color:#f3e9d2;font-size:15.5px;display:block}
+.social span{color:var(--gold2);font-size:12.5px;font-weight:700}
+.hub .box-fix{background:linear-gradient(150deg,rgba(201,122,18,.16),rgba(233,185,73,.1));border-color:rgba(233,185,73,.6)}
+.hub .box-fix .box-title{color:var(--gold2)}
+.hub .box-fix p{color:#f3e9d2}
+.hub .box-fix .en{color:#cbbde9}
+
+/* ═══ रंगमहल (Culture Cards) ═══ */
+.culture{margin:clamp(26px,4vw,48px) auto;scroll-margin-top:14px}
+.culture-head{text-align:center;margin-bottom:22px}
+.culture-head h2{font-size:clamp(22px,3.6vw,34px);font-weight:800;background:linear-gradient(100deg,var(--gold2),var(--saff),var(--peacock2));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 10px rgba(233,185,73,.3))}
+.culture-head p{color:#cbbde9;font-size:clamp(13px,1.6vw,15.5px);margin-top:6px}
+.cult-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:18px}
+.cult{border-radius:16px;border:1px solid rgba(233,185,73,.45);background:linear-gradient(170deg,rgba(36,27,82,.85),rgba(14,42,63,.85));padding:18px 16px 16px;text-align:center;transition:transform .28s ease, box-shadow .28s ease, border-color .28s;position:relative;overflow:hidden}
+.cult::before{content:"";position:absolute;inset:0;background:radial-gradient(220px 120px at 50% -10%,rgba(233,185,73,.18),transparent 70%);pointer-events:none}
+.cult:hover{transform:translateY(-5px) scale(1.025);border-color:var(--gold2);box-shadow:0 20px 44px -16px rgba(233,185,73,.6)}
+.cult svg{width:112px;height:112px;margin:0 auto}
+.cult b{display:block;color:var(--gold2);font-size:17px;margin-top:10px}
+.cult .c-en{display:block;color:var(--peacock2);font-family:var(--enFont);font-style:italic;font-size:12px;margin-top:2px}
+.cult p{color:#d9cfec;font-size:12.8px;line-height:1.75;margin-top:7px}
+
+/* ═══ तल-पट्टी (Footer) ═══ */
+.footer{border-top:1px solid rgba(233,185,73,.4);margin-top:30px;background:linear-gradient(180deg,rgba(20,14,48,.5),rgba(10,7,30,.8))}
+.footer-in{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between;padding:24px 0 30px;color:#cbbde9}
+.footer .f-brand{display:flex;align-items:center;gap:12px}
+.footer .f-brand svg{width:40px;height:40px;color:var(--gold);animation:spin 30s linear infinite}
+.footer b{color:var(--gold2);display:block;font-size:16px}
+.footer small{font-size:12.5px}
+.footer .om{color:var(--saff);font-size:22px;animation:glowPulse 3.5s ease-in-out infinite}
+
+/* ═══ Keyframes (सभी transform/opacity — हल्के) ═══ */
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinRev{to{transform:rotate(-360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3.5px)}}
+@keyframes sway{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+@keyframes swing{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+@keyframes glowPulse{0%,100%{opacity:1;filter:drop-shadow(0 0 3px rgba(233,185,73,.5))}50%{opacity:.82;filter:drop-shadow(0 0 12px rgba(239,148,34,.8))}}
+@keyframes badgeGlow{0%,100%{box-shadow:0 5px 14px -6px rgba(185,138,47,.7)}50%{box-shadow:0 5px 22px -4px rgba(239,148,34,.9)}}
+@keyframes floatUp{0%,100%{transform:translate(0,0);opacity:.9}25%{transform:translate(9px,-22px);opacity:.55}50%{transform:translate(-7px,-40px);opacity:.95}75%{transform:translate(6px,-18px);opacity:.6}}
+@keyframes cue{0%{transform:translateY(0);opacity:1}70%{transform:translateY(14px);opacity:0}100%{transform:translateY(0);opacity:0}}
+@keyframes nodePulse{0%,100%{box-shadow:0 0 0 3px rgba(233,185,73,.35)}50%{box-shadow:0 0 0 7px rgba(233,185,73,.12)}}
+@keyframes ringPop{0%{transform:scale(.92);opacity:.9}80%{transform:scale(1.18);opacity:0}100%{transform:scale(1.18);opacity:0}}
+@keyframes chevFlow{0%,100%{transform:translateX(0);opacity:.5}50%{transform:translateX(5px);opacity:1}}
+@keyframes cloudDrift{from{transform:translateX(-220px)}to{transform:translateX(1150px)}}
+@keyframes birdFly{from{transform:translate(-140px,0)}to{transform:translate(1120px,-46px)}}
+@keyframes flagWave{0%,100%{transform:skewY(0deg) scaleX(1)}50%{transform:skewY(-7deg) scaleX(.94)}}
+@keyframes flowDash{to{stroke-dashoffset:-96}}
+@keyframes twinkle{0%,100%{opacity:.9}50%{opacity:.25}}
+@keyframes flick{0%,100%{transform:scaleY(1) skewX(0deg)}30%{transform:scaleY(1.14) skewX(-4deg)}60%{transform:scaleY(.92) skewX(4deg)}}
+@keyframes graze{0%,100%{transform:rotate(0deg)}50%{transform:rotate(13deg)}}
+@keyframes stepA{0%,100%{transform:rotate(11deg)}50%{transform:rotate(-11deg)}}
+@keyframes flutter{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.35)}}
+@keyframes spout{0%{transform:translateY(0);opacity:0}25%{opacity:1}100%{transform:translateY(-26px);opacity:0}}
+@keyframes blinkEye{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes writeInk{0%{stroke-dashoffset:150}70%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+@keyframes quillMove{0%{transform:translate(0,0) rotate(0deg)}70%{transform:translate(96px,-4px) rotate(7deg)}100%{transform:translate(96px,-4px) rotate(7deg)}}
+@keyframes wifiPing{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes planeFly{0%{transform:translate(0,0) rotate(6deg)}50%{transform:translate(46px,-16px) rotate(-4deg)}100%{transform:translate(0,0) rotate(6deg)}}
+@keyframes shimmer{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes skirtSpin{to{transform:rotate(360deg)}}
+@keyframes slither{to{stroke-dashoffset:-64}}
+@keyframes puppetSwing{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes noteFloat{0%{transform:translateY(0);opacity:0}25%{opacity:1}100%{transform:translateY(-24px);opacity:0}}
+@keyframes camelStep{0%,100%{transform:rotate(13deg)}50%{transform:rotate(-13deg)}}
+@keyframes zoomRing{0%{transform:scale(.7);opacity:.9}100%{transform:scale(1.5);opacity:0}}
+@keyframes dashDraw{to{stroke-dashoffset:-60}}
+
+/* scene helper classes */
+.rot-slow{animation:spin 46s linear infinite;transform-box:fill-box;transform-origin:center}
+.rot-slower{animation:spin 80s linear infinite;transform-box:fill-box;transform-origin:center}
+.cloud{animation:cloudDrift 78s linear infinite}
+.cloud.c2{animation-duration:104s;animation-delay:-38s}
+.cloud.c3{animation-duration:64s;animation-delay:-20s}
+.birds{animation:birdFly 42s linear infinite}
+.flag{animation:flagWave 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:left center}
+.flag.f2{animation-delay:-.8s}.flag.f3{animation-delay:-1.5s}
+.flow{stroke-dasharray:12 16;animation:flowDash 3.2s linear infinite}
+.flow.f2{animation-duration:4.1s;animation-delay:-1s}
+.tw{animation:twinkle 3s ease-in-out infinite}
+.tw.t2{animation-delay:-1s}.tw.t3{animation-delay:-2s}
+.pulse{animation:glowPulse 3.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.sway-g{animation:sway 4s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom center}
+.sway-g.s2{animation-delay:-1.4s;animation-duration:4.8s}
+.sway-g.s3{animation-delay:-2.6s}
+.flame{animation:flick 1.15s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom center}
+.flame.fl2{animation-delay:-.4s}.flame.fl3{animation-delay:-.8s}
+.graze-g{animation:graze 4.6s ease-in-out infinite;transform-box:fill-box;transform-origin:left bottom}
+.legA{animation:stepA 1.5s ease-in-out infinite;transform-box:fill-box;transform-origin:top center}
+.legB{animation:stepA 1.5s ease-in-out infinite reverse;transform-box:fill-box;transform-origin:top center}
+.wing{animation:flutter .5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.drop{animation:spout 2.2s ease-out infinite}
+.drop.d2{animation-delay:.55s}.drop.d3{animation-delay:1.1s}
+.eye-lid{animation:blinkEye 5.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.ink-line{stroke-dasharray:150;animation:writeInk 5.5s ease-in-out infinite}
+.quill{animation:quillMove 5.5s ease-in-out infinite}
+.wifi{animation:wifiPing 2.1s ease-in-out infinite}
+.wifi.w2{animation-delay:.35s}.wifi.w3{animation-delay:.7s}
+.plane{animation:planeFly 7s ease-in-out infinite}
+.shim{animation:shimmer 2.8s ease-in-out infinite}
+.shim.s2{animation-delay:-.9s}.shim.s3{animation-delay:-1.8s}
+.skirt{animation:skirtSpin 7s linear infinite;transform-box:fill-box;transform-origin:center}
+.snake{stroke-dasharray:10 6;animation:slither 2.6s linear infinite}
+.puppet{animation:puppetSwing 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:top center}
+.note{animation:noteFloat 2.6s ease-out infinite}
+.note.n2{animation-delay:.9s}.note.n3{animation-delay:1.7s}
+.zring{animation:zoomRing 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.zring.z2{animation-delay:1s}
+.drawline{stroke-dasharray:8 6;animation:dashDraw 3s linear infinite}
+.gem{animation:twinkle 2.4s ease-in-out infinite}
+.gem.g2{animation-delay:-.8s}.gem.g3{animation-delay:-1.6s}
+
+/* ═══ प्रदर्शन नियंत्रण (Performance pauses) ═══ */
+.io-pause *, .io-pause{animation-play-state:paused !important}
+body.motion-off *, body.motion-off *::before, body.motion-off *::after{animation-play-state:paused !important}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01s !important;animation-iteration-count:1 !important;transition-duration:.01s !important}
+}
+
+/* ═══ उत्तरदायी (Responsive — zoom/small screens पर सब एक के नीचे एक) ═══ */
+@media (max-width:980px){
+  .duo{grid-template-columns:1fr}
+  .side-art{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .nav{margin-left:0}
+}
+@media (max-width:640px){
+  .topbar-in{justify-content:center;text-align:center}
+  .sheet-head{justify-content:center;text-align:center}
+  .df5,.df6{display:none}
+  .v-controls input[type="range"]{width:88px}
+  .timeline{padding-left:30px}
+  .tl::before{left:-25px}
+  .corner{width:36px;height:36px}
+  .box-extra .mini-art{flex-basis:96px;width:96px}
+}
+
+/* ═══ मुद्रण / PDF (Print Ready — सब कुछ दृश्यमान) ═══ */
+@media print{
+  *{animation:none !important;transition:none !important;-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  html{scroll-behavior:auto}
+  body{background:#fff !important}
+  .bg-decor,.topbar,.v-controls,.v-hint,.scroll-cue,.diya-float,.no-print{display:none !important}
+  .hero{padding:18px 0}
+  .hero h1{color:#7a5a10;-webkit-background-clip:initial;background:none;filter:none}
+  .hero-om,.hero-tag{color:#7a5a10}
+  .hero-mandala{opacity:.1}
+  .hero-chips a{color:#7a5a10;border-color:#b98a2f;background:#fdf6e6}
+  .sheet{box-shadow:none;margin:0 0 16px;break-after:page}
+  .culture{break-after:page}
+  .footer{background:#fdf6e6;color:#5a4a80}
+  .footer b,.footer .om{color:#7a5a10}
+  .pt,.box,.art-card,.feat,.social,.cult,.tl,.scene-wrap,.viewer,.zoom-banner,.yt-card,.stat-chips,.arch-head,.saka-row,.medal-row{break-inside:avoid}
+  .arch-head,.sheet-head,.sheet-foot{break-inside:avoid}
+  .cult,.feat,.social{box-shadow:none}
+  a{text-decoration:none}
+  .culture-head h2{color:#7a5a10;-webkit-background-clip:initial;background:none;filter:none}
+  .culture-head p{color:#5a4a80}
+}
+</style>
+</head>
+<body data-theme="ratri">
+
+<!-- ═══ साझा SVG प्रतीक-भंडार (Sprite) ═══ -->
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <defs>
+    <pattern id="jaliPat" width="34" height="24" patternUnits="userSpaceOnUse">
+      <path d="M2,24 V12 Q2,3 17,3 Q32,3 32,12 V24" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <circle cx="17" cy="9" r="1.7" fill="currentColor"/>
+    </pattern>
+  </defs>
+  <symbol id="m-chakra" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="M12,3v6.5M12,14.5V21M3,12h6.5M14.5,12H21M5.6,5.6l4.6,4.6M13.8,13.8l4.6,4.6M18.4,5.6l-4.6,4.6M10.2,13.8l-4.6,4.6"/></g></symbol>
+  <symbol id="m-lotus" viewBox="0 0 24 24"><g fill="currentColor"><path d="M12,4 C13.8,7 13.8,10 12,12.6 C10.2,10 10.2,7 12,4Z"/><path d="M5,8 C8,8.6 10.4,10.4 11.4,13 C8.4,13.4 5.8,11.4 5,8Z"/><path d="M19,8 C18.2,11.4 15.6,13.4 12.6,13 C13.6,10.4 16,8.6 19,8Z"/><path d="M3,13 C6.4,12.6 9.6,13.6 11.4,15.8 C8.6,17.4 5,16.2 3,13Z"/><path d="M21,13 C19,16.2 15.4,17.4 12.6,15.8 C14.4,13.6 17.6,12.6 21,13Z"/><path d="M6,18.4 C9.6,17.2 14.4,17.2 18,18.4 C14.8,20.6 9.2,20.6 6,18.4Z"/></g></symbol>
+  <symbol id="m-diya" viewBox="0 0 24 24"><path d="M4,14 C4,17.4 7.6,19.4 12,19.4 C16.4,19.4 20,17.4 20,14 L4,14Z" fill="currentColor"/><path d="M12,4.4 C13.8,6.6 14,8.8 12,10.8 C10,8.8 10.2,6.6 12,4.4Z" fill="currentColor" opacity=".85"/><path d="M2.6,14 h18.8" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="m-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12,5 C9.6,3.4 6.4,3.2 3.4,4.2 V18.6 C6.4,17.6 9.6,17.8 12,19.4 C14.4,17.8 17.6,17.6 20.6,18.6 V4.2 C17.6,3.2 14.4,3.4 12,5Z"/><path d="M12,5v14.4M6,7.6h3.4M6,10.6h3.4M14.6,7.6H18M14.6,10.6H18"/></g></symbol>
+  <symbol id="m-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6"/><path d="M14.6,14.6 L20,20"/><path d="M7.4,10 a2.6,2.6 0 0 1 2.6,-2.6" stroke-width="1.4"/></g></symbol>
+  <symbol id="m-sword" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5,19 L15.4,8.6 M14,4.6 L19.4,10 L16.6,12.8 L11.2,7.4 Z" fill="currentColor" fill-opacity=".25"/><path d="M4,16.6 L7.4,20 M3,21 l2.4,-2.4"/></g></symbol>
+  <symbol id="m-shield" viewBox="0 0 24 24"><path d="M12,2.6 L20,5.4 V11 C20,16.4 16.6,19.8 12,21.4 C7.4,19.8 4,16.4 4,11 V5.4 Z" fill="currentColor" fill-opacity=".22" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="11" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="11" r=".9" fill="currentColor"/></symbol>
+  <symbol id="m-crown" viewBox="0 0 24 24"><path d="M3.4,17 L2.6,7.4 L7.4,11 L12,4.6 L16.6,11 L21.4,7.4 L20.6,17 Z" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1.7"/><path d="M3.4,19.4 h17.2" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="4.6" r="1.2" fill="currentColor"/><circle cx="2.6" cy="7.4" r="1.1" fill="currentColor"/><circle cx="21.4" cy="7.4" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="m-bell" viewBox="0 0 24 24"><path d="M12,3 C8.4,3 6.4,5.6 6.4,9 C6.4,13 4.8,14.6 4,15.6 h16 C19.2,14.6 17.6,13 17.6,9 C17.6,5.6 15.6,3 12,3Z" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1.7"/><path d="M10,18.4 a2,2 0 0 0 4,0" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="2.4" r="1" fill="currentColor"/></symbol>
+  <symbol id="m-play" viewBox="0 0 24 24"><rect x="2.4" y="5" width="19.2" height="14" rx="4" fill="currentColor" fill-opacity=".25" stroke="currentColor" stroke-width="1.7"/><path d="M10,8.6 L15.6,12 L10,15.4 Z" fill="currentColor"/></symbol>
+  <symbol id="m-plane" viewBox="0 0 24 24"><path d="M21,3 L3,10.6 L9.4,13 L11.8,19.4 L14.6,14.2 L21,3Z" fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.4,13 L21,3" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="m-camera" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="m-chat" viewBox="0 0 24 24"><path d="M12,3 C6.8,3 3,6.6 3,11 C3,13.4 4.2,15.6 6.2,17 L5,21 L9.4,18.6 C10.2,18.8 11.1,19 12,19 C17.2,19 21,15.4 21,11 C21,6.6 17.2,3 12,3Z" fill="currentColor" fill-opacity=".25" stroke="currentColor" stroke-width="1.7"/><path d="M8.4,9.6 c1,3 2.6,4.6 5.6,5.6 l1.4,-1.6 -2.2,-1.4 -1,.8 c-1.2,-.6 -2,-1.4 -2.6,-2.6 l.8,-1 -1.4,-2.2 Z" fill="currentColor"/></symbol>
+  <symbol id="m-git" viewBox="0 0 24 24"><path d="M12,2.4 C6.6,2.4 2.4,6.7 2.4,12.1 C2.4,16.4 5.2,20 9,21.3 C9.5,21.4 9.7,21.1 9.7,20.8 V19.1 C7,19.7 6.4,17.8 6.4,17.8 C6,16.7 5.3,16.4 5.3,16.4 C4.4,15.8 5.4,15.8 5.4,15.8 C6.4,15.9 6.9,16.8 6.9,16.8 C7.8,18.3 9.2,17.9 9.7,17.6 C9.8,17 10.1,16.6 10.4,16.3 C8.2,16.1 5.9,15.2 5.9,11.5 C5.9,10.4 6.3,9.6 6.9,8.9 C6.8,8.7 6.5,7.7 7,6.4 C7,6.4 7.8,6.1 9.7,7.4 C10.4,7.2 11.2,7.1 12,7.1 C12.8,7.1 13.6,7.2 14.3,7.4 C16.2,6.1 17,6.4 17,6.4 C17.5,7.7 17.2,8.7 17.1,8.9 C17.7,9.6 18.1,10.4 18.1,11.5 C18.1,15.2 15.8,16.1 13.6,16.3 C14,16.6 14.3,17.2 14.3,18.1 V20.8 C14.3,21.1 14.5,21.4 15,21.3 C18.8,20 21.6,16.4 21.6,12.1 C21.6,6.7 17.4,2.4 12,2.4Z" fill="currentColor"/></symbol>
+  <symbol id="m-lock" viewBox="0 0 24 24"><rect x="4.6" y="10.4" width="14.8" height="10" rx="2.6" fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width="1.8"/><path d="M8,10.4 V7.6 a4,4 0 0 1 8,0 v2.8" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="15" r="1.6" fill="currentColor"/><path d="M12,16 v2" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="m-star" viewBox="0 0 24 24"><path d="M12,2.6 L14.8,8.8 L21.4,9.6 L16.6,14.2 L17.9,20.8 L12,17.5 L6.1,20.8 L7.4,14.2 L2.6,9.6 L9.2,8.8 Z" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="m-camel" viewBox="0 0 24 24"><path d="M3,18 C3.6,14.6 5,12.6 6.6,12.2 C7.2,9.8 9.4,9.6 10.2,11.8 C11.4,11.4 12.8,11.6 13.8,12.6 C14.6,10.4 16.8,10.6 17.2,12.8 C18.4,13.6 19,15.4 19.2,18 L17.4,18 L17,20.6 h-1.6 L15,18 h-4.4 l-.4,2.6 H8.6 L8.2,18 Z" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M17.2,12.8 C17.2,10 17.8,8 19.4,7.2 L21,7.8 L20.2,9 C20.4,10.6 20,12 19.2,13.2" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="m-turban" viewBox="0 0 24 24"><path d="M4,14 C4,9 7.6,5.6 12,5.6 C16.4,5.6 20,9 20,14 L4,14Z" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1.7"/><path d="M4.6,11.4 C8,9.4 16,9.4 19.4,11.4 M5.6,8.8 C9,7 15,7 18.4,8.8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.4,14 h17.2 v2.6 H3.4Z" fill="currentColor" fill-opacity=".45" stroke="currentColor" stroke-width="1.4"/><path d="M12,5.6 L13.4,2.6" stroke="currentColor" stroke-width="1.6"/><circle cx="13.6" cy="2.4" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="m-fort" viewBox="0 0 24 24"><path d="M3,20 V9 h2.4 V6.6 h2.2 V9 h2.4 V6.6 h4 V9 h2.4 V6.6 h2.2 V9 H21 v11 Z" fill="currentColor" fill-opacity=".28" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M10,20 v-4.4 a2,2 0 0 1 4,0 V20" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="m-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.4,8.6 L13,13 L8.6,15.4 L11,11 Z" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="#fff8e6"/></symbol>
+  <symbol id="m-mountain" viewBox="0 0 24 24"><path d="M2.6,19 L9,7 L13,13.4 L15.6,9.6 L21.4,19 Z" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7.6,9.6 L9,11 L10.4,9.6" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="m-water" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3,8.4 c3,-2.6 6,-2.6 9,0 s6,2.6 9,0"/><path d="M3,13.4 c3,-2.6 6,-2.6 9,0 s6,2.6 9,0"/><path d="M3,18.4 c3,-2.6 6,-2.6 9,0 s6,2.6 9,0"/></g></symbol>
+  <symbol id="m-tree" viewBox="0 0 24 24"><path d="M12,2.6 L17.4,10 H14.6 L19.4,16.6 H4.6 L9.4,10 H6.6 Z" fill="currentColor" fill-opacity=".3" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12,16.6 v4.8" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="m-moat" viewBox="0 0 24 24"><rect x="6.6" y="6.6" width="10.8" height="10.8" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3.5 2.5"/><circle cx="12" cy="12" r="2" fill="currentColor"/></symbol>
+  <symbol id="m-dune" viewBox="0 0 24 24"><path d="M2,18 C6,12 10,12 13,16 C15.6,12.6 19,12.6 22,17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="17.6" cy="6.4" r="2.6" fill="currentColor" fill-opacity=".5" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="m-flag" viewBox="0 0 24 24"><path d="M6,21 V3" stroke="currentColor" stroke-width="1.8"/><path d="M6,4 C10,2.4 13,5.6 18,4 L16,7.4 L18,10.8 C13,12.4 10,9.2 6,10.8 Z" fill="currentColor" fill-opacity=".35" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="m-chev" viewBox="0 0 24 24"><path d="M7,4 L15,12 L7,20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="m-tassel" viewBox="0 0 15 22"><path d="M7.5,0 V6" stroke="currentColor" stroke-width="1.6"/><circle cx="7.5" cy="8" r="2.4" fill="currentColor"/><path d="M4.6,10.4 L3.4,19 M7.5,10.6 V20 M10.4,10.4 L11.6,19" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="orn-corner" viewBox="0 0 60 60"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4,56 V20 Q4,4 20,4 H56"/><path d="M10,56 V24 Q10,10 24,10 H56" stroke-width="1.2"/><path d="M16,30 C16,20 24,16 30,16 C26,22 26,26 30,30 C24,30 20,30 16,30Z" fill="currentColor" fill-opacity=".4"/><circle cx="40" cy="16" r="2.2" fill="currentColor"/><circle cx="16" cy="40" r="2.2" fill="currentColor"/></g></symbol>
+  <symbol id="mandala" viewBox="0 0 200 200"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="96" stroke-width="1.4"/><circle cx="100" cy="100" r="78" stroke-width="1"/><circle cx="100" cy="100" r="40" stroke-width="1.2"/><circle cx="100" cy="100" r="12" stroke-width="1.4"/><g stroke-width="1.3"><path d="M100,4 C112,28 112,52 100,72 C88,52 88,28 100,4Z"/><path d="M100,196 C112,172 112,148 100,128 C88,148 88,172 100,196Z"/><path d="M4,100 C28,88 52,88 72,100 C52,112 28,112 4,100Z"/><path d="M196,100 C172,88 148,88 128,100 C148,112 172,112 196,100Z"/><path d="M32,32 C56,42 72,58 79,79 C58,72 42,56 32,32Z"/><path d="M168,32 C158,56 142,72 121,79 C128,58 144,42 168,32Z"/><path d="M32,168 C42,144 58,128 79,121 C72,142 56,158 32,168Z"/><path d="M168,168 C144,158 128,142 121,121 C142,128 158,144 168,168Z"/></g><g stroke-width="1"><path d="M100,22 L106,40 L100,52 L94,40 Z"/><path d="M100,178 L106,160 L100,148 L94,160 Z"/><path d="M22,100 L40,106 L52,100 L40,94 Z"/><path d="M178,100 L160,106 L148,100 L160,94 Z"/></g><circle cx="100" cy="100" r="58" stroke-dasharray="4 6" stroke-width="1.2"/></g></symbol>
+  <symbol id="jharokha" viewBox="0 0 760 130" preserveAspectRatio="none"><g fill="none" stroke="currentColor"><path d="M8,126 V64 Q8,30 60,26 L300,18 Q330,4 380,4 Q430,4 460,18 L700,26 Q752,30 752,64 V126" stroke-width="2.4"/><path d="M22,126 V70 Q22,42 66,38 L306,30 Q336,16 380,16 Q424,16 454,30 L694,38 Q738,42 738,70 V126" stroke-width="1.2" stroke-dasharray="6 5"/><path d="M330,18 Q380,-6 430,18" stroke-width="2"/><circle cx="380" cy="10" r="4" fill="currentColor"/><path d="M60,26 v-12 M700,26 v-12" stroke-width="2"/><circle cx="60" cy="10" r="3.4" fill="currentColor"/><circle cx="700" cy="10" r="3.4" fill="currentColor"/></g></symbol>
+  <symbol id="art-stambh" viewBox="0 0 120 210"><g stroke="currentColor" fill="currentColor"><path d="M28,204 h64 v6 h-64Z" fill-opacity=".8"/><path d="M34,196 h52 v8 h-52Z" fill-opacity=".55"/><g fill-opacity=".22" stroke-width="1.6"><path d="M38,178 h44 v18 h-44Z"/><path d="M34,174 h52 v4 h-52Z" fill-opacity=".5"/><path d="M41,158 h38 v16 h-38Z"/><path d="M37,154 h46 v4 h-46Z" fill-opacity=".5"/><path d="M44,140 h32 v14 h-32Z"/><path d="M40,136 h40 v4 h-40Z" fill-opacity=".5"/><path d="M46,122 h28 v14 h-28Z"/><path d="M43,118 h34 v4 h-34Z" fill-opacity=".5"/><path d="M48,106 h24 v12 h-24Z"/><path d="M45,102 h30 v4 h-30Z" fill-opacity=".5"/><path d="M50,90 h20 v12 h-20Z"/><path d="M47,86 h26 v4 h-26Z" fill-opacity=".5"/><path d="M52,76 h16 v10 h-16Z"/><path d="M49,72 h22 v4 h-22Z" fill-opacity=".5"/><path d="M54,62 h12 v10 h-12Z"/><path d="M51,58 h18 v4 h-18Z" fill-opacity=".5"/><path d="M55,50 h10 v8 h-10Z"/><path d="M52,46 h16 v4 h-16Z" fill-opacity=".5"/></g><path d="M54,46 Q60,30 66,46Z" fill-opacity=".5" stroke-width="1.5"/><path d="M60,30 V20" stroke-width="2" fill="none"/><circle cx="60" cy="17" r="3" fill-opacity=".9"/><g stroke-width="1" fill="none" opacity=".8"><path d="M44,182 v10 M52,182 v10 M60,182 v10 M68,182 v10 M76,182 v10"/><path d="M47,162 v8 M55,162 v8 M63,162 v8 M71,162 v8"/><path d="M50,144 v8 M58,144 v8 M66,144 v8"/><path d="M52,126 v8 M60,126 v8 M68,126 v8"/><path d="M54,110 v6 M62,110 v6"/><path d="M56,94 v6 M64,94 v6"/></g></g></symbol>
+</svg>
+
+<div class="bg-decor" aria-hidden="true"></div>
+
+<!-- ═══ शीर्ष पट्टी (Static — स्क्रॉल पर ऊपर जाती है) ═══ -->
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">
+      <svg class="logo" aria-hidden="true"><use href="#mandala"/></svg>
+      <span class="om" aria-hidden="true">ॐ</span>
+      <span><b>Osho Series</b><small>प्रस्तुतकर्ता :- अभिषेक</small></span>
+    </a>
+    <nav class="nav" aria-label="मुख्य नेविगेशन">
+      <a href="#page421" data-spy="page421">भाग-1</a>
+      <a href="#page422" data-spy="page422">स्टडी हब</a>
+      <a href="#page423" data-spy="page423">भाग-2</a>
+      <a href="#rangmahal" data-spy="rangmahal">रंगमहल</a>
+      <a href="#viewer">3D दर्शन</a>
+    </nav>
+    <div class="top-tools">
+      <div class="theme-dots" role="group" aria-label="बैकग्राउंड थीम">
+        <button class="td-ratri" data-th="ratri" aria-pressed="true" title="शाही रात्रि थीम"></button>
+        <button class="td-usha" data-th="usha" aria-pressed="false" title="मरु उषा थीम"></button>
+        <button class="td-neelam" data-th="neelam" aria-pressed="false" title="नीलम दरबार थीम"></button>
+      </div>
+      <button class="btn btn-ghost" id="motionBtn" type="button">⏸ एनीमेशन: चालू</button>
+      <button class="btn btn-gold" id="printBtn" type="button">🖨 PDF सेव करें</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- ═══ नायक खंड ═══ -->
+  <section class="hero" data-anim>
+    <svg class="hero-mandala m1" aria-hidden="true"><use href="#mandala"/></svg>
+    <svg class="hero-mandala m2" aria-hidden="true"><use href="#mandala"/></svg>
+    <span class="diya-float df1" aria-hidden="true"></span><span class="diya-float df2" aria-hidden="true"></span>
+    <span class="diya-float df3" aria-hidden="true"></span><span class="diya-float df4" aria-hidden="true"></span>
+    <span class="diya-float df5" aria-hidden="true"></span><span class="diya-float df6" aria-hidden="true"></span>
+    <div class="hero-om" aria-hidden="true">ॐ</div>
+    <h1>पधारो म्हारे देस <span aria-hidden="true">-</span><span class="h-sub">राजस्थान की भव्य कला एवं संस्कृति</span></h1>
+    <p class="hero-tag">राजस्थान कला एवं संस्कृति : चित्तौड़गढ़ दुर्ग — शाही अध्ययन श्रृंखला • Osho Series</p>
+    <div class="hero-chips">
+      <a href="#page421"><svg aria-hidden="true"><use href="#m-fort"/></svg>भाग-1 • पृष्ठ 421</a>
+      <a href="#page422"><svg aria-hidden="true"><use href="#m-play"/></svg>स्टडी हब • पृष्ठ 422</a>
+      <a href="#page423"><svg aria-hidden="true"><use href="#m-sword"/></svg>भाग-2 • पृष्ठ 423</a>
+      <a href="#viewer"><svg aria-hidden="true"><use href="#m-chakra"/></svg>सजीव 3D दर्शन</a>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"></div>
+  </section>
+
+  <!-- ═══════════════ पृष्ठ 421 — भाग-1 ═══════════════ -->
+  <section class="sheet" id="page421" data-anim>
+    <svg class="corner c-tl" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="corner c-tr" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="corner c-bl" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="corner c-br" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="jali-band" aria-hidden="true"><rect width="100%" height="24" fill="url(#jaliPat)"/></svg>
+
+    <div class="sheet-head">
+      <div class="sh-brand"><span class="om" aria-hidden="true">ॐ</span><span><b>Osho Series</b><small>प्रस्तुतकर्ता :- अभिषेक</small></span></div>
+      <div class="sh-title"><h2>राजस्थान कला एवं संस्कृति : चित्तौड़गढ़ दुर्ग (भाग-1)</h2><span class="ribbon" aria-hidden="true"></span></div>
+      <div class="page-badge">पृष्ठ संख्या : 421</div>
+    </div>
+
+    <!-- भव्य परिदृश्य : मेसा पठार पर चित्तौड़गढ़ (SVG चित्र) -->
+    <figure class="scene-wrap">
+      <svg viewBox="0 0 1000 430" role="img" aria-label="मेसा पठार पर चित्तौड़गढ़ दुर्ग का सजीव चित्रण — विजय स्तम्भ, ध्वजाएँ, गम्भीरी-बेड़च संगम">
+        <defs>
+          <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1546"/><stop offset=".55" stop-color="#2b2160"/><stop offset=".82" stop-color="#12707a"/><stop offset="1" stop-color="#e9b949"/></linearGradient>
+          <linearGradient id="mesaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5f2a"/><stop offset=".25" stop-color="#5c3f56"/><stop offset="1" stop-color="#241b52"/></linearGradient>
+          <linearGradient id="wallG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d87c"/><stop offset="1" stop-color="#b98a2f"/></linearGradient>
+          <linearGradient id="riverG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1ba8a0"/><stop offset=".5" stop-color="#7adfd2"/><stop offset="1" stop-color="#1ba8a0"/></linearGradient>
+          <radialGradient id="sunG"><stop offset="0" stop-color="#fff3cf"/><stop offset=".55" stop-color="#f6d87c"/><stop offset="1" stop-color="#ef9422"/></radialGradient>
+        </defs>
+        <rect width="1000" height="430" fill="url(#skyG)"/>
+        <g fill="#f6d87c"><circle class="tw" cx="90" cy="52" r="2"/><circle class="tw t2" cx="210" cy="34" r="1.6"/><circle class="tw t3" cx="330" cy="66" r="2"/><circle class="tw t2" cx="470" cy="30" r="1.7"/><circle class="tw" cx="590" cy="58" r="1.6"/><circle class="tw t3" cx="700" cy="26" r="2"/><circle class="tw t2" cx="925" cy="46" r="1.8"/><circle class="tw" cx="860" cy="150" r="1.5"/></g>
+        <g transform="translate(795,95)">
+          <circle r="48" fill="none" stroke="#f6d87c" stroke-opacity=".35" stroke-width="2" class="pulse"/>
+          <g class="rot-slow" stroke="#f6d87c" stroke-width="2.4" stroke-linecap="round" opacity=".8"><path d="M0,-40 V-52 M0,40 V52 M-40,0 H-52 M40,0 H52 M-28,-28 L-37,-37 M28,28 L37,37 M28,-28 L37,-37 M-28,28 L-37,37"/></g>
+          <circle r="30" fill="url(#sunG)"/>
+        </g>
+        <g class="cloud" opacity=".16" fill="#fdf6e6"><ellipse cx="0" cy="86" rx="66" ry="15"/><ellipse cx="42" cy="76" rx="44" ry="12"/><ellipse cx="-40" cy="78" rx="36" ry="10"/></g>
+        <g class="cloud c2" opacity=".13" fill="#fdf6e6"><ellipse cx="0" cy="140" rx="80" ry="16"/><ellipse cx="52" cy="130" rx="46" ry="12"/></g>
+        <g class="cloud c3" opacity=".1" fill="#fdf6e6"><ellipse cx="0" cy="52" rx="54" ry="11"/><ellipse cx="34" cy="44" rx="32" ry="9"/></g>
+        <g class="birds" stroke="#1c1546" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".75"><path d="M0,120 q7,-8 14,0 q7,-8 14,0"/><path d="M40,138 q6,-7 12,0 q6,-7 12,0"/><path d="M22,152 q5,-6 10,0 q5,-6 10,0"/></g>
+        <path d="M0,340 L90,300 L200,322 L330,296 L470,318 L640,292 L800,316 L920,296 L1000,324 V430 H0 Z" fill="#241b52" opacity=".7"/>
+        <path d="M120,336 L176,206 L258,190 L722,190 L802,214 L862,336 Z" fill="url(#mesaG)"/>
+        <g stroke="#1c1546" stroke-opacity=".28" stroke-width="3"><path d="M235,196 L215,330 M320,192 L308,334 M430,192 L426,336 M560,192 L566,336 M660,192 L676,334 M745,196 L775,330"/></g>
+        <path d="M258,190 L722,190" stroke="#f6d87c" stroke-width="2.4" stroke-opacity=".65"/>
+        <rect x="206" y="180" width="548" height="12" fill="url(#wallG)"/>
+        <g fill="url(#wallG)"><rect x="212" y="170" width="13" height="10"/><rect x="250" y="170" width="13" height="10"/><rect x="288" y="170" width="13" height="10"/><rect x="326" y="170" width="13" height="10"/><rect x="364" y="170" width="13" height="10"/><rect x="402" y="170" width="13" height="10"/><rect x="440" y="170" width="13" height="10"/><rect x="516" y="170" width="13" height="10"/><rect x="554" y="170" width="13" height="10"/><rect x="592" y="170" width="13" height="10"/><rect x="630" y="170" width="13" height="10"/><rect x="668" y="170" width="13" height="10"/><rect x="706" y="170" width="13" height="10"/><rect x="737" y="170" width="13" height="10"/></g>
+        <path d="M462,192 v-22 a18,15 0 0 1 36,0 v22 Z" fill="#241b52" stroke="#f6d87c" stroke-width="2"/>
+        <ellipse cx="586" cy="120" rx="52" ry="60" fill="#f6d87c" opacity=".12" class="pulse"/>
+        <g transform="translate(548,58) scale(.62)" color="#f6d87c"><use href="#art-stambh"/></g>
+        <g transform="translate(292,120)" stroke="#e9b949" fill="#b98a2f" fill-opacity=".5" stroke-width="1.6">
+          <path d="M0,60 h36 v6 h-36Z"/><path d="M4,46 h28 v14 h-28Z"/><path d="M2,42 h32 v4 h-32Z"/><path d="M7,30 h22 v12 h-22Z"/><path d="M5,26 h26 v4 h-26Z"/><path d="M10,16 h16 v10 h-16Z"/><path d="M8,12 h20 v4 h-20Z"/><path d="M13,4 h10 v8 h-10Z"/><path d="M14,4 Q18,-6 22,4Z"/>
+        </g>
+        <g transform="translate(240,148)"><path d="M0,34 V-14" stroke="#7a5a10" stroke-width="2.6"/><path class="flag" d="M0,-14 C14,-20 24,-8 40,-14 L34,-2 L40,10 C24,16 14,4 0,10 Z" fill="#ef9422"/></g>
+        <g transform="translate(478,128)"><path d="M0,26 V-22" stroke="#7a5a10" stroke-width="2.6"/><path class="flag f2" d="M0,-22 C16,-28 28,-14 46,-22 L39,-8 L46,6 C28,12 16,-2 0,4 Z" fill="#f6d87c"/></g>
+        <g transform="translate(704,148)"><path d="M0,34 V-14" stroke="#7a5a10" stroke-width="2.6"/><path class="flag f3" d="M0,-14 C14,-20 24,-8 40,-14 L34,-2 L40,10 C24,16 14,4 0,10 Z" fill="#1ba8a0"/></g>
+        <path d="M40,430 C190,402 330,412 486,414" stroke="url(#riverG)" stroke-width="17" fill="none" stroke-linecap="round" opacity=".85"/>
+        <path d="M960,430 C810,398 668,410 514,414" stroke="url(#riverG)" stroke-width="15" fill="none" stroke-linecap="round" opacity=".85"/>
+        <path class="flow" d="M40,430 C190,402 330,412 486,414" stroke="#fdf6e6" stroke-width="2.4" fill="none" opacity=".8"/>
+        <path class="flow f2" d="M960,430 C810,398 668,410 514,414" stroke="#fdf6e6" stroke-width="2.4" fill="none" opacity=".8"/>
+        <ellipse cx="500" cy="417" rx="30" ry="9" fill="#f6d87c" opacity=".4" class="pulse"/>
+        <g transform="translate(489,404) scale(.9)" color="#f6d87c" class="pulse"><use href="#m-lotus" width="24" height="24"/></g>
+        <g class="sway-g" transform="translate(130,394)" stroke="#2e8b57" stroke-width="2.6" fill="none" stroke-linecap="round"><path d="M0,36 C-2,18 -6,10 -10,0 M8,36 C8,16 6,8 4,-2 M16,36 C18,18 22,10 26,2"/><circle cx="-10" cy="-2" r="3" fill="#e9b949" stroke="none"/><circle cx="4" cy="-4" r="3" fill="#e9b949" stroke="none"/><circle cx="26" cy="0" r="3" fill="#e9b949" stroke="none"/></g>
+        <g class="sway-g s2" transform="translate(846,392)" stroke="#2e8b57" stroke-width="2.6" fill="none" stroke-linecap="round"><path d="M0,36 C-2,18 -6,10 -10,0 M8,36 C8,16 6,8 4,-2 M16,36 C18,18 22,10 26,2"/><circle cx="-10" cy="-2" r="3" fill="#ef9422" stroke="none"/><circle cx="4" cy="-4" r="3" fill="#ef9422" stroke="none"/><circle cx="26" cy="0" r="3" fill="#ef9422" stroke="none"/></g>
+      </svg>
+    </figure>
+
+    <div class="stat-chips">
+      <span class="stat-chip"><svg aria-hidden="true"><use href="#m-fort"/></svg>चित्तौड़गढ़ दुर्ग (305 हेक्टेयर)</span>
+      <span class="stat-chip"><svg aria-hidden="true"><use href="#m-mountain"/></svg>मेसा का पठार (ऊँचाई : 609 मी.)</span>
+      <span class="stat-chip"><svg aria-hidden="true"><use href="#m-water"/></svg>गम्भीरी व बेड़च नदियों का संगम</span>
+    </div>
+    <figcaption class="fig-cap">
+      <p class="hi">चित्तौड़गढ़ जिले [उदयपुर संभाग] में अरावली के 'मेसा पठार' पर स्थित गौरवशाली चित्तौड़गढ़ दुर्ग का 2D/3D चित्रण।</p>
+      <p class="en">2D/3D illustration of the glorious Chittorgarh Fort situated on the 'Mesa Plateau' of Aravalli in Chittorgarh district (Udaipur division).</p>
+    </figcaption>
+
+    <!-- ═══ सजीव 3D दर्शन (Canvas) ═══ -->
+    <div class="viewer" id="viewer">
+      <div class="viewer-head">
+        <svg aria-hidden="true"><use href="#m-chakra"/></svg>
+        <b>श्री विजय स्तम्भ — सजीव 3D दर्शन</b>
+        <small>(कीर्ति स्तम्भ • 9 मंजिला • मेसा पठार, चित्तौड़गढ़)</small>
+      </div>
+      <div class="canvas-holder">
+        <canvas id="gl3d" role="img" aria-label="विजय स्तम्भ का घूमता हुआ त्रि-आयामी स्वर्ण प्रतिरूप — माउस से घुमाएँ, स्क्रॉल से ज़ूम करें" tabindex="0"></canvas>
+        <div class="canvas-fallback" id="glFallback" hidden>
+          <svg aria-hidden="true"><use href="#art-stambh"/></svg>
+          <p>आपके ब्राउज़र में कैनवास उपलब्ध नहीं है — स्थिर स्वर्ण चित्र प्रस्तुत है।</p>
+        </div>
+      </div>
+      <div class="v-controls" id="vControls">
+        <label class="vc-group">गति <input type="range" id="cSpeed" min="0" max="200" value="55"><output id="oSpeed">55</output></label>
+        <label class="vc-group">कोण <input type="range" id="cPitch" min="4" max="70" value="18"><output id="oPitch">18°</output></label>
+        <label class="vc-group">ज़ूम <input type="range" id="cZoom" min="55" max="240" value="100"><output id="oZoom">1.0×</output></label>
+        <label class="v-check"><input type="checkbox" id="cAuto" checked> स्वतः घूर्णन</label>
+        <label class="v-check"><input type="checkbox" id="cGlow" checked> चमक</label>
+        <label class="v-check"><input type="checkbox" id="cStars" checked> तारे</label>
+        <label class="vc-group">शैली <select id="cStyle"><option value="solid" selected>ठोस स्वर्ण</option><option value="wire">तार-जाल</option></select></label>
+        <label class="vc-group">थीम <select id="cTheme"><option value="night" selected>शाही रात्रि</option><option value="dusk">स्वर्णिम संध्या</option><option value="neelam">नीलम दरबार</option></select></label>
+        <button class="v-btn alt" id="cReset" type="button">↺ रीसेट</button>
+        <button class="v-btn" id="cSave" type="button">⬇ PNG सेव</button>
+      </div>
+      <p class="v-hint">🖱 माउस खींचकर घुमाएँ • स्क्रॉल-व्हील से ज़ूम • डबल-क्लिक = दृश्य रीसेट • मोबाइल पर क्षैतिज स्वाइप से घुमाएँ • कीबोर्ड: ← → ↑ ↓, + −</p>
+    </div>
+
+    <!-- ═══ खंड : उपनाम ═══ -->
+    <div class="arch-head">
+      <svg class="arch-bg" aria-hidden="true"><use href="#jharokha"/></svg>
+      <h3>❖ चित्तौड़ किले के प्रमुख उपनाम एवं प्रसिद्ध उक्ति</h3>
+      <p class="en-sub">Major Nicknames &amp; Famous Saying of Chittorgarh Fort</p>
+      <div class="tassels" aria-hidden="true"><svg><use href="#m-tassel"/></svg><svg><use href="#m-tassel"/></svg><svg><use href="#m-tassel"/></svg></div>
+    </div>
+
+    <div class="duo">
+      <ul class="pts">
+        <li class="pt"><span class="mk sway" aria-hidden="true"><svg><use href="#m-crown"/></svg></span><div><p class="hi">राजस्थान के सभी दुर्गों का 'सिरमोर' [सर्वश्रेष्ठ ताज या मुकुट] और 'दुर्गाधिराज' [सभी किलों का राजा] इसी किले को कहा जाता है।</p><p class="en">This fort is famously honored as the 'Sirmor' (crown jewel) of all forts in Rajasthan and 'Durgadhiraj' (King of Forts).</p></div></li>
+        <li class="pt"><span class="mk sway" aria-hidden="true"><svg><use href="#m-crown"/></svg></span><div><p class="hi">शूरवीरों के अद्वितीय बलिदान [अतुलनीय त्याग] के कारण इसे 'वीरों का तीर्थ' [बलिदानियों का पवित्र स्थल] भी कहा जाता है।</p><p class="en">Owing to the unmatched sacrifices of brave warriors, it is also revered as the 'Pilgrimage of the Brave' (Veeron ka Teerth).</p></div></li>
+        <li class="pt"><span class="mk sway" aria-hidden="true"><svg><use href="#m-crown"/></svg></span><div><p class="hi">इस किले की श्रेष्ठता के बारे में प्रसिद्ध उक्ति [लोकोक्ति/कहावत] प्रचलित है — "गढ़ तो गढ़ चित्तौड़गढ़, बाकी सब गढ़ैया [छोटे-मोटे किले]।"</p><p class="en">A famous proverb celebrates its supremacy — "Only Chittorgarh is truly a fort; all others are mere small fortresses."</p></div></li>
+        <li class="pt"><span class="mk sway" aria-hidden="true"><svg><use href="#m-crown"/></svg></span><div><p class="hi">दुर्ग के भीतर अनगिनत प्राचीन मंदिर होने के कारण यह 'हिन्दू देवी-देवताओं का अजायबघर' [विशाल संग्रहालय] कहलाता है।</p><p class="en">Because of numerous ancient temples inside, it is called the 'Museum of Hindu Gods and Goddesses'.</p></div></li>
+        <li class="pt"><span class="mk sway" aria-hidden="true"><svg><use href="#m-crown"/></svg></span><div><p class="hi">सामरिक व भौगोलिक स्थिति के कारण इसे 'राजस्थान का दक्षिणी पूर्वी प्रवेश द्वार' तथा 'मालवा का प्रवेश द्वार' भी कहा जाता है।</p><p class="en">Due to its strategic geography, it is also called the 'South-Eastern Gateway of Rajasthan' and the 'Gateway of Malwa'.</p></div></li>
+        <li class="pt"><span class="mk sway" aria-hidden="true"><svg><use href="#m-crown"/></svg></span><div><p class="hi">यह किला अपनी बेमिसाल शान के लिए 'राजस्थान का गौरव' कहलाता है तथा इसे प्राचीन नाम 'चित्रकुटगढ़' व 'चित्रकोट' से भी जाना जाता है।</p><p class="en">It is celebrated as the 'Pride of Rajasthan' and was historically known by the names 'Chitrakutgarh' and 'Chitrakot'.</p></div></li>
+      </ul>
+      <aside class="side-art">
+        <div class="art-card">
+          <svg viewBox="0 0 320 230" role="img" aria-label="सिरमौर — रत्नजड़ित शाही मुकुट, ढाल और देव-प्रतिमा संग्रहालय का सजीव चित्र">
+            <g transform="translate(160,104)" color="#b98a2f" opacity=".35" class="rot-slower"><use href="#mandala" x="-100" y="-100" width="200" height="200"/></g>
+            <g stroke="#7a5a10" stroke-width="3" stroke-linecap="round" opacity=".85"><path d="M76,150 L216,58 M96,58 L236,150" /></g>
+            <g transform="translate(160,96)">
+              <path d="M-64,26 L-72,-30 L-32,2 L0,-46 L32,2 L72,-30 L64,26 Z" fill="#e9b949" stroke="#7a5a10" stroke-width="3"/>
+              <rect x="-64" y="26" width="128" height="14" rx="5" fill="#f6d87c" stroke="#7a5a10" stroke-width="2.4"/>
+              <circle class="gem" cx="0" cy="-46" r="6" fill="#1ba8a0" stroke="#7a5a10" stroke-width="2"/>
+              <circle class="gem g2" cx="-72" cy="-30" r="5" fill="#ef9422" stroke="#7a5a10" stroke-width="2"/>
+              <circle class="gem g3" cx="72" cy="-30" r="5" fill="#2f6fb3" stroke="#7a5a10" stroke-width="2"/>
+              <circle class="gem g2" cx="-30" cy="33" r="4" fill="#12707a"/><circle class="gem" cx="0" cy="33" r="4" fill="#ef9422"/><circle class="gem g3" cx="30" cy="33" r="4" fill="#12707a"/>
+            </g>
+            <g transform="translate(66,178)" color="#12707a"><use href="#m-shield" width="44" height="44"/></g>
+            <g transform="translate(160,196)" stroke="#7a5a10" stroke-width="2" fill="#f6d87c" fill-opacity=".5">
+              <path class="shim" d="M-46,14 h92 v6 h-92Z"/><path class="shim s2" d="M-40,-14 h80 v6 h-80Z"/>
+              <path class="shim" d="M-36,-8 v22 M-14,-8 v22 M8,-8 v22 M30,-8 v22" stroke-width="5"/>
+              <path class="shim s3" d="M-44,-14 L0,-30 L44,-14 Z"/>
+            </g>
+            <g transform="translate(226,178)" color="#c97a12" class="sway-g"><use href="#m-flag" width="40" height="40"/></g>
+          </svg>
+          <p class="art-label">सिरमौर • दुर्गाधिराज • देवी-देवताओं का अजायबघर</p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="box box-fix">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-search"/></svg>🔍 किताबों में गलती / ऐतिहासिक व वर्तनी सुधार — छात्र भी स्वयं जांच लेवें</p>
+      <p class="fix-line"><svg class="mini" aria-hidden="true"><use href="#m-search"/></svg><span>1. वर्तनी सुधार: ऊपर वर्णित 'चित्रकुटगढ़' की मानक शुद्ध वर्तनी 'चित्रकूटगढ़' तथा 'सिरमोर' की शुद्ध वर्तनी 'सिरमौर' है। 2. ऐतिहासिक तथ्य सुधार: डॉ. गोपीनाथ शर्मा व मानक इतिहास ग्रंथों के अनुसार 'हिन्दू देवी-देवताओं का अजायबघर' मुख्यतः दुर्ग के भीतर स्थित 9 मंजिला 'विजय स्तम्भ' को कहा जाता है (न कि पूरे दुर्ग को)।</span></p>
+      <p class="en">AI Verification Note (Books contained errors; corrected per standard history—students should also verify): 1. Standard Hindi spellings are 'Chitrakutgarh' (चित्रकूटगढ़) and 'Sirmaur' (सिरमौर). 2. Historically, 'Museum of Hindu Gods &amp; Goddesses' specifically refers to the 9-story Vijay Stambh inside the fort rather than the entire fort.</p>
+    </div>
+
+    <div class="box box-trick">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-diya"/></svg>💡 याद रखने की ट्रिक (Memory Trick)</p>
+      <p class="trick-quote">"गौरव सिरी के वीर मालवा से दुर्गा के अजायबघर (चित्रकोट) आए" — (गौरव = राजस्थान का गौरव, सिरी = सिरमौर, वीर = वीरों का तीर्थ, मालवा = मालवा/द.-पू. प्रवेश द्वार, दुर्गा = दुर्गाधिराज, अजायबघर = देवी-देवताओं का अजायबघर, चित्रकोट = चित्रकूटगढ़)।</p>
+      <p class="en">Trick: Link all key titles—Pride (Gaurav), Crown (Sirmaur), Brave (Veer), Malwa Gateway, King of Forts (Durgadhiraj), Temple Museum (Ajayabghar), and Chitrakot—in one short sentence.</p>
+    </div>
+
+    <div class="box box-extra">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-book"/></svg>📚 अतिरिक्त परीक्षा उपयोगी ज्ञान (Extra Knowledge)</p>
+      <div class="with-art">
+        <div class="txt">
+          <p>इसी दुर्ग में स्थित 9 मंजिला 'विजय स्तम्भ' [कीर्ति स्तम्भ] को विशेष रूप से 'भारतीय मूर्तिकला का विश्वकोश' [मूर्तियों का विशाल संग्रह] भी कहा जाता है।</p>
+          <p class="en">The 9-story 'Vijay Stambh' located inside this fort is also specifically praised as the 'Encyclopedia of Indian Sculpture'.</p>
+        </div>
+        <svg class="mini-art pulse" viewBox="0 0 120 210" color="#0d4a52" role="img" aria-label="नौ मंजिला विजय स्तम्भ का स्वर्ण रेखा-चित्र"><use href="#art-stambh"/></svg>
+      </div>
+    </div>
+
+    <!-- ═══ खंड : निर्माण ═══ -->
+    <div class="arch-head">
+      <svg class="arch-bg" aria-hidden="true"><use href="#jharokha"/></svg>
+      <h3>✦ दुर्ग का निर्माण, भौगोलिक स्थिति व विशाल आकार</h3>
+      <p class="en-sub">Construction, Geographical Location &amp; Massive Dimensions</p>
+      <div class="tassels" aria-hidden="true"><svg><use href="#m-tassel"/></svg><svg><use href="#m-tassel"/></svg><svg><use href="#m-tassel"/></svg></div>
+    </div>
+
+    <div class="duo">
+      <ul class="pts">
+        <li class="pt"><span class="mk" aria-hidden="true"><svg><use href="#m-compass"/></svg></span><div><p class="hi">इस किले का कुल क्षेत्रफल [फैलाव] 305 हेक्टेयर है, और इस प्रकार क्षेत्रफल की दृष्टि से यह राजस्थान का सबसे बड़ा किला है।</p><p class="en">The total area of this fort is 305 hectares, making it the largest fort in Rajasthan by area.</p></div></li>
+        <li class="pt"><span class="mk" aria-hidden="true"><svg><use href="#m-compass"/></svg></span><div><p class="hi">इस विशालकाय [बहुत बड़े] दुर्ग का विस्तार 8 किलोमीटर लम्बाई तथा लगभग 2 किलोमीटर चौड़ाई में फैला हुआ है।</p><p class="en">This massive fortress extends across 8 kilometers in length and approximately 2 kilometers in width.</p></div></li>
+        <li class="pt"><span class="mk" aria-hidden="true"><svg><use href="#m-compass"/></svg></span><div><p class="hi">'Unesco Nomination Dossier for Hill Forts of Rajasthan' [यूनेस्को नामांकन दस्तावेज़] के स्रोत अनुसार यह किला 609 मीटर की ऊँचाई पर 'मेसा के पठार' पर स्थित है।</p><p class="en">According to the 'UNESCO Nomination Dossier for Hill Forts of Rajasthan', this fort stands on the 'Mesa Plateau' at an elevation of 609 meters.</p></div></li>
+        <li class="pt"><span class="mk" aria-hidden="true"><svg><use href="#m-compass"/></svg></span><div><p class="hi">निर्माण काल [बनने का समय] के अनुसार यह ऐतिहासिक किला 7वीं शताब्दी में निर्मित माना जाता है।</p><p class="en">In terms of its period of origin, this historic fort was constructed in the 7th century CE.</p></div></li>
+        <li class="pt"><span class="mk" aria-hidden="true"><svg><use href="#m-compass"/></svg></span><div><p class="hi">'वीर विनोद', 'कुमारपाल प्रबन्ध' और 'मुहणौत नैणसी' के ग्रंथों के अनुसार इस दुर्ग का निर्माण मौर्य राजा चित्रांग मौर्य ने करवाया था।</p><p class="en">According to 'Vir Vinod', 'Kumarapala Prabandha', and 'Muhnot Nainsi', the fort was constructed by Mauryan ruler Chitrang Maurya.</p></div></li>
+        <li class="pt"><span class="mk" aria-hidden="true"><svg><use href="#m-compass"/></svg></span><div><p class="hi">अजमेर [अजमेर संभाग] स्थित 'मा. शि. बोर्ड' की 'राजस्थान का इतिहास एवं संस्कृति (कक्षा-10)' तथा मेवाड़ के ग्रन्थ 'वीर विनोद' के अनुसार चित्रांग (चित्रांगद) ने अपने नाम पर इसका नाम 'चित्रकोट' रखा, जिसका परिवर्तित [बदला हुआ] रूप 'चित्तौड़' है।</p><p class="en">As per 'History &amp; Culture of Rajasthan (Class-10, RBSE Ajmer)' and Mewar's 'Vir Vinod', King Chitrang (Chitrangada) named it 'Chitrakot' after himself, which later evolved into 'Chittor'.</p></div></li>
+        <li class="pt"><span class="mk" aria-hidden="true"><svg><use href="#m-compass"/></svg></span><div><p class="hi">वंश परिचय [पारिवारिक संबंध] के अनुसार चित्रांगद मौर्य, मौर्य वंश के शासक बृहद्रथ का पुत्र था।</p><p class="en">Regarding his lineage, Chitrangada Maurya was the son of King Brihadratha of the Maurya dynasty.</p></div></li>
+        <li class="pt"><span class="mk" aria-hidden="true"><svg><use href="#m-compass"/></svg></span><div><p class="hi">बाद में 15वीं शताब्दी के दौरान मेवाड़ के यशस्वी शासक महाराणा कुम्भा ने इस किले का भव्य पुनः निर्माण [जीर्णोद्धार व विस्तार] करवाया था।</p><p class="en">Later, during the 15th century, the illustrious ruler Maharana Kumbha carried out extensive reconstruction of this fort.</p></div></li>
+      </ul>
+      <aside class="side-art">
+        <div class="art-card">
+          <svg viewBox="0 0 320 220" role="img" aria-label="मेसा पठार का मापन चित्र — 609 मीटर ऊँचाई और 305 हेक्टेयर क्षेत्रफल दर्शाते तीर">
+            <rect width="320" height="220" rx="10" fill="#fdf3dd"/>
+            <g stroke="#b98a2f" stroke-opacity=".25" stroke-width="1"><path d="M0,44 H320 M0,88 H320 M0,132 H320 M0,176 H320 M64,0 V220 M128,0 V220 M192,0 V220 M256,0 V220"/></g>
+            <path d="M60,168 L92,84 L228,84 L262,168 Z" fill="#e9b949" fill-opacity=".35" stroke="#7a5a10" stroke-width="2.4"/>
+            <path class="drawline" d="M60,168 L92,84 L228,84 L262,168 Z" fill="none" stroke="#12707a" stroke-width="2"/>
+            <g fill="#7a5a10"><rect x="104" y="74" width="9" height="10"/><rect x="126" y="74" width="9" height="10"/><rect x="148" y="74" width="9" height="10"/><rect x="170" y="74" width="9" height="10"/><rect x="192" y="74" width="9" height="10"/><rect x="212" y="74" width="9" height="10"/></g>
+            <g transform="translate(152,36) scale(.2)" color="#7a5a10"><use href="#art-stambh"/></g>
+            <g stroke="#c97a12" stroke-width="2.4" class="shim"><path d="M40,84 V168 M34,90 L40,84 L46,90 M34,162 L40,168 L46,162"/></g>
+            <text x="14" y="132" font-size="14" font-weight="800" fill="#8a5a10" font-family="Nirmala UI,Mangal,sans-serif">609 मी.</text>
+            <g stroke="#12707a" stroke-width="2.4" class="shim s2"><path d="M60,192 H262 M66,186 L60,192 L66,198 M256,186 L262,192 L256,198"/></g>
+            <text x="118" y="212" font-size="14" font-weight="800" fill="#0d4a52" font-family="Nirmala UI,Mangal,sans-serif">305 हेक्टेयर</text>
+            <g class="rot-slow" transform="translate(284,32)" color="#12707a"><use href="#m-compass" x="-16" y="-16" width="32" height="32"/></g>
+          </svg>
+          <p class="art-label">मेसा पठार • भौगोलिक मापन</p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="box box-fix">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-search"/></svg>🔍 किताबों में गलती / ऐतिहासिक तथ्य सुधार — छात्र भी स्वयं जांच लेवें</p>
+      <p class="fix-line"><svg class="mini" aria-hidden="true"><use href="#m-search"/></svg><span>1. कालानुक्रम सुधार: मगध के अंतिम मौर्य सम्राट बृहद्रथ का शासन लगभग 185 ईसा पूर्व में समाप्त हो गया था, जबकि 7वीं सदी ईस्वी में चित्तौड़ दुर्ग बनवाने वाले चित्रांगद मौर्य एक स्थानीय मोरी शासक थे—अतः उन्हें ईसा पूर्व के बृहद्रथ का प्रत्यक्ष पुत्र कहना ऐतिहासिक कालक्रम से मेल नहीं खाता। 2. माप सुधार: UNESCO व पुरातत्व स्रोतों के अनुसार दुर्ग की लंबाई लगभग 5 किमी, कुल प्राचीर परिधि 13 किमी (आंतरिक/नामांकन परिधि 4.5 किमी) तथा क्षेत्रफल लगभग 280–305 हेक्टेयर है (किताबों में दिया '8 किमी × 2 किमी' अतिशयोक्तिपूर्ण है)।</span></p>
+      <p class="en">AI Verification Note (Books contained errors; corrected after historical check—students should verify): 1. Emperor Brihadratha Maurya died ~185 BCE, whereas Chitrangada Mori lived in the 7th century CE, making direct father-son lineage chronologically inconsistent. 2. Actual plateau length is ~5 km with a 13 km outer perimeter wall (area ~280–305 ha), rather than 8 km × 2 km.</p>
+    </div>
+
+    <div class="box box-trick">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-diya"/></svg>💡 याद रखने की ट्रिक (Memory Trick)</p>
+      <p class="trick-quote">"7 में चित्रांग, 15 में कुम्भा; 305 हेक्टेयर लंबा, 609 मेसा ऊँचा!" — (7वीं सदी चित्रांग मौर्य, 15वीं सदी महाराणा कुम्भा, 305 हेक्टेयर क्षेत्रफल, 609 मी. मेसा पठार ऊँचाई)।</p>
+      <p class="en">Trick: Remember the numbers together: 7th c. Chitrang, 15th c. Kumbha, 305 hectares area, and 609 m Mesa Plateau height.</p>
+    </div>
+
+    <div class="box box-extra">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-book"/></svg>📚 अतिरिक्त परीक्षा उपयोगी ज्ञान (Extra Knowledge)</p>
+      <div class="with-art">
+        <div class="txt">
+          <p>21 जून 2013 को यूनेस्को (UNESCO) ने राजस्थान के 6 पहाड़ी किलों में चित्तौड़गढ़ को विश्व धरोहर [वर्ल्ड हेरिटेज] घोषित किया (ट्रिक: 'चीकू-गाजर-आम' = चित्तौड़, कुंभलगढ़, गागरोन, जैसलमेर, रणथम्भौर, आमेर)।</p>
+          <p class="en">On 21 June 2013, UNESCO inscribed Chittorgarh among the 6 Hill Forts of Rajasthan as a World Heritage Site.</p>
+        </div>
+        <svg class="mini-art" viewBox="0 0 120 130" role="img" aria-label="विश्व धरोहर प्रतीक — लॉरेल शाखाओं में घिरा घूमता भूगोल">
+          <g class="sway-g" stroke="#2e8b57" stroke-width="2.6" fill="none" stroke-linecap="round"><path d="M22,108 C10,86 10,60 24,40"/><path d="M20,96 l-9,-3 M18,82 l-9,-5 M18,68 l-8,-7 M22,54 l-7,-8" stroke-width="2.2"/></g>
+          <g class="sway-g s2" stroke="#2e8b57" stroke-width="2.6" fill="none" stroke-linecap="round"><path d="M98,108 C110,86 110,60 96,40"/><path d="M100,96 l9,-3 M102,82 l9,-5 M102,68 l8,-7 M98,54 l7,-8" stroke-width="2.2"/></g>
+          <circle cx="60" cy="66" r="30" fill="#1ba8a0" fill-opacity=".2" stroke="#0d4a52" stroke-width="2.4"/>
+          <g stroke="#0d4a52" stroke-width="1.6" fill="none"><ellipse cx="60" cy="66" rx="30" ry="12"/><ellipse class="drawline" cx="60" cy="66" rx="14" ry="30"/><path d="M30,66 h60"/></g>
+          <g transform="translate(60,18)" color="#c97a12" class="pulse"><use href="#m-star" x="-12" y="-12" width="24" height="24"/></g>
+          <rect x="34" y="104" width="52" height="18" rx="9" fill="#e9b949" stroke="#7a5a10" stroke-width="1.6"/>
+          <text x="60" y="117" text-anchor="middle" font-size="12" font-weight="800" fill="#241a08" font-family="Georgia,serif">2013</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="sheet-foot">
+      <span>Osho Series | प्रस्तुतकर्ता :- अभिषेक</span>
+      <span>विषय : राजस्थान कला एवं संस्कृति (चित्तौड़गढ़ दुर्ग)</span>
+      <span class="fp">पृष्ठ संख्या : 421 (भाग-1)</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════ पृष्ठ 422 — स्टडी हब ═══════════════ -->
+  <section class="sheet hub" id="page422" data-anim>
+    <svg class="corner c-tl" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="corner c-tr" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="corner c-bl" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="corner c-br" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="jali-band" style="color:var(--gold2)" aria-hidden="true"><rect width="100%" height="24" fill="url(#jaliPat)"/></svg>
+
+    <div class="sheet-head">
+      <div class="sh-brand"><span class="om" aria-hidden="true">ॐ</span><span><b>Reading with Abhishek</b><small>प्रस्तुतकर्ता :- अभिषेक (Osho Series Official Hub)</small></span></div>
+      <div class="sh-title"><h2>आधिकारिक YouTube एवं अध्ययन समुदाय से जुड़ें</h2><span class="ribbon" aria-hidden="true"></span></div>
+      <div class="page-badge">पृष्ठ संख्या : 422</div>
+    </div>
+
+    <div class="zoom-banner">
+      <svg class="phone" viewBox="0 0 64 100" role="img" aria-label="ज़ूम-इन करता मोबाइल — स्पष्ट पठन संकेत">
+        <rect x="8" y="4" width="48" height="92" rx="10" fill="#241b52" stroke="#e9b949" stroke-width="2.4"/>
+        <rect x="14" y="14" width="36" height="66" rx="4" fill="#12707a" fill-opacity=".35"/>
+        <g stroke="#f6d87c" stroke-width="2.4" stroke-linecap="round"><path class="shim" d="M19,24 h26"/><path class="shim s2" d="M19,34 h20"/><path class="shim s3" d="M19,44 h24"/><path class="shim" d="M19,54 h16"/></g>
+        <circle cx="32" cy="88" r="3.4" fill="none" stroke="#e9b949" stroke-width="2"/>
+        <g transform="translate(40,58)"><circle class="zring" r="12" fill="none" stroke="#f6d87c" stroke-width="2"/><circle class="zring z2" r="12" fill="none" stroke="#1ba8a0" stroke-width="2"/><circle r="8" fill="none" stroke="#f6d87c" stroke-width="2.4"/><path d="M6,6 L13,13" stroke="#f6d87c" stroke-width="2.6" stroke-linecap="round"/><path d="M-3,0 h6 M0,-3 v6" stroke="#f6d87c" stroke-width="1.8"/></g>
+      </svg>
+      <div class="txt">
+        <p class="hi">📱 पढ़ने का आसान निर्देश : सभी अक्षर व नोट्स बिल्कुल स्पष्ट देखने के लिए कृपया अपने मोबाइल/स्क्रीन पर पेज को ज़ूम इन (Zoom In) करके पढ़ें!</p>
+        <p class="en">Easy Reading Guide: For crystal-clear readability of every line and diagram, please Zoom In on the page while studying!</p>
+      </div>
+    </div>
+
+    <h3 class="hub-style">✨ पढ़ाई का नया अंदाज़ ✨</h3>
+
+    <div class="yt-card">
+      <svg class="plane" style="position:absolute;top:16px;left:20px;width:34px;height:34px;color:var(--peacock2)" aria-hidden="true"><use href="#m-plane"/></svg>
+      <svg viewBox="0 0 120 84" class="yt-play" role="img" aria-label="स्पंदित होता YouTube प्ले बटन">
+        <circle class="zring" cx="60" cy="42" r="30" fill="none" stroke="#e9b949" stroke-width="2"/>
+        <circle class="zring z2" cx="60" cy="42" r="30" fill="none" stroke="#1ba8a0" stroke-width="2"/>
+        <rect x="24" y="18" width="72" height="48" rx="14" fill="#ef9422" stroke="#f6d87c" stroke-width="2.6"/>
+        <path d="M52,30 L74,42 L52,54 Z" fill="#241a08"/>
+      </svg>
+      <div class="yt-links">
+        <a href="http://www.youtube.com/@Reading_with__Abhishek" target="_blank" rel="noopener"><svg style="width:20px;height:20px" aria-hidden="true"><use href="#m-play"/></svg>Reading with Abhishek</a>
+      </div>
+      <div class="yt-links">
+        <a href="http://www.youtube.com/@Reading_with__Abhishek" target="_blank" rel="noopener">चैनल को सब्सक्राइब करें और विषय को और भी ज्यादा गहराई से पढ़ें</a>
+      </div>
+      <p class="en" style="border:none;text-align:center">Subscribe to the 'Reading with Abhishek' YouTube channel and study every subject in greater depth! (Click above or button below)</p>
+      <p class="yt-quote">रटने वालों से नहीं, समझने वालों से पढ़ाई होती है। — यहाँ हर विषय मिलेगा — गहराई से, आसानी से!</p>
+      <p class="en" style="border:none;text-align:center">Real learning belongs to those who understand, not merely memorize. Here you get every topic — in depth, made easy!</p>
+      <a class="sub-btn" href="http://www.youtube.com/@Reading_with__Abhishek" target="_blank" rel="noopener"><span class="bell" aria-hidden="true">🔔</span> ▶ SUBSCRIBE NOW <span class="bell" aria-hidden="true">🔔</span></a>
+      <p class="daily">⚡ हर दिन नया वीडियो — मिस मत कीजिए! ⚡</p>
+      <p class="en" style="border:none;text-align:center">⚡ A brand-new educational video every single day — Don't miss out! ⚡</p>
+    </div>
+
+    <div class="feat-grid">
+      <div class="feat"><span class="f-emoji" aria-hidden="true">📖</span><b>गहराई से पढ़ाई</b><span>Deep Conceptual Clarity</span></div>
+      <div class="feat"><span class="f-emoji" aria-hidden="true">🎯</span><b>Exam Focused</b><span>परीक्षा की दृष्टि से सटीक तथ्य</span></div>
+      <div class="feat"><span class="f-emoji" aria-hidden="true">💡</span><b>आसान भाषा</b><span>Simple Hindi + English Notes</span></div>
+    </div>
+
+    <div class="backup">
+      <p class="hi">हमारे दूसरे बैकअप चैनल को भी सब्सक्राइब करें</p>
+      <p class="en">Subscribe to our second Backup YouTube Channel (2.0)</p>
+      <span class="backup-chip"><svg aria-hidden="true"><use href="#m-bell"/></svg>बैकअप चैनल</span>
+    </div>
+
+    <div class="social-grid">
+      <a class="social" href="https://www.instagram.com/reading__with__abhishek" target="_blank" rel="noopener"><span class="s-ic s-insta"><svg aria-hidden="true"><use href="#m-camera"/></svg></span><span><b>Instagram</b><span>जुड़ने हेतु क्लिक करें</span></span></a>
+      <a class="social" href="https://whatsapp.com/channel/0029Vaxf8513AzNR2Ct7gx2G" target="_blank" rel="noopener"><span class="s-ic s-wa"><svg aria-hidden="true"><use href="#m-chat"/></svg></span><span><b>WhatsApp</b><span>आधिकारिक चैनल</span></span></a>
+      <a class="social" href="https://t.me/ReadingWithAbhishek912" target="_blank" rel="noopener"><span class="s-ic s-tg"><svg aria-hidden="true"><use href="#m-plane"/></svg></span><span><b>Telegram</b><span>ऑफिशियल HTML व PDF</span></span></a>
+      <a class="social" href="https://github.com/ReadingwithAbhishek" target="_blank" rel="noopener"><span class="s-ic s-gh"><svg aria-hidden="true"><use href="#m-git"/></svg></span><span><b>GitHub</b><span>वेब नोट्स पेज</span></span></a>
+    </div>
+
+    <div class="box box-fix">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-lock"/></svg>🔒 सुरक्षा चेतावनी : सुरक्षा के लिए केवल हमारे आधिकारिक Telegram चैनल से डाउनलोड किए गए HTML का ही उपयोग करें; किसी अन्य स्रोत या व्यक्ति से प्राप्त HTML को न खोलें, उसमें वायरस या फ़ोन हैक होने का ख़तरा हो सकता है।</p>
+      <p class="en">Security Warning: For your safety, only use HTML files downloaded from our official Telegram channel; do not open HTML files received from any other source or person, as they may contain viruses or risk hacking your phone.</p>
+    </div>
+
+    <div class="sheet-foot">
+      <span>Osho Series | प्रस्तुतकर्ता :- अभिषेक</span>
+      <span>आधिकारिक चैनल : Reading with Abhishek</span>
+      <span class="fp">पृष्ठ संख्या : 422 (प्रमोशन व सुरक्षा गाइड)</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════ पृष्ठ 423 — भाग-2 ═══════════════ -->
+  <section class="sheet" id="page423" data-anim>
+    <svg class="corner c-tl" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="corner c-tr" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="corner c-bl" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="corner c-br" aria-hidden="true"><use href="#orn-corner"/></svg>
+    <svg class="jali-band" aria-hidden="true"><rect width="100%" height="24" fill="url(#jaliPat)"/></svg>
+
+    <div class="sheet-head">
+      <div class="sh-brand"><span class="om" aria-hidden="true">ॐ</span><span><b>Osho Series</b><small>प्रस्तुतकर्ता :- अभिषेक</small></span></div>
+      <div class="sh-title"><h2>राजस्थान कला एवं संस्कृति : चित्तौड़गढ़ दुर्ग (भाग-2)</h2><span class="ribbon" aria-hidden="true"></span></div>
+      <div class="page-badge">पृष्ठ संख्या : 423</div>
+    </div>
+
+    <div class="arch-head">
+      <svg class="arch-bg" aria-hidden="true"><use href="#jharokha"/></svg>
+      <h3>✦ चित्तौड़गढ़ किले की अद्वितीय विशेषताएँ</h3>
+      <p class="en-sub">Unique Features &amp; Strategic Significance of the Fort</p>
+      <div class="tassels" aria-hidden="true"><svg><use href="#m-tassel"/></svg><svg><use href="#m-tassel"/></svg><svg><use href="#m-tassel"/></svg></div>
+    </div>
+
+    <!-- व्हेल-आकार मानचित्र (SVG चित्र) -->
+    <figure class="scene-wrap" style="margin-bottom:18px">
+      <svg viewBox="0 0 900 340" role="img" aria-label="व्हेल मछली के आकार का चित्तौड़ दुर्ग मानचित्र — भीतर खेती, मृगवन और चारों ओर गम्भीरी-बेड़च नदियाँ">
+        <defs>
+          <linearGradient id="whaleBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eafaf4"/><stop offset="1" stop-color="#d3ecdf"/></linearGradient>
+          <linearGradient id="whaleG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1ba8a0"/><stop offset=".6" stop-color="#12707a"/><stop offset="1" stop-color="#241b52"/></linearGradient>
+        </defs>
+        <rect width="900" height="340" fill="url(#whaleBg)"/>
+        <g stroke="#12707a" stroke-opacity=".14" stroke-width="1"><path d="M0,60 H900 M0,130 H900 M0,200 H900 M0,270 H900 M120,0 V340 M300,0 V340 M480,0 V340 M660,0 V340 M840,0 V340"/></g>
+        <g transform="translate(836,52)" class="rot-slower" color="#0d4a52"><use href="#m-compass" x="-30" y="-30" width="60" height="60"/></g>
+        <circle cx="70" cy="56" r="22" fill="#f6d87c" stroke="#c97a12" stroke-width="2" class="pulse"/>
+        <g class="cloud c2" opacity=".5" fill="#fdf6e6"><ellipse cx="0" cy="46" rx="46" ry="10"/><ellipse cx="30" cy="38" rx="28" ry="8"/></g>
+        <path class="flow" d="M-10,300 C160,272 320,296 470,306" stroke="#1ba8a0" stroke-width="10" fill="none" opacity=".65" stroke-linecap="round"/>
+        <path class="flow f2" d="M910,306 C760,282 620,296 500,308" stroke="#2f6fb3" stroke-width="10" fill="none" opacity=".6" stroke-linecap="round"/>
+        <path d="M140,210 C150,148 262,118 420,116 C598,114 700,148 742,180 C762,158 792,148 812,153 C802,174 802,186 812,206 C792,212 766,206 746,196 C702,236 560,258 400,256 C258,254 150,252 140,210 Z" fill="url(#whaleG)" stroke="#e9b949" stroke-width="3"/>
+        <g fill="#e9b949"><rect x="250" y="112" width="10" height="9"/><rect x="290" y="106" width="10" height="9"/><rect x="330" y="102" width="10" height="9"/><rect x="370" y="100" width="10" height="9"/><rect x="410" y="99" width="10" height="9"/><rect x="450" y="100" width="10" height="9"/><rect x="490" y="102" width="10" height="9"/><rect x="530" y="106" width="10" height="9"/><rect x="570" y="112" width="10" height="9"/></g>
+        <circle cx="206" cy="184" r="6" fill="#fdf6e6"/><circle cx="208" cy="184" r="2.6" fill="#241b52"/>
+        <rect class="eye-lid" x="198" y="177" width="16" height="14" rx="7" fill="#12707a"/>
+        <g stroke="#7adfd2" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M212,128 C206,116 210,106 218,100"/><path d="M222,128 C224,114 232,106 240,102"/></g>
+        <circle class="drop" cx="216" cy="96" r="3.4" fill="#1ba8a0"/><circle class="drop d2" cx="228" cy="92" r="3" fill="#2f6fb3"/><circle class="drop d3" cx="238" cy="98" r="2.6" fill="#1ba8a0"/>
+        <g stroke="#7ee0a8" stroke-width="3" stroke-linecap="round" opacity=".9"><path class="shim" d="M300,206 h64 M300,220 h64 M300,234 h64"/><path class="shim s2" d="M388,204 h60 M388,218 h60 M388,232 h60"/></g>
+        <g stroke="#2e8b57" stroke-width="2.4" fill="#3fae6e"><g class="sway-g"><path d="M492,238 v-16" fill="none"/><circle cx="492" cy="216" r="9"/></g><g class="sway-g s2"><path d="M520,240 v-14" fill="none"/><circle cx="520" cy="220" r="8"/></g></g>
+        <g transform="translate(590,208)">
+          <ellipse cx="20" cy="22" rx="17" ry="10" fill="#c97a12"/>
+          <g class="graze-g"><path d="M34,18 C40,10 44,6 48,4" stroke="#c97a12" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="50" cy="4" r="5.4" fill="#c97a12"/><path d="M48,-2 C46,-8 42,-10 40,-12 M52,-2 C54,-8 58,-10 60,-12" stroke="#7a5a10" stroke-width="2" fill="none"/></g>
+          <g stroke="#8a5a10" stroke-width="3.4" stroke-linecap="round"><path class="legA" d="M10,30 v14"/><path class="legB" d="M18,30 v14"/><path class="legB" d="M26,30 v14"/><path class="legA" d="M32,30 v14"/></g>
+          <path d="M4,18 C0,16 -2,12 -2,10" stroke="#8a5a10" stroke-width="2.4" fill="none"/>
+        </g>
+        <g class="sway-g s3" transform="translate(660,236)" stroke="#2e8b57" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M0,14 C-2,6 -4,2 -6,-4 M6,14 C6,4 6,0 6,-6 M12,14 C14,6 16,2 18,-2"/></g>
+        <path class="flow" d="M60,326 q30,-10 60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0" stroke="#12707a" stroke-width="2.4" fill="none" opacity=".5"/>
+      </svg>
+    </figure>
+
+    <div class="duo">
+      <ul class="pts">
+        <li class="pt"><span class="mk sway2" aria-hidden="true"><svg><use href="#m-fort"/></svg></span><div><p class="hi">यह दुर्ग राजस्थान का सबसे बड़ा 'लिविंग फोर्ट' [आवासीय किला जहाँ आज भी आबादी रहती है] है।</p><p class="en">This fortress holds the distinction of being the largest 'Living Fort' (inhabited fort) in Rajasthan.</p></div></li>
+        <li class="pt"><span class="mk sway2" aria-hidden="true"><svg><use href="#m-fort"/></svg></span><div><p class="hi">संरचना की दृष्टि से इस किले का आकार [बनावट] विशाल 'व्हेल मछली' के समान दिखाई देता है।</p><p class="en">In terms of structure, the silhouette and shape of this fort resemble a giant 'Whale Fish'.</p></div></li>
+        <li class="pt"><span class="mk sway2" aria-hidden="true"><svg><use href="#m-fort"/></svg></span><div><p class="hi">भौगोलिक सुरक्षा [प्राकृतिक बचाव] हेतु यह दुर्ग गम्भीरी व बेड़च नदियों के संगम [मिलन बिंदु] के पास बना हुआ है।</p><p class="en">For natural geographical protection, this fort is built close to the confluence of the Gambhiri and Berach rivers.</p></div></li>
+        <li class="pt"><span class="mk sway2" aria-hidden="true"><svg><use href="#m-fort"/></svg></span><div><p class="hi">अन्य दुर्गों से अलग, चित्तौड़ दुर्ग के अंदर बाकायदा खेती [कृषि कार्य] भी होती है।</p><p class="en">Unlike ordinary forts, agricultural cultivation (farming) is actually practiced inside Chittor Fort.</p></div></li>
+        <li class="pt"><span class="mk sway2" aria-hidden="true"><svg><use href="#m-fort"/></svg></span><div><p class="hi">दिल्ली से मालवा व गुजरात जाने वाले मुख्य मार्ग [रास्ते] पर स्थित होने के कारण प्राचीन और मध्यकाल में इसका अत्यधिक सामरिक [युद्ध व रक्षा संबंधी] महत्व था।</p><p class="en">Being located on the major route from Delhi to Malwa and Gujarat, it held tremendous strategic importance in ancient and medieval times.</p></div></li>
+        <li class="pt"><span class="mk sway2" aria-hidden="true"><svg><use href="#m-fort"/></svg></span><div><p class="hi">ऐतिहासिक आयु के आधार पर यह राजस्थान का दूसरा सबसे प्राचीन [पुराना] किला माना जाता है।</p><p class="en">Based on historical antiquity, it is recognized as the second oldest fort in Rajasthan.</p></div></li>
+        <li class="pt"><span class="mk sway2" aria-hidden="true"><svg><use href="#m-fort"/></svg></span><div><p class="hi">विशालता [बड़े पैमाने] में यह समूचे राजस्थान का सबसे बड़ा दुर्ग माना जाता है।</p><p class="en">In terms of sheer scale and grandeur, it is regarded as the largest fort in all of Rajasthan.</p></div></li>
+        <li class="pt"><span class="mk sway2" aria-hidden="true"><svg><use href="#m-fort"/></svg></span><div><p class="hi">प्रकृति एवं वन्यजीव संरक्षण के लिए इसके दक्षिणी हिस्से में एक 'मृगवन' [हिरणों का संरक्षित उद्यान] भी बना हुआ है।</p><p class="en">For nature and wildlife conservation, a 'Mrigavan' (Deer Park) is also situated in its southern section.</p></div></li>
+      </ul>
+      <aside class="side-art">
+        <div class="art-card">
+          <svg viewBox="0 0 320 190" role="img" aria-label="गम्भीरी और बेड़च नदियों का संगम — बहती धाराएँ और खिलता कमल">
+            <rect width="320" height="190" rx="10" fill="#e8f7f4"/>
+            <path d="M-6,40 C80,52 130,88 160,120" stroke="#1ba8a0" stroke-width="13" fill="none" stroke-linecap="round" opacity=".8"/>
+            <path d="M326,34 C240,50 190,88 162,120" stroke="#2f6fb3" stroke-width="13" fill="none" stroke-linecap="round" opacity=".75"/>
+            <path class="flow" d="M-6,40 C80,52 130,88 160,120" stroke="#fdf6e6" stroke-width="2.4" fill="none"/>
+            <path class="flow f2" d="M326,34 C240,50 190,88 162,120" stroke="#fdf6e6" stroke-width="2.4" fill="none"/>
+            <path class="flow" d="M161,122 C160,146 160,164 160,186" stroke="#12707a" stroke-width="15" fill="none" stroke-linecap="round" opacity=".8"/>
+            <ellipse cx="161" cy="124" rx="24" ry="9" fill="#f6d87c" opacity=".5" class="pulse"/>
+            <g transform="translate(149,110)" color="#c97a12" class="pulse"><use href="#m-lotus" width="24" height="24"/></g>
+            <g class="sway-g" transform="translate(46,150)" stroke="#2e8b57" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M0,30 C-2,14 -4,8 -8,0 M8,30 C8,12 8,6 8,-2 M16,30 C18,14 20,8 24,2"/></g>
+            <g class="sway-g s2" transform="translate(252,148)" stroke="#2e8b57" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M0,30 C-2,14 -4,8 -8,0 M8,30 C8,12 8,6 8,-2 M16,30 C18,14 20,8 24,2"/></g>
+            <g class="birds" stroke="#0d4a52" stroke-width="2" fill="none" stroke-linecap="round" opacity=".6" style="animation-duration:26s"><path d="M0,26 q5,-6 10,0 q5,-6 10,0"/></g>
+          </svg>
+          <p class="art-label">गम्भीरी × बेड़च — पावन संगम</p>
+        </div>
+        <div class="art-card">
+          <svg viewBox="0 0 320 190" role="img" aria-label="मृगवन का हिरण, लहराती गेहूँ की फसल और उड़ती तितली">
+            <rect width="320" height="190" rx="10" fill="#fdf3dd"/>
+            <circle cx="278" cy="34" r="17" fill="#f6d87c" stroke="#c97a12" stroke-width="2" class="pulse"/>
+            <path d="M0,168 C80,158 240,158 320,168 V190 H0 Z" fill="#e9d9b0"/>
+            <g transform="translate(120,96)">
+              <ellipse cx="34" cy="42" rx="30" ry="17" fill="#c97a12"/>
+              <g class="graze-g"><path d="M60,34 C70,22 76,14 82,8" stroke="#c97a12" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="86" cy="6" r="9" fill="#c97a12"/><circle cx="89" cy="4" r="1.8" fill="#241a08"/><path d="M82,-4 C78,-14 72,-18 68,-22 M88,-4 C92,-14 98,-18 102,-22 M74,-14 l-6,-2 M96,-14 l6,-2" stroke="#7a5a10" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M80,-2 l-5,-6" stroke="#c97a12" stroke-width="4" stroke-linecap="round"/></g>
+              <g stroke="#8a5a10" stroke-width="5" stroke-linecap="round"><path class="legA" d="M14,54 v26"/><path class="legB" d="M26,56 v24"/><path class="legB" d="M44,56 v24"/><path class="legA" d="M54,54 v26"/></g>
+              <path d="M6,36 C0,32 -2,28 -2,24" stroke="#8a5a10" stroke-width="3" fill="none"/>
+              <g fill="#fdf6e6"><circle cx="26" cy="38" r="2"/><circle cx="38" cy="44" r="2"/><circle cx="30" cy="48" r="2"/></g>
+            </g>
+            <g class="sway-g" transform="translate(38,128)" stroke="#2e8b57" stroke-width="2.6" fill="none" stroke-linecap="round"><path d="M0,40 C-2,20 -4,10 -8,0 M10,40 C10,18 10,8 10,-2 M20,40 C22,20 24,10 28,2"/><circle cx="-8" cy="-2" r="3.4" fill="#e9b949" stroke="none"/><circle cx="10" cy="-4" r="3.4" fill="#e9b949" stroke="none"/><circle cx="28" cy="0" r="3.4" fill="#e9b949" stroke="none"/></g>
+            <g class="sway-g s2" transform="translate(248,130)" stroke="#2e8b57" stroke-width="2.6" fill="none" stroke-linecap="round"><path d="M0,38 C-2,18 -4,10 -8,0 M10,38 C10,16 10,8 10,-2 M20,38 C22,18 24,10 28,2"/><circle cx="-8" cy="-2" r="3.4" fill="#ef9422" stroke="none"/><circle cx="10" cy="-4" r="3.4" fill="#ef9422" stroke="none"/><circle cx="28" cy="0" r="3.4" fill="#ef9422" stroke="none"/></g>
+            <g transform="translate(70,52)"><g class="wing"><ellipse cx="-6" cy="0" rx="7" ry="5" fill="#1ba8a0"/><ellipse cx="6" cy="0" rx="7" ry="5" fill="#2f6fb3"/></g><rect x="-1" y="-5" width="2" height="10" rx="1" fill="#241a08"/></g>
+          </svg>
+          <p class="art-label">दक्षिणी मृगवन • दुर्ग के भीतर खेती</p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="box box-trick">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-diya"/></svg>💡 याद रखने की ट्रिक (Memory Trick)</p>
+      <p class="trick-quote">"गंभीर बेड़च की व्हेल मछली दक्षिणी मृगवन में खेती करके लिविंग बनी" — (गम्भीरी+बेड़च संगम, व्हेल आकार, दक्षिणी हिस्से में मृगवन, दुर्ग में खेती, सबसे बड़ा लिविंग फोर्ट)।</p>
+      <p class="en">Trick: Picture a Whale at the Gambhiri-Berach confluence farming near the southern Mrigavan inside the largest Living Fort!</p>
+    </div>
+
+    <div class="box box-extra">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-book"/></svg>📚 अतिरिक्त परीक्षा उपयोगी ज्ञान (Extra Knowledge)</p>
+      <p>'शुक्रनीति' के अनुसार यह केवल 'धान्वन' [मरुस्थलीय] श्रेणी को छोड़कर अन्य सभी दुर्ग श्रेणियों (गिरि, जल, वन, पारिख, सैन्य) में आता है; तथा जैसलमेर दुर्ग राज्य का दूसरा सबसे बड़ा लिविंग फोर्ट है।</p>
+      <p class="en">According to 'Shukraniti', it fits every fort category except 'Dhanvan' (desert); while Jaisalmer Fort is the second-largest living fort of Rajasthan.</p>
+      <div class="medal-row" aria-hidden="true">
+        <span class="medal" title="गिरि दुर्ग"><svg><use href="#m-mountain"/></svg></span>
+        <span class="medal" title="जल दुर्ग"><svg><use href="#m-water"/></svg></span>
+        <span class="medal" title="वन दुर्ग"><svg><use href="#m-tree"/></svg></span>
+        <span class="medal" title="पारिख दुर्ग"><svg><use href="#m-moat"/></svg></span>
+        <span class="medal" title="सैन्य दुर्ग"><svg><use href="#m-shield"/></svg></span>
+        <span class="medal dim" title="धान्वन — वर्जित"><svg><use href="#m-dune"/></svg></span>
+      </div>
+    </div>
+
+    <div class="arch-head">
+      <svg class="arch-bg" aria-hidden="true"><use href="#jharokha"/></svg>
+      <h3>✦ किले का प्रारंभिक इतिहास (अंतिम खंड)</h3>
+      <p class="en-sub">Early History of Chittorgarh Fort (Concluding Section)</p>
+      <div class="tassels" aria-hidden="true"><svg><use href="#m-tassel"/></svg><svg><use href="#m-tassel"/></svg><svg><use href="#m-tassel"/></svg></div>
+    </div>
+
+    <!-- ऐतिहासिक पोथी + लेखनी (SVG चित्र) -->
+    <figure class="scene-wrap" style="margin-bottom:18px">
+      <svg viewBox="0 0 900 170" role="img" aria-label="इतिहास लिखती शाही लेखनी — पोथी पर स्वर्ण स्याही की रेखाएँ और क्रॉस की गई तलवारें">
+        <defs><linearGradient id="pothiG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf2da"/><stop offset="1" stop-color="#eedcb2"/></linearGradient></defs>
+        <rect width="900" height="170" fill="#241b52"/>
+        <g fill="#f6d87c"><circle class="tw" cx="80" cy="30" r="1.8"/><circle class="tw t2" cx="200" cy="20" r="1.5"/><circle class="tw t3" cx="760" cy="26" r="1.8"/><circle class="tw" cx="850" cy="46" r="1.5"/></g>
+        <g transform="translate(150,26)">
+          <rect x="0" y="10" width="600" height="112" rx="8" fill="url(#pothiG)" stroke="#b98a2f" stroke-width="2.4"/>
+          <ellipse cx="0" cy="66" rx="14" ry="58" fill="#e9d9b0" stroke="#b98a2f" stroke-width="2.4"/>
+          <ellipse cx="600" cy="66" rx="14" ry="58" fill="#e9d9b0" stroke="#b98a2f" stroke-width="2.4"/>
+          <g stroke="#8a5a10" stroke-width="3" stroke-linecap="round" opacity=".8"><path class="ink-line" d="M40,42 H360"/><path class="ink-line" style="animation-delay:.7s" d="M40,66 H430"/><path class="ink-line" style="animation-delay:1.4s" d="M40,90 H320"/><path class="ink-line" style="animation-delay:2.1s" d="M40,112 H250"/></g>
+          <g class="quill" transform="translate(40,30)"><path d="M0,12 C14,-16 34,-24 48,-22 C40,-8 28,4 10,14 Z" fill="#1ba8a0" stroke="#0d4a52" stroke-width="1.6"/><path d="M0,12 L-6,20" stroke="#7a5a10" stroke-width="2.6" stroke-linecap="round"/></g>
+        </g>
+        <g transform="translate(70,110)" color="#e9b949"><g class="sway-g"><use href="#m-sword" width="52" height="52"/></g></g>
+        <g transform="translate(806,104)" color="#e9b949" class="pulse"><use href="#m-shield" width="56" height="56"/></g>
+        <g transform="translate(818,52)" color="#ef9422" class="sway-g s2"><use href="#m-flag" width="34" height="34"/></g>
+      </svg>
+    </figure>
+
+    <ul class="timeline">
+      <li class="pt tl"><span class="mk sway" aria-hidden="true"><svg><use href="#m-sword"/></svg></span><div><span class="yr"><svg aria-hidden="true"><use href="#m-flag"/></svg>8वीं सदी</span><p class="hi">विदेशी आक्रमणों [बाहरी हमलों] में चित्तौड़ पर पहला हमला रावल खुमाण के समय 8वीं सदी में अफगानिस्तान के 'मामू' ने किया था।</p><p class="en">Among external invasions, the very first attack on Chittor was launched in the 8th century by 'Mamu' of Afghanistan during Rawal Khuman's reign.</p></div></li>
+      <li class="pt tl"><span class="mk sway" aria-hidden="true"><svg><use href="#m-sword"/></svg></span><div><span class="yr"><svg aria-hidden="true"><use href="#m-flag"/></svg>734 ई.</span><p class="hi">प्रसिद्ध शिलालेख 'राजप्रशस्ति' के अनुसार 734 ई. में बप्पा रावल (कालभोज) ने मौर्य वंश के अंतिम शासक मानमोरी को पराजित [हराकर] कर चित्तौड़ पर अधिकार किया था।</p><p class="en">According to the 'Rajprashasti', in 734 CE, Bappa Rawal (Kalabhoj) defeated Manmori, the last Mauryan ruler, to capture Chittor.</p></div></li>
+      <li class="pt tl"><span class="mk sway" aria-hidden="true"><svg><use href="#m-sword"/></svg></span><div><span class="yr"><svg aria-hidden="true"><use href="#m-flag"/></svg>9वीं सदी</span><p class="hi">सत्ता के उतार-चढ़ाव में यह महत्वपूर्ण किला 9वीं शताब्दी में प्रतिहार वंश के अधीन [नियंत्रण में] रहा है।</p><p class="en">Through shifting powers, this vital fort remained under the authority of the Pratihara dynasty during the 9th century.</p></div></li>
+      <li class="pt tl"><span class="mk sway" aria-hidden="true"><svg><use href="#m-sword"/></svg></span><div><span class="yr"><svg aria-hidden="true"><use href="#m-flag"/></svg>10वीं–11वीं सदी</span><p class="hi">इसके बाद मालवा के परमार राजा मुंज ने यह दुर्ग गुहिलों से छीन लिया था, जिसके फलस्वरूप 10वीं-11वीं शताब्दी में यहाँ परमारों का आधिपत्य [प्रभुत्व/शासन] रहा।</p><p class="en">Thereafter, Paramara King Munja of Malwa seized the fort from the Guhilas, leading to Paramara supremacy throughout the 10th–11th centuries.</p></div></li>
+      <li class="pt tl"><span class="mk sway" aria-hidden="true"><svg><use href="#m-sword"/></svg></span><div><span class="yr"><svg aria-hidden="true"><use href="#m-flag"/></svg>1133 ई.</span><p class="hi">सन् 1133 ई. में गुजरात के सोलंकी शासक जयसिंह (सिद्धराज) ने यशोवर्मन को हराकर इस किले को सोलंकियों के अधिकार में कर लिया।</p><p class="en">In 1133 CE, Solanki King Jaysingh (Siddharaj) of Gujarat defeated Yashovarman and brought the fort under Solanki control.</p></div></li>
+      <li class="pt tl"><span class="mk sway" aria-hidden="true"><svg><use href="#m-sword"/></svg></span><div><span class="yr"><svg aria-hidden="true"><use href="#m-flag"/></svg>1174 ई.</span><p class="hi">तत्पश्चात 1174 ई. के आसपास मेवाड़ के राजा सामन्त सिंह ने कुमारपाल के भतीजे अजयपाल को परास्त [युद्ध में हराकर] कर किले पर पुनः गुहिलों का अधिकार स्थापित किया।</p><p class="en">Subsequently, around 1174 CE, Mewar King Samant Singh defeated Kumarapala's nephew Ajaypal and restored Guhila rule over the fort.</p></div></li>
+      <li class="pt tl"><span class="mk sway" aria-hidden="true"><svg><use href="#m-sword"/></svg></span><div><span class="yr"><svg aria-hidden="true"><use href="#m-crown"/></svg>राजधानी</span><p class="hi">उदयपुर जिले [उदयपुर संभाग] में स्थित नागदा को इल्तुतमिश द्वारा विनाश [नष्ट] किए जाने के बाद, रावल जैत्रसिंह ने चित्तौड़ को पहली बार अपनी राजधानी बनाया।</p><p class="en">After Iltutmish destroyed Nagda (located in Udaipur district, Udaipur division), Rawal Jaitrasingh made Chittor his capital for the very first time.</p></div></li>
+      <li class="pt tl"><span class="mk sway" aria-hidden="true"><svg><use href="#m-sword"/></svg></span><div><span class="yr"><svg aria-hidden="true"><use href="#m-star"/></svg>प्रथम विजेता</span><p class="hi">इसी गौरवशाली उपलब्धि [सफलता] के संदर्भ में प्रसिद्ध इतिहासकार डॉ. दशरथ शर्मा के अनुसार चित्तौड़ दुर्ग का प्रथम विजेता [प्रथम वास्तविक विजेता] रावल जैत्रसिंह को माना गया है।</p><p class="en">In light of this historic feat, renowned historian Dr. Dashrath Sharma regarded Rawal Jaitrasingh as the first true conqueror of Chittorgarh Fort.</p></div></li>
+    </ul>
+
+    <div class="box box-fix">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-search"/></svg>🔍 किताबों में गलती / ऐतिहासिक तथ्य सुधार — छात्र भी स्वयं जांच लेवें</p>
+      <p class="fix-line"><svg class="mini" aria-hidden="true"><use href="#m-search"/></svg><span>कालानुक्रम सुधार: 'खुमाण रासो' व मानक इतिहास के अनुसार 'मामू' से तात्पर्य बगदाद के अब्बासी खलीफा अल-मामून (शासनकाल 813–833 ई.) से है, और उनका मुकाबला 9वीं शताब्दी में रावल खुमाण द्वितीय (लगभग 800–830 ई.) से हुआ था—न कि 8वीं सदी में।</span></p>
+      <p class="en">AI Verification Note (Books contained errors; corrected after historical check—students should verify): According to 'Khuman Raso' and historical records, 'Mamu' refers to Abbasid Caliph Al-Ma'mun of Baghdad (813–833 CE), who clashed with Rawal Khuman II in the 9th century CE, not the 8th century.</p>
+    </div>
+
+    <div class="box box-trick">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-diya"/></svg>💡 याद रखने की ट्रिक (Memory Trick)</p>
+      <p class="trick-quote">"734 बप्पा-मानमोरी → 9 प्रतिहार व खुमाण II-अलमामून → 10-11 परमार मुंज → 1133 सिद्धराज → 1174 सामन्त → जैत्रसिंह राजधानी" — (यह क्रम याद कर लें, पूरा प्रारंभिक इतिहास पक्का!)।</p>
+      <p class="en">Trick: Memorize the exact ruler chain: 734 Bappa → 9th c. Pratihara &amp; Khuman II → 10-11th c. Munja → 1133 Siddharaj → 1174 Samant → Jaitrasingh Capital.</p>
+      <div class="chain" aria-hidden="true"><svg><use href="#m-chev"/></svg><svg><use href="#m-chev"/></svg><svg><use href="#m-chev"/></svg><svg><use href="#m-chev"/></svg><svg><use href="#m-chev"/></svg></div>
+    </div>
+
+    <div class="box box-extra">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-book"/></svg>📚 अतिरिक्त परीक्षा उपयोगी ज्ञान (Extra Knowledge)</p>
+      <p>चित्तौड़गढ़ जिले [उदयपुर संभाग] में स्थित यह ऐतिहासिक दुर्ग मध्यकाल में अपने तीन प्रसिद्ध 'साकों' [केसरिया व जौहर] (1303 ई., 1534-35 ई., व 1567-68 ई.) के लिए भी जाना जाता है, जिनका विवरण अगले अध्याय खंड में आता है।</p>
+      <p class="en">Located in Chittorgarh district (Udaipur division), this fort is also world-famous for its three historic 'Sakas' (1303, 1534–35, and 1567–68 CE), covered in the upcoming section.</p>
+      <div class="saka-row" aria-hidden="true">
+        <div class="saka"><svg viewBox="0 0 74 88"><circle cx="37" cy="34" r="17" fill="#f6d87c" opacity=".28" class="pulse"/><path class="flame" d="M37,16 C43,26 44,34 37,42 C30,34 31,26 37,16Z" fill="#ef9422"/><path class="flame" d="M37,24 C40,30 40,35 37,39 C34,35 34,30 37,24Z" fill="#f6d87c"/><path d="M14,48 C14,58 24,63 37,63 C50,63 60,58 60,48 Z" fill="#b98a2f"/><ellipse cx="37" cy="48" rx="23" ry="4.4" fill="#e9b949"/><ellipse cx="37" cy="70" rx="27" ry="5" fill="#b98a2f" opacity=".5"/></svg><span class="yr">1303 ई.</span></div>
+        <div class="saka"><svg viewBox="0 0 74 88"><circle cx="37" cy="34" r="17" fill="#f6d87c" opacity=".28" class="pulse" style="animation-delay:-1.1s"/><path class="flame fl2" d="M37,16 C43,26 44,34 37,42 C30,34 31,26 37,16Z" fill="#ef9422"/><path class="flame fl2" d="M37,24 C40,30 40,35 37,39 C34,35 34,30 37,24Z" fill="#f6d87c"/><path d="M14,48 C14,58 24,63 37,63 C50,63 60,58 60,48 Z" fill="#b98a2f"/><ellipse cx="37" cy="48" rx="23" ry="4.4" fill="#e9b949"/><ellipse cx="37" cy="70" rx="27" ry="5" fill="#b98a2f" opacity=".5"/></svg><span class="yr">1534-35 ई.</span></div>
+        <div class="saka"><svg viewBox="0 0 74 88"><circle cx="37" cy="34" r="17" fill="#f6d87c" opacity=".28" class="pulse" style="animation-delay:-2.2s"/><path class="flame fl3" d="M37,16 C43,26 44,34 37,42 C30,34 31,26 37,16Z" fill="#ef9422"/><path class="flame fl3" d="M37,24 C40,30 40,35 37,39 C34,35 34,30 37,24Z" fill="#f6d87c"/><path d="M14,48 C14,58 24,63 37,63 C50,63 60,58 60,48 Z" fill="#b98a2f"/><ellipse cx="37" cy="48" rx="23" ry="4.4" fill="#e9b949"/><ellipse cx="37" cy="70" rx="27" ry="5" fill="#b98a2f" opacity=".5"/></svg><span class="yr">1567-68 ई.</span></div>
+      </div>
+    </div>
+
+    <div class="box box-fix">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-lock"/></svg>🔒 सुरक्षा सूचना : सुरक्षा के लिए केवल हमारे आधिकारिक Telegram चैनल (<a href="https://t.me/ReadingWithAbhishek912" target="_blank" rel="noopener">@ReadingWithAbhishek912</a>) से डाउनलोड किए गए HTML का ही उपयोग करें; किसी अन्य स्रोत या व्यक्ति से प्राप्त HTML को न खोलें, उसमें वायरस या फ़ोन हैक होने का ख़तरा हो सकता है।</p>
+      <p class="en">Security Notice: For safety, only use HTML files downloaded from our official Telegram channel; never open HTML files from unknown sources or individuals.</p>
+    </div>
+
+    <div class="box box-trick">
+      <p class="box-title"><svg class="b-ic" aria-hidden="true"><use href="#m-book"/></svg>नोट- अस्वीकरण (Disclaimer): इस वीडियो या html में दी गई जानकारी पूरी तरह से रिसर्च पर आधारित है, फिर भी हम इसकी शत-प्रतिशत सटीकता का दावा नहीं करते। इसे देखने के बाद किए गए किसी भी कार्य या उससे होने वाली हानि के लिए यह चैनल या क्रिएटर उत्तरदायी नहीं है।</p>
+      <p class="en">Note - Disclaimer: The information provided in this video or HTML is entirely based on research; however, we do not claim 100% accuracy. This channel or creator is not responsible for any action taken after viewing it or any resulting loss.</p>
+    </div>
+
+    <div class="sheet-foot">
+      <span>Osho Series | प्रस्तुतकर्ता :- अभिषेक</span>
+      <span>विषय : राजस्थान कला एवं संस्कृति (चित्तौड़गढ़ दुर्ग)</span>
+      <span class="fp">पृष्ठ संख्या : 423 (भाग-2)</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════ रंगमहल — कला एवं संस्कृति झलक ═══════════════ -->
+  <section class="culture" id="rangmahal" data-anim>
+    <div class="culture-head">
+      <h2>रंगमहल — राजस्थान की कला एवं संस्कृति की झलक</h2>
+      <p>लोक नृत्य • चित्रकला • हस्तशिल्प • लोक जीवन — हर रंग में बसी म्हारी धरती</p>
+    </div>
+    <div class="cult-grid">
+      <div class="cult">
+        <svg viewBox="0 0 120 120" role="img" aria-label="घूमर नृत्य — घूमती रंगीन घाघरी">
+          <circle cx="60" cy="30" r="9" fill="#f6d87c"/><path d="M60,21 C56,14 64,12 66,17" stroke="#ef9422" stroke-width="3" fill="none"/>
+          <path d="M54,40 C48,46 46,52 46,56 L74,56 C74,52 72,46 66,40 Z" fill="#1ba8a0"/>
+          <path d="M46,44 C36,40 30,34 28,28 M74,44 C84,40 90,34 92,28" stroke="#f6d87c" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+          <g class="skirt"><path d="M60,56 L28,102 A46,14 0 0 0 92,102 Z" fill="#ef9422"/><path d="M60,56 L40,104 M60,56 L60,108 M60,56 L80,104" stroke="#f6d87c" stroke-width="3"/><path d="M32,96 A44,13 0 0 0 88,96" stroke="#12707a" stroke-width="4" fill="none"/><circle cx="46" cy="90" r="2.4" fill="#fdf6e6"/><circle cx="60" cy="94" r="2.4" fill="#fdf6e6"/><circle cx="74" cy="90" r="2.4" fill="#fdf6e6"/></g>
+        </svg>
+        <b>घूमर</b><span class="c-en">Ghoomar — Folk Dance</span>
+        <p>राजस्थान का राजकीय लोक नृत्य — घूमती घाघरी और तालियों की गूँज।</p>
+      </div>
+      <div class="cult">
+        <svg viewBox="0 0 120 120" role="img" aria-label="कालबेलिया — लहराता सर्प और बीन">
+          <path class="snake" d="M22,96 C40,80 20,64 40,52 C60,40 44,26 62,20 C74,16 82,22 84,30" stroke="#1ba8a0" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <circle cx="86" cy="32" r="6" fill="#1ba8a0"/><circle cx="88" cy="30" r="1.6" fill="#241a08"/><path d="M92,34 l6,2 M92,30 l6,-2" stroke="#ef9422" stroke-width="2"/>
+          <path d="M70,104 C70,92 78,86 90,86 C102,86 108,94 108,104 Z" fill="#c97a12"/><path d="M84,86 L78,66 M96,86 L102,66" stroke="#7a5a10" stroke-width="3.4" stroke-linecap="round"/>
+          <g fill="#f6d87c"><text class="note" x="34" y="34" font-size="15" font-family="Georgia">♪</text><text class="note n2" x="50" y="44" font-size="13" font-family="Georgia">♫</text><text class="note n3" x="24" y="52" font-size="12" font-family="Georgia">♪</text></g>
+        </svg>
+        <b>कालबेलिया</b><span class="c-en">Kalbelia — Serpent Dance</span>
+        <p>सपेरों के समुदाय का सर्प-सा लहराता नृत्य — यूनेस्को की अमूर्त धरोहर।</p>
+      </div>
+      <div class="cult">
+        <svg viewBox="0 0 120 120" role="img" aria-label="मांड व फड़ चित्रकला — रंग भरती तूलिका">
+          <rect x="16" y="24" width="72" height="76" rx="6" fill="#fdf6e6" stroke="#b98a2f" stroke-width="2.4"/>
+          <path class="ink-line" d="M28,48 C40,36 56,36 66,48 C74,58 70,72 58,76 C46,80 34,72 34,62" stroke="#ef9422" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path class="ink-line" style="animation-delay:1.2s" d="M30,88 h44" stroke="#12707a" stroke-width="3.4" stroke-linecap="round"/>
+          <g class="quill" style="animation-duration:5.5s" transform="translate(28,40)"><path d="M0,10 L16,-12 L22,-8 L8,12 Z" fill="#7a5a10"/><path d="M0,10 L-3,16 L4,13 Z" fill="#241a08"/></g>
+          <g><circle class="gem" cx="98" cy="34" r="6" fill="#ef9422"/><circle class="gem g2" cx="102" cy="52" r="6" fill="#1ba8a0"/><circle class="gem g3" cx="98" cy="70" r="6" fill="#2f6fb3"/><circle class="gem" cx="102" cy="88" r="6" fill="#e9b949"/></g>
+        </svg>
+        <b>मांड व फड़ चित्रकला</b><span class="c-en">Mand &amp; Phad Paintings</span>
+        <p>देव-गाथाओं की जीवंत फड़ और मीठी मांड — रंगों में बसी लोक-कथाएँ।</p>
+      </div>
+      <div class="cult">
+        <svg viewBox="0 0 120 120" role="img" aria-label="ब्लू पॉटरी — नील-श्वेत फूलदार गुलदस्ता">
+          <path d="M46,26 h28 l-4,12 c14,6 20,18 20,32 c0,22 -14,34 -30,34 c-16,0 -30,-12 -30,-34 c0,-14 6,-26 20,-32 Z" fill="#2f6fb3" stroke="#f6d87c" stroke-width="2.6"/>
+          <path class="drawline" d="M36,62 C48,54 72,54 84,62 M34,80 C48,72 72,72 86,80" stroke="#fdf6e6" stroke-width="3" fill="none"/>
+          <g class="pulse"><circle cx="60" cy="70" r="7" fill="#fdf6e6"/><circle cx="60" cy="70" r="3" fill="#1ba8a0"/><g stroke="#fdf6e6" stroke-width="2"><path d="M60,58 v-5 M60,82 v5 M48,70 h-5 M72,70 h5 M52,62 l-4,-4 M68,62 l4,-4 M52,78 l-4,4 M68,78 l4,4"/></g></g>
+          <ellipse cx="60" cy="26" rx="14" ry="4" fill="#f6d87c"/>
+        </svg>
+        <b>ब्लू पॉटरी</b><span class="c-en">Blue Pottery — Jaipur</span>
+        <p>जयपुर की नील-श्वेत पॉटरी — फ़ारसी नीलिमा और भारतीय बेल-बूटे।</p>
+      </div>
+      <div class="cult">
+        <svg viewBox="0 0 120 120" role="img" aria-label="कठपुतली — डोर पर झूलती राजस्थानी गुड़िया">
+          <path d="M20,12 h80" stroke="#7a5a10" stroke-width="4" stroke-linecap="round"/>
+          <g class="puppet">
+            <path d="M60,12 V34" stroke="#f6d87c" stroke-width="1.8"/>
+            <circle cx="60" cy="44" r="10" fill="#f6d87c"/>
+            <path d="M50,40 C50,32 70,32 70,40 L70,36 C70,30 50,30 50,36 Z" fill="#ef9422"/><path d="M48,40 h24" stroke="#ef9422" stroke-width="5"/>
+            <circle cx="57" cy="44" r="1.6" fill="#241a08"/><circle cx="63" cy="44" r="1.6" fill="#241a08"/><path d="M57,49 q3,2.6 6,0" stroke="#241a08" stroke-width="1.4" fill="none"/>
+            <path d="M52,54 L40,96 A26,9 0 0 0 80,96 L68,54 Z" fill="#1ba8a0"/>
+            <path d="M44,84 A22,8 0 0 0 76,84" stroke="#f6d87c" stroke-width="3.4" fill="none"/>
+            <path d="M52,58 C42,62 36,66 32,72 M68,58 C78,62 84,66 88,72" stroke="#f6d87c" stroke-width="3" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <b>कठपुतली नृत्य</b><span class="c-en">Kathputli — Puppetry</span>
+        <p>डोर पर झूलती रंग-बिरंगी गुड़ियाँ — ढोलक की थाप पर लोक-नाटक।</p>
+      </div>
+      <div class="cult">
+        <svg viewBox="0 0 120 120" role="img" aria-label="शाही पगड़ी — रत्न और कलगी से सजी साफ़ा">
+          <path d="M24,74 C24,44 40,26 60,26 C80,26 96,44 96,74 Z" fill="#ef9422" stroke="#7a5a10" stroke-width="2.6"/>
+          <path class="drawline" d="M27,62 C46,48 74,48 93,62 M31,48 C48,36 72,36 89,48" stroke="#f6d87c" stroke-width="4" fill="none"/>
+          <path d="M20,74 h80 v12 h-80 Z" fill="#12707a" stroke="#7a5a10" stroke-width="2"/>
+          <path d="M92,74 C104,80 108,92 104,104 C98,96 92,90 88,86 Z" fill="#1ba8a0"/>
+          <path d="M60,26 L64,12" stroke="#7a5a10" stroke-width="3"/>
+          <g class="pulse"><circle cx="65" cy="10" r="5" fill="#f6d87c"/><path d="M65,3 v-2 M72,10 h2 M58,10 h-2 M70,5 l1.6,-1.6 M60,5 l-1.6,-1.6" stroke="#f6d87c" stroke-width="1.6"/></g>
+          <circle class="gem" cx="60" cy="80" r="4.4" fill="#f6d87c"/>
+        </svg>
+        <b>पगड़ी (साफ़ा)</b><span class="c-en">Pagri — Royal Turban</span>
+        <p>शान की पहचान — हर रंग और घुमाव में गाँव-गाँव की अलग पहचान।</p>
+      </div>
+      <div class="cult">
+        <svg viewBox="0 0 120 120" role="img" aria-label="रेगिस्तान का ऊंट — मरुधरा की शान">
+          <circle cx="94" cy="26" r="12" fill="#f6d87c" class="pulse"/>
+          <path d="M0,96 C30,84 60,88 84,94 C100,90 112,92 120,96 V120 H0 Z" fill="#c97a12" opacity=".5"/>
+          <g transform="translate(18,42)">
+            <path d="M8,40 C10,26 16,20 22,18 C24,8 34,8 38,16 C44,12 52,14 56,20 C60,10 70,12 72,22 C78,26 82,32 82,40 Z" fill="#b98a2f" stroke="#7a5a10" stroke-width="2"/>
+            <path d="M72,22 C72,10 76,2 84,-2 L90,2 L86,8 C88,16 86,26 80,32" fill="#b98a2f" stroke="#7a5a10" stroke-width="2"/>
+            <circle cx="86" cy="2" r="1.6" fill="#241a08"/>
+            <g stroke="#7a5a10" stroke-width="4.4" stroke-linecap="round"><path class="legA" d="M18,40 v22"/><path class="legB" d="M32,42 v20"/><path class="legB" d="M56,42 v20"/><path class="legA" d="M70,40 v22"/></g>
+            <path d="M28,18 C34,26 50,26 56,20" stroke="#ef9422" stroke-width="4" fill="none"/>
+            <g class="sway-g"><path d="M8,36 C2,34 0,30 0,26" stroke="#7a5a10" stroke-width="2.6" fill="none"/></g>
+          </g>
+        </svg>
+        <b>ऊंट — मरुधरा की शान</b><span class="c-en">Camel &amp; Craft Traditions</span>
+        <p>रेत का जहाज़ और ऊँट-चर्म हस्तशिल्प — थार की जीवंत परंपरा।</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ═══ तल-पट्टी ═══ -->
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div class="f-brand">
+      <svg aria-hidden="true"><use href="#mandala"/></svg>
+      <span><b>Osho Series — Reading with Abhishek</b><small>राजस्थान कला एवं संस्कृति • शाही अध्ययन श्रृंखला</small></span>
+    </div>
+    <span class="om" aria-hidden="true">ॐ</span>
+    <div class="top-tools no-print">
+      <button class="btn btn-ghost" id="printBtn2" type="button">🖨 PDF सेव करें</button>
+      <a class="btn btn-gold" href="#top">↑ ऊपर चलें</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+var body=document.body;
+
+/* ── थीम प्रणाली : स्वतः बदलती +_manual ── */
+var THEMES=["ratri","usha","neelam"], thIdx=0, thTimer=null, thBtns=[].slice.call(document.querySelectorAll(".theme-dots button"));
+function setTheme(t,manual){
+  body.setAttribute("data-theme",t); thIdx=THEMES.indexOf(t); if(thIdx<0)thIdx=0;
+  thBtns.forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-th")===t?"true":"false");});
+  if(manual){ if(thTimer){clearInterval(thTimer);thTimer=null;} try{localStorage.setItem("osho-theme",t);}catch(e){} }
+}
+thBtns.forEach(function(b){b.addEventListener("click",function(){setTheme(b.getAttribute("data-th"),true);});});
+var savedTh=null; try{savedTh=localStorage.getItem("osho-theme");}catch(e){}
+if(savedTh&&THEMES.indexOf(savedTh)>=0){setTheme(savedTh,false);}
+else{thTimer=setInterval(function(){ if(!body.classList.contains("motion-off")) setTheme(THEMES[(thIdx+1)%THEMES.length],false); },26000);}
+
+/* ── एनीमेशन टॉगल (हल्के डिवाइस हेतु) ── */
+var motionBtn=document.getElementById("motionBtn"), motionOff=false;
+function applyMotion(off){
+  motionOff=off; body.classList.toggle("motion-off",off);
+  motionBtn.textContent=off?"▶ एनीमेशन: बंद":"⏸ एनीमेशन: चालू";
+  try{localStorage.setItem("osho-motion",off?"0":"1");}catch(e){}
+  if(window.__gl){ off?window.__gl.pause():window.__gl.resume(); }
+}
+motionBtn.addEventListener("click",function(){applyMotion(!motionOff);});
+var savedMo=null; try{savedMo=localStorage.getItem("osho-motion");}catch(e){}
+var prefersReduc=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+applyMotion(savedMo==="0"||(savedMo===null&&prefersReduc));
+
+/* ── PDF प्रिंट ── */
+function doPrint(){ if(window.__gl)window.__gl.renderOnce(); window.print(); }
+document.getElementById("printBtn").addEventListener("click",doPrint);
+document.getElementById("printBtn2").addEventListener("click",doPrint);
+window.addEventListener("beforeprint",function(){ if(window.__gl)window.__gl.renderOnce(); });
+
+/* ── IntersectionObserver : केवल प्रदर्शन-विराम व नेव-स्थिति (कुछ भी छिपता नहीं) ── */
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ e.target.classList.toggle("io-pause",!e.isIntersecting);
+      if(e.target.id==="viewer"&&window.__gl){ e.isIntersecting?window.__gl.resume():window.__gl.pause(); } });
+  },{rootMargin:"140px"});
+  [].slice.call(document.querySelectorAll("[data-anim],#viewer")).forEach(function(s){io.observe(s);});
+  var spyLinks={}; [].slice.call(document.querySelectorAll(".nav a[data-spy]")).forEach(function(a){spyLinks[a.getAttribute("data-spy")]=a;});
+  var spy=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ for(var k in spyLinks)spyLinks[k].removeAttribute("aria-current");
+      var a=spyLinks[e.target.id]; if(a)a.setAttribute("aria-current","true"); } });
+  },{threshold:.18});
+  ["page421","page422","page423","rangmahal"].forEach(function(id){var el=document.getElementById(id); if(el)spy.observe(el);});
+}else{
+  /* पुराने ब्राउज़र : सब सजीव रहे */
+}
+
+/* ═══════════ सजीव 3D दर्शन — हल्का सॉफ़्टवेयर इंजन (Canvas 2D) ═══════════ */
+var canvas=document.getElementById("gl3d"); if(!canvas)return;
+var ctx=null; try{ctx=canvas.getContext("2d",{alpha:false});}catch(e){}
+if(!ctx){ canvas.hidden=true; document.getElementById("glFallback").hidden=false; document.getElementById("vControls").style.display="none"; return; }
+
+var DPR=Math.min(window.devicePixelRatio||1,1.5), W=800, H=420;
+var V=[],E=[],F=[];
+function vert(x,y,z){V.push([x,y,z]);return V.length-1;}
+function box(cx,cy,cz,w,h,d,mat){
+  var x0=cx-w/2,x1=cx+w/2,y0=cy,y1=cy+h,z0=cz-d/2,z1=cz+d/2;
+  var a=vert(x0,y0,z0),b=vert(x1,y0,z0),c=vert(x1,y1,z0),d2=vert(x0,y1,z0),
+      e=vert(x0,y0,z1),f=vert(x1,y0,z1),g=vert(x1,y1,z1),h2=vert(x0,y1,z1);
+  [[a,b],[b,c],[c,d2],[d2,a],[e,f],[f,g],[g,h2],[h2,e],[a,e],[b,f],[c,g],[d2,h2]].forEach(function(p){E.push(p);});
+  [[d2,c,g,h2],[a,e,f,b],[a,d2,h2,e],[b,f,g,c],[e,h2,g,f],[a,b,c,d2]].forEach(function(q){F.push({v:q,m:mat});});
+}
+function prism(cx,cy,cz,r,h,n,mat,cap){
+  var top=[],bot=[],i,ang;
+  for(i=0;i<n;i++){ang=i/n*Math.PI*2; top.push(vert(cx+Math.cos(ang)*r,cy+h,cz+Math.sin(ang)*r)); bot.push(vert(cx+Math.cos(ang)*r,cy,cz+Math.sin(ang)*r));}
+  for(i=0;i<n;i++){var j=(i+1)%n; E.push([top[i],top[j]]);E.push([bot[i],bot[j]]);E.push([top[i],bot[i]]);
+    F.push({v:[bot[i],bot[j],top[j],top[i]],m:mat});}
+  if(cap)F.push({v:top.slice(),m:mat});
+}
+/* मेसा पठार + प्राचीर */
+prism(0,-4.2,0,25,4.2,10,1,true);
+prism(0,0,0,23.4,1.7,12,2,false);
+/* विजय स्तम्भ — 9 मंजिल */
+box(4,0,0,10.4,1.5,10.4,0);
+var ty=1.5;
+for(var i=0;i<9;i++){ var w=8.6-i*.62; box(4,ty,0,w,2.95,w,0); ty+=2.95; box(4,ty,0,w+1.5,.42,w+1.5,3); ty+=.42; }
+box(4,ty,0,3.2,.9,3.2,0); ty+=.9;
+prism(4,ty,0,1.7,1.3,8,0,true); ty+=1.3;
+var apex=vert(4,ty+2.1,0), ringS=V.length-8;
+for(i=0;i<8;i++)E.push([ringS+i,apex]);
+/* कीर्ति स्तम्भ — छोटा संगी */
+box(-13.5,0,6.5,5.4,1,5.4,0); var ky=1;
+for(i=0;i<7;i++){ var kw=4.6-i*.44; box(-13.5,ky,6.5,kw,1.9,kw,0); ky+=1.9; box(-13.5,ky,6.5,kw+.9,.34,kw+.9,3); ky+=.34; }
+prism(-13.5,ky,6.5,1.15,.9,8,0,true);
+var apex2=vert(-13.5,ky+2.2,6.5), ringS2=V.length-8;
+for(i=0;i<8;i++)E.push([ringS2+i,apex2]);
+
+/* प्रकाश-छाया पूर्वगणना (एक बार) */
+function norm(v){var l=Math.sqrt(v[0]*v[0]+v[1]*v[1]+v[2]*v[2])||1;return[v[0]/l,v[1]/l,v[2]/l];}
+var L1=norm([-.45,.85,.3]), L2=norm([.6,.15,-.78]);
+F.forEach(function(f){
+  var a=V[f.v[0]],b=V[f.v[1]],c=V[f.v[2]];
+  var u=[b[0]-a[0],b[1]-a[1],b[2]-a[2]],w=[c[0]-a[0],c[1]-a[1],c[2]-a[2]];
+  var n=norm([u[1]*w[2]-u[2]*w[1],u[2]*w[0]-u[0]*w[2],u[0]*w[1]-u[1]*w[0]]);
+  f.sh=.36+.64*Math.max(0,n[0]*L1[0]+n[1]*L1[1]+n[2]*L1[2]);
+  f.rim=Math.max(0,n[0]*L2[0]+n[1]*L2[1]+n[2]*L2[2])*.3;
+});
+var TH={
+  night:{sky:["#151038","#241b52","#0e2a3f"],star:"#f6d87c",moon:"#f6d87c",ground:"#0a0722",
+    mats:[[233,185,73],[86,72,150],[120,98,190],[246,216,124]],edge:"#e9b949",rim:[27,168,160]},
+  dusk:{sky:["#3a2410","#8a5a1c","#12707a"],star:"#ffe9b3",moon:"#fff3cf",ground:"#241408",
+    mats:[[246,206,110],[150,100,50],[180,130,70],[255,232,160]],edge:"#f6d87c",rim:[239,148,34]},
+  neelam:{sky:["#08222b","#12414c","#1a2a52"],star:"#7adfd2",moon:"#bff2e8",ground:"#04141a",
+    mats:[[220,190,90],[40,110,120],[60,140,150],[246,220,140]],edge:"#1ba8a0",rim:[47,111,179]}
+};
+var state={yaw:-.6,pitch:18,zoom:1,speed:.55,auto:true,glow:true,stars:true,style:"solid",theme:"night",vyaw:0};
+var skyGrad=null,vign=null,groundGrad=null,faceCols=[],edgeCol="#e9b949";
+var stars=[],motes=[];
+(function(){var s=7;function rnd(){s=(s*16807)%2147483647;return s/2147483647;}
+  for(var i=0;i<110;i++)stars.push({x:rnd(),y:rnd()*.55,r:rnd()<.85?1.4:2.2,p:rnd()*6.28});
+  for(i=0;i<22;i++)motes.push({x:rnd(),y:rnd(),v:.008+rnd()*.02,p:rnd()*6.28});
+})();
+function rebuildPaint(){
+  var t=TH[state.theme];
+  skyGrad=ctx.createLinearGradient(0,0,0,H); skyGrad.addColorStop(0,t.sky[0]);skyGrad.addColorStop(.55,t.sky[1]);skyGrad.addColorStop(1,t.sky[2]);
+  vign=ctx.createRadialGradient(W/2,H*.55,H*.3,W/2,H*.55,H*.95); vign.addColorStop(0,"rgba(0,0,0,0)");vign.addColorStop(1,"rgba(4,2,16,.5)");
+  groundGrad=ctx.createRadialGradient(W/2,H*.8,10,W/2,H*.8,W*.42); groundGrad.addColorStop(0,"rgba(233,185,73,.22)");groundGrad.addColorStop(1,"rgba(0,0,0,0)");
+  edgeCol=t.edge;
+  faceCols=t.mats.map(function(m,mi){
+    return F.map(function(f){ if(f.m!==mi)return null;
+      var r=Math.min(255,m[0]*f.sh+t.rim[0]*f.rim),g=Math.min(255,m[1]*f.sh+t.rim[1]*f.rim),b=Math.min(255,m[2]*f.sh+t.rim[2]*f.rim);
+      return "rgb("+(r|0)+","+(g|0)+","+(b|0)+")"; });
+  });
+}
+var PX=new Float32Array(V.length),PY=new Float32Array(V.length),PZ=new Float32Array(V.length);
+function project(){
+  var cy=Math.cos(state.yaw),sy=Math.sin(state.yaw),p=state.pitch*Math.PI/180,cp=Math.cos(p),sp=Math.sin(p);
+  var f=H*1.62*state.zoom,cx=W/2,cyy=H*.6;
+  for(var i=0;i<V.length;i++){
+    var x=V[i][0],y=V[i][1],z=V[i][2];
+    var x1=x*cy+z*sy,z1=-x*sy+z*cy;
+    var y1=(y-13)*cp-z1*sp,z2=(y-13)*sp+z1*cp;
+    var zc=z2+118,s=f/zc;
+    PX[i]=cx+x1*s; PY[i]=cyy-y1*s; PZ[i]=zc;
+  }
+}
+function drawScene(now){
+  ctx.fillStyle=skyGrad; ctx.fillRect(0,0,W,H);
+  var t=TH[state.theme],i;
+  if(state.stars){ ctx.fillStyle=t.star;
+    for(i=0;i<stars.length;i++){var st=stars[i],a=.28+.5*(.5+.5*Math.sin(now*.0012+st.p));
+      ctx.globalAlpha=a; ctx.fillRect(st.x*W,st.y*H,st.r*DPR,st.r*DPR);} ctx.globalAlpha=1; }
+  /* चंद्र/सूर्य */
+  var mx=W*.84,my=H*.16;
+  var mg=ctx.createRadialGradient(mx,my,2,mx,my,54*DPR); mg.addColorStop(0,t.moon);mg.addColorStop(.25,t.moon+"");mg.addColorStop(1,"rgba(0,0,0,0)");
+  ctx.globalAlpha=.9; ctx.fillStyle=mg; ctx.beginPath();ctx.arc(mx,my,54*DPR,0,6.29);ctx.fill(); ctx.globalAlpha=1;
+  ctx.fillStyle=t.moon; ctx.beginPath();ctx.arc(mx,my,13*DPR,0,6.29);ctx.fill();
+  ctx.fillStyle=groundGrad; ctx.fillRect(0,H*.5,W,H*.5);
+  project();
+  if(state.style==="solid"){
+    var order=F.map(function(f,idx){var z=0;for(var k=0;k<f.v.length;k++)z+=PZ[f.v[k]];return[z/f.v.length,idx];});
+    order.sort(function(a,b){return b[0]-a[0];});
+    ctx.lineWidth=.8*DPR; ctx.strokeStyle="rgba(15,10,40,.4)";
+    for(i=0;i<order.length;i++){ var f=F[order[i][1]],col=faceCols[f.m][order[i][1]];
+      ctx.beginPath(); ctx.moveTo(PX[f.v[0]],PY[f.v[0]]);
+      for(var k=1;k<f.v.length;k++)ctx.lineTo(PX[f.v[k]],PY[f.v[k]]);
+      ctx.closePath(); ctx.fillStyle=col; ctx.fill(); ctx.stroke(); }
+    if(state.glow){ ctx.globalAlpha=.5;ctx.strokeStyle=edgeCol;ctx.lineWidth=1.1*DPR;
+      ctx.beginPath(); for(i=0;i<E.length;i++){ctx.moveTo(PX[E[i][0]],PY[E[i][0]]);ctx.lineTo(PX[E[i][1]],PY[E[i][1]]);} ctx.stroke(); ctx.globalAlpha=1; }
+  }else{
+    var buckets=[[],[],[],[],[]];
+    for(i=0;i<E.length;i++){ var z=(PZ[E[i][0]]+PZ[E[i][1]])/2,bi=Math.max(0,Math.min(4,((z-88)/12)|0)); buckets[4-bi].push(E[i]); }
+    for(var b=0;b<5;b++){ var alpha=.22+b*.17;
+      if(state.glow){ ctx.globalAlpha=alpha*.22; ctx.strokeStyle=edgeCol; ctx.lineWidth=4.4*DPR;
+        ctx.beginPath(); for(i=0;i<buckets[b].length;i++){var e=buckets[b][i];ctx.moveTo(PX[e[0]],PY[e[0]]);ctx.lineTo(PX[e[1]],PY[e[1]]);} ctx.stroke(); }
+      ctx.globalAlpha=alpha; ctx.strokeStyle=edgeCol; ctx.lineWidth=1.15*DPR;
+      ctx.beginPath(); for(i=0;i<buckets[b].length;i++){var e2=buckets[b][i];ctx.moveTo(PX[e2[0]],PY[e2[0]]);ctx.lineTo(PX[e2[1]],PY[e2[1]]);} ctx.stroke(); }
+    ctx.globalAlpha=1;
+  }
+  /* तैरते स्वर्ण-कण */
+  ctx.fillStyle=t.star;
+  for(i=0;i<motes.length;i++){ var m=motes[i]; m.y-=m.v*.016; if(m.y<0)m.y=1;
+    ctx.globalAlpha=.25+.3*(.5+.5*Math.sin(now*.001+m.p));
+    ctx.fillRect(m.x*W+Math.sin(now*.0006+m.p)*8*DPR,H*.15+m.y*H*.75,1.6*DPR,1.6*DPR); }
+  ctx.globalAlpha=1;
+  ctx.fillStyle=vign; ctx.fillRect(0,0,W,H);
+}
+/* ── आकार ── */
+function resize(){
+  var holder=canvas.parentElement,cssW=holder.clientWidth||800;
+  var cssH=Math.max(290,Math.min(430,cssW*.5));
+  W=Math.round(cssW*DPR); H=Math.round(cssH*DPR);
+  canvas.width=W; canvas.height=H; canvas.style.height=cssH+"px";
+  rebuildPaint(); renderOnce();
+}
+/* ── एकल rAF लूप (30fps सीमित, दृश्य होने पर ही) ── */
+var rafId=null,last=0,inView=true,dragging=false,needsFrame=true;
+function tick(now){
+  rafId=null;
+  if(document.hidden||!inView){return;}
+  if(now-last<32){schedule();return;}
+  var dt=Math.min(50,now-last||33); last=now;
+  var active=false;
+  if(state.auto&&!motionOff){state.yaw+=state.speed*dt*.00052;active=true;}
+  if(Math.abs(state.vyaw)>.0004){state.yaw+=state.vyaw;state.vyaw*=.9;active=true;}
+  if(!motionOff&&(state.stars||true))active=true; /* टिमटिमाहट */
+  if(active||needsFrame||dragging){drawScene(now);needsFrame=false;}
+  if(!motionOff||dragging||Math.abs(state.vyaw)>.0004)schedule();
+}
+function schedule(){ if(rafId===null&&!document.hidden&&inView)rafId=requestAnimationFrame(tick); }
+function renderOnce(){ needsFrame=true; if(rafId===null){ if(document.hidden||!inView){drawScene(performance.now());needsFrame=false;} else schedule(); } }
+/* ── इंटरैक्शन ── */
+var pX=0,pY=0,pType="mouse";
+canvas.addEventListener("pointerdown",function(e){dragging=true;pX=e.clientX;pY=e.clientY;pType=e.pointerType;state.vyaw=0;try{canvas.setPointerCapture(e.pointerId);}catch(err){}schedule();});
+canvas.addEventListener("pointermove",function(e){ if(!dragging)return;
+  var dx=e.clientX-pX,dy=e.clientY-pY;pX=e.clientX;pY=e.clientY;
+  state.yaw+=dx*.008; state.vyaw=dx*.0022;
+  if(pType==="mouse"){state.pitch=Math.max(4,Math.min(70,state.pitch+dy*.25));cPitch.value=Math.round(state.pitch);oPitch.textContent=Math.round(state.pitch)+"°";}
+  needsFrame=true;schedule();});
+function endDrag(){dragging=false;schedule();}
+canvas.addEventListener("pointerup",endDrag);canvas.addEventListener("pointercancel",endDrag);
+canvas.addEventListener("wheel",function(e){e.preventDefault();
+  state.zoom=Math.max(.55,Math.min(2.4,state.zoom*Math.exp(-e.deltaY*.0011)));
+  cZoom.value=Math.round(state.zoom*100);oZoom.textContent=state.zoom.toFixed(1)+"×";renderOnce();},{passive:false});
+canvas.addEventListener("dblclick",function(){state.yaw=-.6;state.pitch=18;state.zoom=1;syncUI();renderOnce();});
+canvas.addEventListener("keydown",function(e){var k=e.key,used=true;
+  if(k==="ArrowLeft")state.yaw-=.12;else if(k==="ArrowRight")state.yaw+=.12;
+  else if(k==="ArrowUp")state.pitch=Math.min(70,state.pitch+3);else if(k==="ArrowDown")state.pitch=Math.max(4,state.pitch-3);
+  else if(k==="+"||k==="=")state.zoom=Math.min(2.4,state.zoom*1.1);else if(k==="-")state.zoom=Math.max(.55,state.zoom/1.1);
+  else used=false;
+  if(used){e.preventDefault();syncUI();renderOnce();}});
+/* ── नियंत्रण पट्टी ── */
+var cSpeed=document.getElementById("cSpeed"),cPitch=document.getElementById("cPitch"),cZoom=document.getElementById("cZoom"),
+    cAuto=document.getElementById("cAuto"),cGlow=document.getElementById("cGlow"),cStars=document.getElementById("cStars"),
+    cStyle=document.getElementById("cStyle"),cTheme=document.getElementById("cTheme"),
+    oSpeed=document.getElementById("oSpeed"),oPitch=document.getElementById("oPitch"),oZoom=document.getElementById("oZoom");
+function syncUI(){cSpeed.value=Math.round(state.speed*100);cPitch.value=Math.round(state.pitch);cZoom.value=Math.round(state.zoom*100);
+  oSpeed.textContent=cSpeed.value;oPitch.textContent=Math.round(state.pitch)+"°";oZoom.textContent=state.zoom.toFixed(1)+"×";
+  cAuto.checked=state.auto;cGlow.checked=state.glow;cStars.checked=state.stars;cStyle.value=state.style;cTheme.value=state.theme;}
+cSpeed.addEventListener("input",function(){state.speed=cSpeed.value/100;oSpeed.textContent=cSpeed.value;schedule();});
+cPitch.addEventListener("input",function(){state.pitch=+cPitch.value;oPitch.textContent=cPitch.value+"°";renderOnce();});
+cZoom.addEventListener("input",function(){state.zoom=cZoom.value/100;oZoom.textContent=state.zoom.toFixed(1)+"×";renderOnce();});
+cAuto.addEventListener("change",function(){state.auto=cAuto.checked;schedule();});
+cGlow.addEventListener("change",function(){state.glow=cGlow.checked;renderOnce();});
+cStars.addEventListener("change",function(){state.stars=cStars.checked;renderOnce();});
+cStyle.addEventListener("change",function(){state.style=cStyle.value;renderOnce();});
+cTheme.addEventListener("change",function(){state.theme=cTheme.value;rebuildPaint();renderOnce();});
+document.getElementById("cReset").addEventListener("click",function(){
+  state.yaw=-.6;state.pitch=18;state.zoom=1;state.speed=.55;state.auto=true;state.glow=true;state.stars=true;state.style="solid";state.theme="night";state.vyaw=0;
+  rebuildPaint();syncUI();renderOnce();});
+document.getElementById("cSave").addEventListener("click",function(){
+  drawScene(performance.now());
+  try{var a=document.createElement("a");a.download="vijay-stambh-3d.png";a.href=canvas.toDataURL("image/png");a.click();}catch(e){}});
+/* ── जीवनचक्र ── */
+document.addEventListener("visibilitychange",function(){ if(!document.hidden)schedule(); });
+var rT=null;
+window.addEventListener("resize",function(){ if(rT)clearTimeout(rT); rT=setTimeout(resize,140); });
+window.__gl={pause:function(){inView=false;},resume:function(){inView=true;last=0;schedule();},renderOnce:renderOnce};
+syncUI(); resize(); schedule();
+})();
+</script>
+</body>
+</html>
