@@ -1,42 +1,521 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>राजस्थान की कला और संस्कृति — चित्तौड़गढ़ दुर्ग नोट्स</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>राजस्थान कला एवं संस्कृति — इंडेक्स (41 जिलों के अनुसार) | प्रस्तुतकर्ता: अभिषेक</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper-bg: #fcf7ed;
+      --paper-warm: #f5ebd6;
+      --card-bg: #fffdf8;
+      --ink: #22140f;
+      --ink-soft: #5c453c;
+      --maroon: #781922;
+      --maroon-dark: #4f0e15;
+      --saffron: #d46616;
+      --gold: #c28e25;
+      --gold-soft: #f0daa6;
+      --border: #dfc9a1;
+      --shadow: 0 12px 30px rgba(79, 14, 21, 0.09);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(212, 102, 22, 0.09), transparent 38%),
+        radial-gradient(circle at 88% 90%, rgba(120, 25, 34, 0.08), transparent 42%),
+        var(--paper-bg);
+      color: var(--ink);
+      line-height: 1.7;
+      padding: 24px 14px 56px;
+    }
+
+    .book-sheet {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .book-sheet::before {
+      content: "";
+      position: absolute;
+      inset: 9px;
+      border: 1px solid rgba(194, 142, 37, 0.45);
+      border-radius: calc(var(--radius) - 7px);
+      pointer-events: none;
+    }
+
+    .top-band {
+      height: 7px;
+      background: linear-gradient(90deg, var(--maroon-dark), var(--saffron), var(--gold), var(--saffron), var(--maroon-dark));
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      padding: 34px 32px 40px;
+    }
+
+    /* Book Header */
+    .book-header {
+      text-align: center;
+      padding-bottom: 24px;
+      border-bottom: 2px double var(--border);
+      margin-bottom: 28px;
+    }
+
+    .edition-tag {
+      display: inline-block;
+      background: var(--paper-warm);
+      color: var(--maroon);
+      border: 1px solid var(--gold-soft);
+      padding: 4px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .book-title {
+      font-family: 'Tiro Devanagari Hindi', 'Noto Sans Devanagari', serif;
+      font-size: clamp(2rem, 4.4vw, 2.85rem);
+      color: var(--maroon-dark);
+      line-height: 1.25;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .presenter-line {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--saffron);
+      margin-bottom: 6px;
+    }
+
+    .district-line {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    /* Index Heading */
+    .index-heading-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .index-heading {
+      font-family: 'Tiro Devanagari Hindi', 'Noto Sans Devanagari', serif;
+      font-size: 1.65rem;
+      color: var(--maroon);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .index-heading::before {
+      content: "❖";
+      color: var(--gold);
+      font-size: 1.3rem;
+    }
+
+    .index-note {
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      font-weight: 600;
+    }
+
+    /* Main Book Index List */
+    .main-index-box {
+      background: var(--paper-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 30px;
+    }
+
+    .toc-list {
+      list-style: none;
+    }
+
+    .toc-item {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      padding: 8px 6px;
+      border-bottom: 1px dashed rgba(120, 25, 34, 0.14);
+      font-size: 1.02rem;
+    }
+
+    .toc-item:last-child {
+      border-bottom: none;
+    }
+
+    .toc-num {
+      font-weight: 700;
+      color: var(--maroon);
+      min-width: 30px;
+    }
+
+    .toc-topic {
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .toc-dots {
+      flex: 1;
+      border-bottom: 2px dotted rgba(92, 69, 60, 0.35);
+      margin: 0 6px;
+      transform: translateY(-4px);
+    }
+
+    .toc-tag {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--saffron);
+      white-space: nowrap;
+    }
+
+    .toc-item.active-chapter {
+      background: rgba(212, 102, 22, 0.08);
+      border-radius: 8px;
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+
+    /* Second Index: पाठ-1 के अंदर चित्तौड़गढ़ का किला */
+    .sub-index-section {
+      background: linear-gradient(180deg, #fffaf0 0%, var(--paper-warm) 100%);
+      border: 1.5px solid var(--gold);
+      border-radius: 14px;
+      padding: 22px 22px 24px;
+      margin-bottom: 28px;
+    }
+
+    .sub-index-header {
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid rgba(194, 142, 37, 0.45);
+    }
+
+    .sub-index-kicker {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--saffron);
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .sub-index-title {
+      font-family: 'Tiro Devanagari Hindi', 'Noto Sans Devanagari', serif;
+      font-size: 1.45rem;
+      color: var(--maroon-dark);
+      margin-top: 2px;
+    }
+
+    .sub-index-desc {
+      font-size: 0.93rem;
+      color: var(--ink-soft);
+      margin-top: 4px;
+    }
+
+    .parts-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .part-link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--maroon);
+      border-radius: 10px;
+      padding: 12px 14px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.98rem;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .part-link-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(120, 25, 34, 0.12);
+      border-color: var(--saffron);
+      border-left-color: var(--saffron);
+      background: #fff;
+    }
+
+    .part-link-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .part-badge {
+      background: var(--maroon);
+      color: #fff;
+      font-size: 0.78rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .part-arrow {
+      color: var(--saffron);
+      font-size: 1.1rem;
+      font-weight: 800;
+    }
+
+    /* Footer Links */
+    .book-footer {
+      border-top: 2px double var(--border);
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .footer-text {
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      font-weight: 600;
+    }
+
+    .footer-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--paper-bg);
+      color: var(--maroon-dark);
+      transition: all 0.18s ease;
+    }
+
+    .btn-link:hover {
+      background: var(--maroon);
+      color: #fff;
+      border-color: var(--maroon);
+    }
+
+    @media (max-width: 640px) {
+      .content {
+        padding: 24px 16px 28px;
+      }
+      .toc-topic {
+        white-space: normal;
+      }
+      .toc-dots {
+        display: none;
+      }
+      .toc-item {
+        justify-content: space-between;
+      }
+    }
+  </style>
 </head>
 <body>
-  <h1>राजस्थान की कला और संस्कृति</h1>
-  <p>यहाँ चित्तौड़गढ़ दुर्ग और राजस्थान कला संस्कृति से जुड़े नोट्स देखें:</p>
+  <div class="top-band"></div>
 
-  <ul>
-    <li>
-      <a href="./02%20चित्तौड़गढ़%20किला%20पार्ट%201.html">
-        चित्तौड़गढ़ किला पार्ट 1
-      </a>
-    </li>
-    <li>
-      <a href="./03%20चित्तौड़गढ़%20किला%20पार्ट%202.html">
-        चित्तौड़गढ़ किला पार्ट 2
-      </a>
-    </li>
-    <li>
-      <a href="./04%20चित्तौड़गढ़%20किला%20पार्ट%203.html">
-        चित्तौड़गढ़ किला पार्ट 3
-      </a>
-    </li>
-    <li>
-      <a href="./05%20चित्तौड़गढ़%20किला%20पार्ट%204.html">
-        चित्तौड़गढ़ किला पार्ट 4
-      </a>
-    </li>
-  </ul>
+  <article class="book-sheet">
+    <div class="content">
+      <!-- किताब का शीर्ष भाग -->
+      <header class="book-header">
+        <div class="edition-tag">✦ विषय-सूची / अनुक्रमणिका</div>
+        <h1 class="book-title">राजस्थान कला एवं संस्कृति</h1>
+        <div class="presenter-line">प्रस्तुतकर्ता: अभिषेक</div>
+        <div class="district-line">41 जिलों के अनुसार • प्रतियोगी परीक्षा अध्ययन नोट्स</div>
+      </header>
 
-  <p>
-    मेरे अन्य विषयों के नोट्स देखने के लिए मेरी 
-    <a href="https://github.com/ReadingwithAbhishek" target="_blank" rel="noopener noreferrer">
-      GitHub प्रोफ़ाइल यहाँ देखें
-    </a>
-  </p>
+      <!-- पहला मुख्य इंडेक्स -->
+      <section aria-labelledby="main-index-heading">
+        <div class="index-heading-wrap">
+          <h2 id="main-index-heading" class="index-heading">इंडेक्स</h2>
+          <span class="index-note">राजस्थान कला एवं संस्कृति के प्रमुख अध्याय</span>
+        </div>
+
+        <div class="main-index-box">
+          <ol class="toc-list">
+            <li class="toc-item active-chapter">
+              <span class="toc-num">01.</span>
+              <span class="toc-topic">राजस्थान के दुर्ग</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">पाठ-1 (उपलब्ध)</span>
+            </li>
+            <li class="toc-item">
+              <span class="toc-num">02.</span>
+              <span class="toc-topic">राजस्थान के महल</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">अध्याय-2</span>
+            </li>
+            <li class="toc-item">
+              <span class="toc-num">03.</span>
+              <span class="toc-topic">राजस्थान की हवेलियाँ</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">अध्याय-3</span>
+            </li>
+            <li class="toc-item">
+              <span class="toc-num">04.</span>
+              <span class="toc-topic">राजस्थान की छतरियाँ एवं बावड़ियाँ</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">अध्याय-4</span>
+            </li>
+            <li class="toc-item">
+              <span class="toc-num">05.</span>
+              <span class="toc-topic">राजस्थान के प्रमुख मंदिर एवं स्थापत्य</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">अध्याय-5</span>
+            </li>
+            <li class="toc-item">
+              <span class="toc-num">06.</span>
+              <span class="toc-topic">राजस्थान के लोक देवता एवं लोक देवियाँ</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">अध्याय-6</span>
+            </li>
+            <li class="toc-item">
+              <span class="toc-num">07.</span>
+              <span class="toc-topic">राजस्थान के संत एवं संप्रदाय</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">अध्याय-7</span>
+            </li>
+            <li class="toc-item">
+              <span class="toc-num">08.</span>
+              <span class="toc-topic">राजस्थान के लोक गीत, लोक नृत्य एवं लोक नाट्य</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">अध्याय-8</span>
+            </li>
+            <li class="toc-item">
+              <span class="toc-num">09.</span>
+              <span class="toc-topic">राजस्थान की चित्रकला एवं हस्तकला</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">अध्याय-9</span>
+            </li>
+            <li class="toc-item">
+              <span class="toc-num">10.</span>
+              <span class="toc-topic">राजस्थान के आभूषण एवं वेशभूषा</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">अध्याय-10</span>
+            </li>
+            <li class="toc-item">
+              <span class="toc-num">11.</span>
+              <span class="toc-topic">राजस्थान के मेले, त्यौहार एवं रीति-रिवाज</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">अध्याय-11</span>
+            </li>
+            <li class="toc-item">
+              <span class="toc-num">12.</span>
+              <span class="toc-topic">राजस्थानी भाषा, साहित्य एवं बोलियाँ</span>
+              <span class="toc-dots" aria-hidden="true"></span>
+              <span class="toc-tag">अध्याय-12</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- दूसरा उप-इंडेक्स: पहला पाठ (राजस्थान के दुर्ग) के अंदर -->
+      <section class="sub-index-section" aria-labelledby="sub-index-heading">
+        <div class="sub-index-header">
+          <div class="sub-index-kicker">पहला पाठ • राजस्थान के दुर्ग — उप-इंडेक्स</div>
+          <h2 id="sub-index-heading" class="sub-index-title">चित्तौड़गढ़ का किला</h2>
+          <p class="sub-index-desc">
+            पहले पाठ (राजस्थान के दुर्ग) के अंतर्गत चित्तौड़गढ़ किले के सभी भाग नीचे दिए गए हैं:
+          </p>
+        </div>
+
+        <ul class="parts-list">
+          <li>
+            <a class="part-link-card" href="./02%20चित्तौड़गढ़%20किला%20पार्ट%201.html">
+              <span class="part-link-left">
+                <span class="part-badge">पार्ट 1</span>
+                <span>चित्तौड़गढ़ का किला पार्ट वन</span>
+              </span>
+              <span class="part-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="part-link-card" href="./03%20चित्तौड़गढ़%20किला%20पार्ट%202.html">
+              <span class="part-link-left">
+                <span class="part-badge">पार्ट 2</span>
+                <span>चित्तौड़गढ़ का किला पार्ट टू</span>
+              </span>
+              <span class="part-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="part-link-card" href="./04%20चित्तौड़गढ़%20किला%20पार्ट%203.html">
+              <span class="part-link-left">
+                <span class="part-badge">पार्ट 3</span>
+                <span>चित्तौड़गढ़ का किला पार्ट थ्री</span>
+              </span>
+              <span class="part-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="part-link-card" href="./05%20चित्तौड़गढ़%20किला%20पार्ट%204.html">
+              <span class="part-link-left">
+                <span class="part-badge">पार्ट 4</span>
+                <span>चित्तौड़गढ़ का किला पार्ट फोर</span>
+              </span>
+              <span class="part-arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- नीचे GitHub व Telegram लिंक -->
+      <footer class="book-footer">
+        <div class="footer-text">
+          अन्य विषयों के नोट्स और अपडेट्स के लिए जुड़ें:
+        </div>
+        <div class="footer-btns">
+          <a class="btn-link" href="https://github.com/ReadingwithAbhishek" target="_blank" rel="noopener noreferrer">
+            ❖ GitHub प्रोफ़ाइल
+          </a>
+          <a class="btn-link" href="https://t.me/ReadingWithAbhishek912" target="_blank" rel="noopener noreferrer">
+            ✈ Telegram चैनल
+          </a>
+        </div>
+      </footer>
+    </div>
+  </article>
 </body>
 </html>
