@@ -1,0 +1,1526 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark light">
+<title>Osho Series | राजस्थान के प्रमुख दुर्ग – सज्जनगढ़, ऊँटाला एवं भैंसरोड़गढ़</title>
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   Osho Series • शाही मेवाड़ संग्रह — हल्का, शास्त्रीय, प्रीमियम
+   100% Self-contained • No external assets • Print/PDF Ready
+   ═══════════════════════════════════════════════════════════════ */
+:root{ --fs:1; }
+*{ box-sizing:border-box; }
+html{
+  font-size:calc(16px * var(--fs));
+  scroll-behavior:smooth;
+  scrollbar-color:var(--gold-soft,#a8842e) var(--bg0,#0c102a);
+}
+html,body{ overflow-x:hidden; }
+body{
+  margin:0;
+  font-family:'Noto Sans Devanagari','Nirmala UI','Mangal','Kohinoor Devanagari',sans-serif;
+  color:var(--ink);
+  background:linear-gradient(160deg,var(--bg0) 0%,var(--bg1) 48%,var(--bg2) 100%);
+  background-attachment:scroll;
+  min-height:100vh;
+  line-height:1.75;
+  transition:color .8s ease;
+}
+/* ── थीम पैलेट (लाल रंग पूर्णतः वर्जित — शाही स्वर्ण/नीलम/मरकत/संगमरमर) ── */
+body[data-theme="neelam"]{
+  --bg0:#0c102a; --bg1:#141d40; --bg2:#0e2733;
+  --folio0:#19224c; --folio1:#111834;
+  --ink:#f3e9d2; --soft:#d8cdb4; --en:#b6b09c;
+  --gold:#e8b64c; --gold-soft:#a8842e; --gold-text:#f2c14e;
+  --panel:rgba(9,13,34,.55); --panel-brd:rgba(232,182,76,.30);
+  --stamp:rgba(0,0,0,.28); --bullet-bg:rgba(0,0,0,.30);
+  --trick0:rgba(232,182,76,.15); --trick1:rgba(232,137,12,.07);
+  --extra:rgba(46,163,107,.13); --verify:rgba(79,143,217,.13); --secure:rgba(232,161,60,.14);
+  --ok:#3dbf7f; --warn:#e8a13c; --info:#6aa9e8;
+  --aur1:#2a6a8a; --aur2:#e8b64c;
+  --shadow:0 16px 44px rgba(0,0,0,.42);
+}
+body[data-theme="markat"]{
+  --bg0:#081b12; --bg1:#103021; --bg2:#0c2418;
+  --folio0:#143a2a; --folio1:#0d2419;
+  --ink:#f1ead6; --soft:#d6cfb6; --en:#b3ae97;
+  --gold:#e8b64c; --gold-soft:#a8842e; --gold-text:#f2c14e;
+  --panel:rgba(6,20,13,.55); --panel-brd:rgba(232,182,76,.30);
+  --stamp:rgba(0,0,0,.28); --bullet-bg:rgba(0,0,0,.30);
+  --trick0:rgba(232,182,76,.15); --trick1:rgba(232,137,12,.07);
+  --extra:rgba(46,163,107,.16); --verify:rgba(79,143,217,.13); --secure:rgba(232,161,60,.14);
+  --ok:#3dbf7f; --warn:#e8a13c; --info:#6aa9e8;
+  --aur1:#1f7a4d; --aur2:#e8b64c;
+  --shadow:0 16px 44px rgba(0,0,0,.42);
+}
+body[data-theme="swarn"]{
+  --bg0:#201304; --bg1:#34220b; --bg2:#261806;
+  --folio0:#3c290f; --folio1:#2a1b08;
+  --ink:#f7ecd4; --soft:#e0d3b2; --en:#c3b391;
+  --gold:#f2c14e; --gold-soft:#b98a2e; --gold-text:#ffd76e;
+  --panel:rgba(26,15,3,.5); --panel-brd:rgba(242,193,78,.32);
+  --stamp:rgba(0,0,0,.28); --bullet-bg:rgba(0,0,0,.30);
+  --trick0:rgba(242,193,78,.16); --trick1:rgba(232,137,12,.08);
+  --extra:rgba(46,163,107,.14); --verify:rgba(79,143,217,.14); --secure:rgba(232,161,60,.15);
+  --ok:#4cc98a; --warn:#f0aa46; --info:#7ab5ef;
+  --aur1:#b97a1e; --aur2:#f2c14e;
+  --shadow:0 16px 44px rgba(0,0,0,.45);
+}
+body[data-theme="marble"]{
+  --bg0:#f1e6cc; --bg1:#e8dabb; --bg2:#efe3c6;
+  --folio0:#fcf6e8; --folio1:#f2e7cd;
+  --ink:#33290f; --soft:#4a3d1e; --en:#6b5b39;
+  --gold:#c99a2e; --gold-soft:#a8842e; --gold-text:#8a6a14;
+  --panel:rgba(255,252,244,.75); --panel-brd:rgba(138,106,20,.38);
+  --stamp:rgba(255,255,255,.65); --bullet-bg:rgba(138,106,20,.12);
+  --trick0:rgba(201,154,46,.18); --trick1:rgba(232,137,12,.08);
+  --extra:rgba(31,122,77,.13); --verify:rgba(43,108,176,.12); --secure:rgba(184,124,26,.17);
+  --ok:#1f7a4d; --warn:#b87c1a; --info:#2b6cb0;
+  --aur1:#c99a2e; --aur2:#1f7a5d;
+  --shadow:0 14px 34px rgba(120,90,30,.22);
+}
+/* ── प्रति-विषय रंग झलक ── */
+.s1{ --acc:#5fc3d9; --acc-glow:rgba(95,195,217,.30); }
+.s2{ --acc:#f0a63c; --acc-glow:rgba(240,166,60,.30); }
+.s3{ --acc:#4fc08a; --acc-glow:rgba(79,192,138,.30); }
+.channel{ --acc:#f2c14e; --acc-glow:rgba(242,193,78,.32); }
+body[data-theme="marble"] .s1{ --acc:#177a8f; --acc-glow:rgba(23,122,143,.22); }
+body[data-theme="marble"] .s2{ --acc:#b87c1a; --acc-glow:rgba(184,124,26,.22); }
+body[data-theme="marble"] .s3{ --acc:#1f7a4d; --acc-glow:rgba(31,122,77,.22); }
+body[data-theme="marble"] .channel{ --acc:#a8842e; --acc-glow:rgba(168,132,46,.22); }
+
+/* ── पृष्ठभूमि परतें (बहुत हल्की — केवल transform) ── */
+.bg-jali{
+  position:fixed; inset:0; z-index:0; pointer-events:none; opacity:.05;
+  background-image:
+    repeating-linear-gradient(45deg,var(--gold) 0 1px,transparent 1px 16px),
+    repeating-linear-gradient(-45deg,var(--gold) 0 1px,transparent 1px 16px);
+}
+.bg-aurora{ position:fixed; z-index:0; pointer-events:none; border-radius:50%; }
+.a1{ width:62vmax; height:62vmax; left:-22vmax; top:-24vmax; opacity:.16;
+  background:radial-gradient(circle,var(--aur1),transparent 64%);
+  animation:aurA 46s ease-in-out infinite alternate; }
+.a2{ width:58vmax; height:58vmax; right:-24vmax; bottom:-26vmax; opacity:.10;
+  background:radial-gradient(circle,var(--aur2),transparent 62%);
+  animation:aurB 58s ease-in-out infinite alternate; }
+@keyframes aurA{ from{transform:translate(0,0)} to{transform:translate(7vmax,5vmax)} }
+@keyframes aurB{ from{transform:translate(0,0)} to{transform:translate(-6vmax,-5vmax)} }
+header,main,footer,.toolbar{ position:relative; z-index:1; }
+
+/* ── स्क्रॉलबार — अपनी शाही भाषा में ── */
+::-webkit-scrollbar{ width:12px; height:12px; }
+::-webkit-scrollbar-track{ background:var(--bg0); }
+::-webkit-scrollbar-thumb{
+  background:linear-gradient(var(--gold),var(--gold-soft));
+  border-radius:8px; border:3px solid var(--bg0);
+}
+::-webkit-scrollbar-thumb:hover{ background:linear-gradient(var(--gold-text),var(--gold)); }
+::selection{ background:var(--gold); color:#241705; }
+a{ color:var(--gold-text); }
+button{ font-family:inherit; }
+:focus-visible{ outline:2px solid var(--gold); outline-offset:2px; border-radius:6px; }
+
+/* ── मस्तक (Header) — स्थिर, स्क्रॉल के साथ ऊपर जाता है ── */
+.masthead{ text-align:center; padding:2.1rem 1rem 1.1rem; }
+.brand-row{ display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.7rem; }
+.logo{ width:46px; height:46px; color:var(--gold); animation:spin 80s linear infinite; }
+.brand{ font-size:1.25rem; font-weight:800; letter-spacing:.14em; color:var(--gold-text); text-transform:uppercase; }
+.presenter-top{ font-size:.9rem; color:var(--soft); }
+.grand{
+  margin:.9rem auto .2rem; max-width:60rem;
+  font-family:'Noto Serif Devanagari','Adobe Devanagari','Mangal',serif;
+  font-size:clamp(1.55rem,4.4vw,2.85rem); line-height:1.4; font-weight:800;
+  background:linear-gradient(100deg,var(--gold-text) 10%,#fff3d0 45%,var(--gold) 80%);
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
+  text-shadow:0 2px 24px var(--acc-glow);
+}
+body[data-theme="marble"] .grand{
+  background:linear-gradient(100deg,#8a6a14,#b8860b 50%,#6b4e0e);
+  -webkit-background-clip:text; background-clip:text;
+}
+.flourish{ display:block; width:min(420px,80%); height:22px; margin:.4rem auto; color:var(--gold); }
+.deck-title{ margin:.35rem auto; font-size:clamp(1.02rem,2.6vw,1.42rem); font-weight:700; color:var(--ink); max-width:56rem; }
+.deck-sub{ font-size:.88rem; color:var(--en); font-style:italic; font-family:Georgia,'Times New Roman',serif; }
+.nav{ display:flex; flex-wrap:wrap; justify-content:center; gap:.55rem; margin-top:1rem; }
+.nav a{
+  text-decoration:none; padding:.42rem 1.05rem; border-radius:999px;
+  border:1px solid var(--gold-soft); color:var(--gold-text); font-weight:600; font-size:.92rem;
+  background:var(--panel); transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+}
+.nav a:hover{ background:var(--gold); color:#241705; transform:translateY(-2px); box-shadow:0 6px 16px var(--acc-glow); }
+
+/* ── नियंत्रण पट्टी — स्थायी दृश्य, हल्की, live ── */
+.toolbar{
+  width:min(100% - 1.6rem,1180px); margin:0 auto; padding:.6rem .7rem;
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.45rem;
+  background:var(--panel); border:1px solid var(--panel-brd); border-radius:16px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07), var(--shadow);
+}
+.tlabel{ font-size:.85rem; color:var(--soft); font-weight:700; padding:0 .2rem; }
+.tbtn{
+  display:inline-flex; align-items:center; gap:.4rem; cursor:pointer;
+  padding:.42rem .8rem; border-radius:10px; font-size:.88rem; font-weight:600;
+  border:1px solid var(--gold-soft); background:transparent; color:var(--ink);
+  transition:transform .18s,background .18s,color .18s,border-color .18s;
+}
+.tbtn:hover{ transform:translateY(-1px); background:rgba(232,182,76,.16); border-color:var(--gold); }
+.tbtn[aria-pressed="true"]{ background:linear-gradient(135deg,var(--gold),#d99a1e); color:#241705; border-color:var(--gold); }
+.tbtn svg{ width:16px; height:16px; }
+.dot{ width:15px; height:15px; border-radius:50%; border:1px solid rgba(0,0,0,.35); flex:none; }
+.dot-neelam{ background:linear-gradient(135deg,#141d40,#2a6a8a); }
+.dot-markat{ background:linear-gradient(135deg,#0f2e20,#1f7a4d); }
+.dot-swarn{ background:linear-gradient(135deg,#33210a,#e8890c); }
+.dot-marble{ background:linear-gradient(135deg,#f1e6cc,#c99a2e); }
+.tsep{ width:1px; align-self:stretch; background:var(--panel-brd); margin:.15rem .15rem; }
+.fs-label{ min-width:3.2em; text-align:center; font-weight:700; color:var(--gold-text); font-size:.88rem; }
+
+/* ── स्लाइड / पोथी-पत्र ── */
+.slide{ width:min(100% - 1.6rem,1180px); margin:1.7rem auto; scroll-margin-top:14px; }
+.folio{
+  position:relative; overflow:hidden; border-radius:18px;
+  background:linear-gradient(175deg,var(--folio0),var(--folio1));
+  border:1px solid var(--panel-brd); box-shadow:var(--shadow), inset 0 1px 0 rgba(255,255,255,.06);
+}
+.folio::before,.folio::after{
+  content:""; display:block; height:12px; opacity:.85;
+  background:radial-gradient(circle at 8px 0,var(--gold-soft) 6px,transparent 7px);
+  background-size:16px 12px; background-repeat:repeat-x;
+}
+.folio::after{ transform:scaleY(-1); }
+.corner{ position:absolute; width:44px; height:44px; color:var(--gold-soft); opacity:.8; pointer-events:none; }
+.c-tl{ top:16px; left:14px; } .c-tr{ top:16px; right:14px; transform:scaleX(-1); }
+.c-bl{ bottom:16px; left:14px; transform:scaleY(-1); } .c-br{ bottom:16px; right:14px; transform:scale(-1,-1); }
+
+.slide-head{ display:flex; flex-wrap:wrap; align-items:center; gap:1rem; padding:1.5rem 1.7rem .7rem; }
+.medal{
+  flex:none; width:64px; height:64px; border-radius:50%;
+  display:grid; place-items:center; font-size:1.55rem; font-weight:800; color:#241705;
+  background:radial-gradient(circle at 35% 30%,#f6d98a,var(--gold) 55%,#8a6a14);
+  box-shadow:0 0 0 3px var(--folio1),0 0 0 4.5px var(--gold-soft),0 8px 18px rgba(0,0,0,.35);
+}
+.medal svg{ width:30px; height:30px; }
+.titles{ flex:1 1 300px; min-width:0; }
+.presenter-line{ font-size:.82rem; color:var(--soft); letter-spacing:.04em; }
+.hi-title{
+  margin:.15rem 0 .1rem; display:flex; align-items:center; gap:.55rem; flex-wrap:wrap;
+  font-family:'Noto Serif Devanagari','Adobe Devanagari','Mangal',serif;
+  font-size:clamp(1.22rem,3vw,1.85rem); line-height:1.45; color:var(--gold-text);
+}
+.hi-title .ticon{ width:24px; height:24px; flex:none; color:var(--acc); animation:sway 4.5s ease-in-out infinite; }
+.u{ display:block; height:3px; width:min(320px,100%); margin-top:.3rem; border-radius:2px;
+  background:linear-gradient(90deg,var(--acc),var(--gold),transparent); transform-origin:left; }
+.slide.seen .u{ animation:draw 1.1s ease both; }
+@keyframes draw{ from{transform:scaleX(0)} to{transform:scaleX(1)} }
+.en-title{ color:var(--en); font-size:.95rem; font-style:italic; font-family:Georgia,'Times New Roman',serif; }
+.page-stamp{
+  flex:none; padding:.5rem .95rem; border:1.5px dashed var(--gold-soft); border-radius:10px;
+  background:var(--stamp); color:var(--gold-text); font-weight:700; font-size:.92rem; transform:rotate(-2deg);
+}
+
+/* ── चित्र-पटल ── */
+.figure{ margin:0; padding:.4rem 1.5rem 0; }
+.scene-wrap{
+  border-radius:14px; overflow:hidden; background:#0a0f24;
+  border:1px solid var(--panel-brd);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.05),0 10px 26px rgba(0,0,0,.32);
+}
+svg.scene{ display:block; width:100%; height:auto; }
+.scene *{ transform-box:fill-box; transform-origin:center; }
+.scene-wrap:not(.live) svg *{ animation-play-state:paused !important; }
+figcaption{ padding:.7rem .4rem .2rem; text-align:center; }
+.cap-hi{ color:var(--gold-text); font-weight:700; font-size:.95rem; display:flex; justify-content:center; align-items:center; gap:.45rem; flex-wrap:wrap; }
+.cap-hi svg{ width:18px; height:18px; color:var(--acc); animation:bob 3.4s ease-in-out infinite; }
+.cap-en{ color:var(--en); font-size:.85rem; font-style:italic; font-family:Georgia,serif; }
+
+/* ── सामग्री ── */
+.content{ padding:1.15rem 1.7rem 1.5rem; display:grid; gap:1rem; }
+.para{
+  display:flex; gap:.95rem; align-items:flex-start; min-width:0;
+  padding:1rem 1.15rem; border-radius:12px;
+  background:var(--panel); border:1px solid var(--panel-brd); border-left:3px solid var(--acc);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.para:hover{
+  transform:translateY(-3px); border-color:var(--gold-soft);
+  box-shadow:0 10px 26px rgba(0,0,0,.28),0 0 0 1px var(--gold-soft),0 0 20px var(--acc-glow);
+}
+.bullet{
+  flex:none; width:36px; height:36px; border-radius:50%; display:grid; place-items:center;
+  color:var(--acc); border:1px solid var(--gold-soft);
+  background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.14),transparent 60%),var(--bullet-bg);
+}
+.bullet svg{ width:21px; height:21px; animation:bob 3.2s ease-in-out infinite; animation-delay:var(--bd,0s); }
+.para-text{ flex:1; min-width:0; }
+p.hi{ margin:0 0 .45rem; font-size:1.05rem; line-height:1.9; }
+p.hi:last-child{ margin-bottom:0; }
+p.en{ margin:0; color:var(--en); font-size:.92rem; line-height:1.72; font-family:Georgia,'Times New Roman',serif; font-style:italic; overflow-wrap:break-word; }
+b.k{ color:var(--gold-text); font-weight:700; }
+
+.box{ padding:1rem 1.15rem; border-radius:12px; border:1px solid var(--panel-brd); min-width:0;
+  transition:transform .25s,box-shadow .25s; }
+.box:hover{ transform:translateY(-3px); box-shadow:0 10px 24px rgba(0,0,0,.25),0 0 18px var(--acc-glow); }
+.box-head{ display:flex; align-items:center; gap:.6rem; margin-bottom:.5rem; }
+.box-head svg{ width:23px; height:23px; flex:none; animation:sway 4s ease-in-out infinite; }
+.box-head h4{ margin:0; font-size:1.02rem; color:var(--gold-text); }
+.box.trick{ border:1.5px dashed var(--gold-soft); background:linear-gradient(135deg,var(--trick0),var(--trick1)); }
+.box.trick .box-head svg{ color:var(--gold-text); }
+.box.extra{ border-color:var(--ok); background:var(--extra); }
+.box.extra .box-head svg,.box.extra .box-head h4{ color:var(--ok); }
+.box.verify{ border-color:var(--info); background:var(--verify); }
+.box.secure{ border-color:var(--warn); background:var(--secure); }
+.box.note{ background:var(--panel); }
+.box .para{ padding:0; background:none; border:none; box-shadow:none !important; }
+.box .para:hover{ transform:none; }
+
+.slide-foot{
+  display:flex; flex-wrap:wrap; gap:.5rem 1rem; justify-content:space-between; align-items:center;
+  padding:.95rem 1.7rem 1.25rem; border-top:1px solid var(--panel-brd);
+  color:var(--gold-text); font-size:.9rem; font-weight:600;
+}
+.slide-foot .fr{ color:var(--en); font-weight:500; }
+
+/* ── चैनल पृष्ठ ── */
+.channel-name{
+  margin:.2rem 0; text-align:center; font-family:Georgia,serif; font-weight:800;
+  font-size:clamp(1.3rem,3.4vw,2rem); letter-spacing:.05em; color:var(--gold-text);
+}
+.big-title{
+  text-align:center; margin:.4rem 0 .2rem;
+  font-family:'Noto Serif Devanagari','Mangal',serif; font-size:clamp(1.5rem,4vw,2.3rem); color:var(--ink);
+}
+.lead{ text-align:center; }
+.cta-row{ display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:.8rem; margin:.9rem 0 .3rem; }
+.bell-badge{
+  width:52px; height:52px; border-radius:50%; display:grid; place-items:center; text-decoration:none;
+  font-size:1.5rem; background:var(--panel); border:1px solid var(--gold-soft);
+  transition:transform .2s,box-shadow .2s; animation:bob 3s ease-in-out infinite;
+}
+.bell-badge:hover{ transform:scale(1.1); box-shadow:0 0 20px var(--acc-glow); }
+.subscribe-btn{
+  display:inline-flex; align-items:center; gap:.6rem; text-decoration:none;
+  padding:.85rem 2.1rem; border-radius:999px; font-weight:800; font-size:1.12rem; letter-spacing:.06em;
+  color:#241705; background:linear-gradient(135deg,#f2c14e,#e8890c);
+  box-shadow:0 8px 26px rgba(232,137,12,.4),inset 0 1px 0 rgba(255,255,255,.5);
+  transition:transform .2s,box-shadow .2s;
+}
+.subscribe-btn:hover{ transform:scale(1.045); box-shadow:0 12px 34px rgba(232,137,12,.55),0 0 24px var(--acc-glow); }
+.daily{ text-align:center; color:var(--gold-text); font-weight:700; margin:.4rem 0 0; }
+.daily-en{ text-align:center; color:var(--en); font-style:italic; font-family:Georgia,serif; font-size:.9rem; margin:.1rem 0 .6rem; }
+.features{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; }
+.feature{
+  padding:1.15rem 1rem; text-align:center; border-radius:12px; min-width:0;
+  background:var(--panel); border:1px solid var(--panel-brd);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature:hover{ transform:translateY(-4px) scale(1.015); border-color:var(--gold); box-shadow:0 12px 28px rgba(0,0,0,.28),0 0 22px var(--acc-glow); }
+.f-head{ font-weight:800; font-size:1.06rem; color:var(--gold-text); }
+.f-sub{ color:var(--en); font-size:.9rem; font-family:Georgia,serif; font-style:italic; }
+.quotes{ display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1rem; }
+.quote{
+  position:relative; padding:1.1rem 1.2rem .9rem 2.6rem; border-radius:12px; min-width:0;
+  background:linear-gradient(135deg,var(--trick0),transparent); border:1px solid var(--panel-brd);
+}
+.quote::before{ content:"❝"; position:absolute; left:.7rem; top:.35rem; font-size:2rem; color:var(--gold); line-height:1; }
+.quote .hi{ font-weight:700; }
+.backup-card,.social-card{
+  display:flex; align-items:center; gap:.85rem; padding:1rem 1.1rem; border-radius:12px; min-width:0;
+  background:var(--panel); border:1px solid var(--panel-brd); text-decoration:none; color:var(--ink);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.social-card:hover{ transform:translateY(-3px); border-color:var(--gold); box-shadow:0 10px 24px rgba(0,0,0,.26),0 0 18px var(--acc-glow); }
+.s-icon{ flex:none; width:38px; height:38px; }
+.s-name{ font-weight:800; color:var(--gold-text); }
+.s-act{ font-size:.86rem; color:var(--en); font-family:Georgia,serif; font-style:italic; }
+.social-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:1rem; }
+.ic-ig{ color:#c65ad0; } .ic-wa{ color:#2fbf71; } .ic-tg{ color:#3fa9e0; } .ic-gh{ color:#aab4d4; } .ic-yt{ color:#e8890c; }
+body[data-theme="marble"] .ic-gh{ color:#5a6480; }
+.backup-card .bk-title{ font-weight:800; color:var(--gold-text); }
+
+.end-orn{ display:block; width:min(360px,70%); height:34px; margin:1.4rem auto 2.2rem; color:var(--gold-soft); }
+
+/* ── सजीव कीफ़्रेम्स (सभी हल्के: transform/opacity/dash) ── */
+@keyframes spin{ to{transform:rotate(360deg)} }
+@keyframes bob{ 0%,100%{transform:translateY(0) rotate(0deg)} 50%{transform:translateY(-3px) rotate(-5deg)} }
+@keyframes sway{ 0%,100%{transform:rotate(-4deg)} 50%{transform:rotate(4deg)} }
+@keyframes floaty{ 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+@keyframes tw{ 0%,100%{opacity:.35} 50%{opacity:1} }
+@keyframes drift{ from{transform:translateX(-18px)} to{transform:translateX(24px)} }
+@keyframes rain{ 0%{transform:translateY(0);opacity:0} 18%{opacity:.75} 100%{transform:translateY(30px);opacity:0} }
+@keyframes shimmer{ 0%,100%{opacity:.25;transform:translateX(0)} 50%{opacity:.85;transform:translateX(15px)} }
+@keyframes flow{ to{stroke-dashoffset:-120} }
+@keyframes boat{ from{transform:translateX(-16px)} to{transform:translateX(26px)} }
+@keyframes ram{ 0%,100%{transform:translateX(0)} 55%{transform:translateX(13px)} }
+@keyframes trunk{ 0%,100%{transform:rotate(0deg)} 50%{transform:rotate(-8deg)} }
+@keyframes pulse{ 0%,100%{opacity:.35;transform:scale(.92)} 50%{opacity:.95;transform:scale(1.07)} }
+@keyframes ring{ 0%{transform:scale(.72);opacity:.7} 100%{transform:scale(1.5);opacity:0} }
+@keyframes flame{ 0%,100%{transform:scaleY(1)} 50%{transform:scaleY(1.2) translateY(-1px)} }
+@keyframes bellsw{ 0%,100%{transform:rotate(8deg)} 50%{transform:rotate(-8deg)} }
+@keyframes flag{ 0%,100%{transform:skewY(0deg)} 50%{transform:skewY(7deg)} }
+@keyframes gleam{ 0%{transform:translateX(-64px);opacity:0} 30%{opacity:.85} 100%{transform:translateX(64px);opacity:0} }
+@keyframes bird{ from{transform:translate(0,0)} to{transform:translate(56px,-10px)} }
+@keyframes caravan{ from{transform:translateX(0)} to{transform:translateX(36px)} }
+@keyframes paddle{ 0%,100%{transform:rotate(-10deg)} 50%{transform:rotate(12deg)} }
+
+.a-spin{ animation:spin 120s linear infinite; }
+.a-spin-f{ animation:spin 70s linear infinite; }
+.a-tw{ animation:tw 3.6s ease-in-out infinite; animation-delay:var(--d,0s); }
+.a-drift{ animation:drift 64s ease-in-out infinite alternate; animation-delay:var(--d,0s); }
+.a-rain{ animation:rain 1.7s linear infinite; animation-delay:var(--d,0s); }
+.a-shimmer{ animation:shimmer 6s ease-in-out infinite; animation-delay:var(--d,0s); }
+.a-flow{ stroke-dasharray:10 14; animation:flow 5s linear infinite; animation-delay:var(--d,0s); }
+.a-boat{ animation:boat 26s ease-in-out infinite alternate; }
+.a-ram{ animation:ram 3.4s ease-in-out infinite; }
+.a-trunk{ animation:trunk 3.4s ease-in-out infinite; transform-origin:6% 4%; }
+.a-pulse{ animation:pulse 2.6s ease-in-out infinite; animation-delay:var(--d,0s); }
+.a-ring{ animation:ring 2.6s ease-out infinite; animation-delay:var(--d,0s); opacity:.45; }
+.a-flame{ animation:flame 1.6s ease-in-out infinite; transform-origin:50% 100%; animation-delay:var(--d,0s); }
+.a-bell{ animation:bellsw 2.8s ease-in-out infinite; transform-origin:50% 0%; animation-delay:var(--d,0s); }
+.a-flag{ animation:flag 2.4s ease-in-out infinite; transform-origin:0% 50%; animation-delay:var(--d,0s); }
+.a-gleam{ animation:gleam 4.6s ease-in-out infinite; }
+.a-bird{ animation:bird 30s ease-in-out infinite alternate; animation-delay:var(--d,0s); }
+.a-caravan{ animation:caravan 24s ease-in-out infinite alternate; }
+.a-floaty{ animation:floaty 5.5s ease-in-out infinite; animation-delay:var(--d,0s); }
+.a-sway{ animation:sway 5s ease-in-out infinite; transform-origin:50% 100%; animation-delay:var(--d,0s); }
+.a-paddle{ animation:paddle 2.2s ease-in-out infinite; transform-origin:50% 0%; }
+
+/* ── गति-बंद / कम-गति ── */
+body.motion-off *,body.motion-off *::before,body.motion-off *::after{ animation:none !important; transition:none !important; }
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{ animation:none !important; transition:none !important; }
+  html{ scroll-behavior:auto; }
+}
+
+/* ── उत्तरदायी (Zoom-friendly, जल्दी stack) ── */
+@media (max-width:1024px){
+  .slide-head{ padding:1.3rem 1.25rem .6rem; }
+  .content{ padding:1rem 1.25rem 1.3rem; }
+  .figure{ padding:.4rem 1.25rem 0; }
+  .slide-foot{ padding:.9rem 1.25rem 1.15rem; }
+}
+@media (max-width:900px){
+  .slide-head{ flex-direction:column; align-items:flex-start; gap:.7rem; }
+  .page-stamp{ transform:none; }
+  .quotes,.features,.social-grid{ grid-template-columns:1fr; }
+  .toolbar{ gap:.4rem; }
+}
+@media (max-width:600px){
+  .slide{ width:min(100% - .8rem,1180px); margin:1.1rem auto; }
+  .slide-head{ padding:1.1rem 1rem .5rem; }
+  .content{ padding:.9rem 1rem 1.15rem; gap:.8rem; }
+  .figure{ padding:.3rem 1rem 0; }
+  .para{ padding:.85rem .85rem; gap:.7rem; }
+  .bullet{ width:31px; height:31px; }
+  .bullet svg{ width:18px; height:18px; }
+  .slide-foot{ flex-direction:column; align-items:flex-start; gap:.15rem; padding:.85rem 1rem 1.05rem; }
+  .medal{ width:54px; height:54px; font-size:1.3rem; }
+  .tbtn{ padding:.38rem .6rem; font-size:.82rem; }
+  .corner{ width:32px; height:32px; }
+  .subscribe-btn{ padding:.75rem 1.5rem; font-size:1rem; }
+  p.hi{ font-size:1rem; }
+}
+
+/* ── Print / PDF — सब कुछ दृश्य, रंग सटीक, कोई खाली पृष्ठ नहीं ── */
+@media print{
+  *{
+    animation:none !important; transition:none !important;
+    -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important;
+  }
+  .toolbar,.bg-aurora,.bg-jali,.nav{ display:none !important; }
+  html{ font-size:13.5px; scroll-behavior:auto; }
+  body{ background:linear-gradient(160deg,var(--bg0),var(--bg1) 48%,var(--bg2)) !important; }
+  .slide{ width:100%; margin:0 0 6mm; break-before:page; }
+  main .slide:first-child{ break-before:auto; }
+  .folio{ box-shadow:none; border-radius:10px; }
+  .para,.box,.figure,.feature,.quote,.social-card,.backup-card,.slide-head,.slide-foot{ break-inside:avoid; }
+  .para:hover,.box:hover,.feature:hover{ transform:none; box-shadow:none; }
+  .scene-wrap{ box-shadow:none; }
+  a{ text-decoration:none; color:inherit; }
+  .subscribe-btn{ box-shadow:none; }
+  @page{ size:A4; margin:9mm; }
+}
+</style>
+</head>
+<body data-theme="neelam">
+
+<!-- ═══ साझा SVG प्रतीक-भंडार (हल्का sprite) ═══ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-mandala" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6">
+      <circle cx="24" cy="24" r="21"/><circle cx="24" cy="24" r="14" stroke-dasharray="3 4"/>
+      <g><ellipse cx="24" cy="7" rx="3.4" ry="6"/><ellipse cx="24" cy="41" rx="3.4" ry="6"/>
+      <ellipse cx="7" cy="24" rx="6" ry="3.4"/><ellipse cx="41" cy="24" rx="6" ry="3.4"/>
+      <ellipse cx="12" cy="12" rx="3.2" ry="5.4" transform="rotate(-45 12 12)"/>
+      <ellipse cx="36" cy="12" rx="3.2" ry="5.4" transform="rotate(45 36 12)"/>
+      <ellipse cx="12" cy="36" rx="3.2" ry="5.4" transform="rotate(45 12 36)"/>
+      <ellipse cx="36" cy="36" rx="3.2" ry="5.4" transform="rotate(-45 36 36)"/></g>
+      <circle cx="24" cy="24" r="4" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-paisley" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M4,36 C4,16 14,4 34,4 C34,20 24,26 14,26 C10,26 8,30 8,36 Z"/>
+      <path d="M14,20 C16,14 22,10 28,10"/><circle cx="12" cy="32" r="1.6" fill="currentColor" stroke="none"/>
+      <circle cx="18" cy="30" r="1.2" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M4,18 L4,8.5 L9,12.5 L12,5.5 L15,12.5 L20,8.5 L20,18 Z"/>
+      <line x1="4" y1="20.5" x2="20" y2="20.5"/>
+      <circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/>
+      <circle cx="7.5" cy="16" r="1" fill="currentColor" stroke="none"/><circle cx="16.5" cy="16" r="1" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-palace" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M6,11 Q12,3.5 18,11"/><line x1="12" y1="5" x2="12" y2="2.5"/>
+      <line x1="7" y1="11" x2="7" y2="19"/><line x1="17" y1="11" x2="17" y2="19"/>
+      <path d="M10.5,19 v-4 q1.5,-2.5 3,0 v4"/><line x1="4.5" y1="19.5" x2="19.5" y2="19.5"/>
+      <line x1="6" y1="11" x2="18" y2="11"/>
+    </symbol>
+    <symbol id="i-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <line x1="12" y1="21" x2="12" y2="11"/><circle cx="12" cy="9" r="2" fill="currentColor" stroke="none"/>
+      <path d="M8,6 Q12,2.5 16,6"/><path d="M5.5,8.5 Q12,1.5 18.5,8.5"/>
+      <line x1="9" y1="21" x2="15" y2="21"/>
+    </symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M7,15 Q3,15 3,11 Q3,7 7,7 Q8,3 12,3 Q16,3 17,7 Q21,7 21,11 Q21,15 17,15 Z"/>
+      <line x1="8" y1="18" x2="7" y2="21"/><line x1="12" y1="18" x2="11" y2="21"/><line x1="16" y1="18" x2="15" y2="21"/>
+    </symbol>
+    <symbol id="i-lotus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+      <path d="M12,4 C9.4,8 9.4,12 12,15.5 C14.6,12 14.6,8 12,4 Z"/>
+      <path d="M5,8.5 C5.5,12.5 8,15 12,15.5 C10.5,12 8,9.5 5,8.5 Z"/>
+      <path d="M19,8.5 C18.5,12.5 16,15 12,15.5 C13.5,12 16,9.5 19,8.5 Z"/>
+      <path d="M4,17 Q12,21.5 20,17"/>
+    </symbol>
+    <symbol id="i-sword" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M5,19 C9,15 14.5,9.5 19,4.5 Q21,3 20,5.5 C16,10 10.5,15.5 7,19.5 Z"/>
+      <line x1="4.5" y1="16.5" x2="9.5" y2="21.5"/><line x1="5.5" y1="19.5" x2="3" y2="22"/>
+      <path d="M19,19 C16.5,16.5 13.5,13.5 11,11" opacity=".65"/>
+      <line x1="14.5" y1="21.5" x2="19.5" y2="16.5" opacity=".65"/>
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M12,3 L20,6 V12 C20,17 16,20 12,21.5 C8,20 4,17 4,12 V6 Z"/>
+      <circle cx="9" cy="10" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.1" fill="currentColor" stroke="none"/>
+      <circle cx="9" cy="15" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.1" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-elephant" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+      <path d="M5,9 Q5,4 11,4 Q18,4 18,10 L18,13 Q18,15 16,15 L15,15 L15,20 Q15,22 13.2,22 Q11.5,22 11.5,20 L11.5,15 L8,15 Q5,15 5,12 Z"/>
+      <path d="M16,15 Q17.5,18.5 15.5,21"/><path d="M8,7 Q6,10 8,13"/>
+      <circle cx="12.5" cy="8" r="1" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <line x1="6" y1="21.5" x2="6" y2="3"/><path d="M6,4 L19,7.2 L6,10.4 Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-camel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+      <path d="M4,14 Q5,10 8,11 Q9,8 11,10 Q13,8 14,11 Q17,11 17,14"/>
+      <line x1="4" y1="14" x2="4" y2="19"/><line x1="8" y1="14" x2="8" y2="19"/>
+      <line x1="13" y1="14" x2="13" y2="19"/><line x1="17" y1="14" x2="17" y2="19"/>
+      <path d="M17,13 Q19,12 19,8 Q19,6 21,6"/><circle cx="21" cy="6" r="1" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-boat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+      <path d="M3,15 Q12,20 21,15 L18,12 H6 Z"/><line x1="12" y1="12" x2="12" y2="4"/>
+      <path d="M12,4 Q18,7 12,11 Z" fill="currentColor"/><path d="M3,21 q3,1.8 6,0 t6,0 t6,0"/>
+    </symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M3,9.5 q3,-4 6,0 t6,0 t6,0"/><path d="M3,15.5 q3,-4 6,0 t6,0 t6,0"/>
+    </symbol>
+    <symbol id="i-temple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+      <path d="M7,20 L7,12 Q12,3.5 17,12 L17,20"/><line x1="5" y1="20.5" x2="19" y2="20.5"/>
+      <line x1="12" y1="5.5" x2="12" y2="2.5"/><path d="M12,2.5 l5,1.4 l-5,1.4" fill="currentColor"/>
+      <path d="M10,20 v-3.5 q2,-3 4,0 v3.5"/>
+    </symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+      <line x1="12" y1="3.5" x2="12" y2="19"/><line x1="4" y1="6" x2="20" y2="6"/>
+      <path d="M4,6 L2,11 M4,6 L6,11 M1,11 Q4,15 7,11"/><path d="M20,6 L18,11 M20,6 L22,11 M17,11 Q20,15 23,11"/>
+      <line x1="8" y1="19.5" x2="16" y2="19.5"/>
+    </symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M12,5 C9,3 5,3 3,4 V19 C5,18 9,18 12,20 C15,18 19,18 21,19 V4 C19,3 15,3 12,5 Z"/>
+      <line x1="12" y1="5" x2="12" y2="20"/><path d="M6,8 q3,-.8 4,0 M6,12 q3,-.8 4,0 M14,8 q3,-.8 4,0 M14,12 q3,-.8 4,0"/>
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M12,3.5 C7.5,3.5 6.5,8 6.5,12 L4.5,16 H19.5 L17.5,12 C17.5,8 16.5,3.5 12,3.5 Z"/>
+      <circle cx="12" cy="19" r="1.8" fill="currentColor" stroke="none"/><circle cx="12" cy="2.5" r="1" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-diya" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+      <path d="M4,14 Q12,20.5 20,14 L17,11 H7 Z"/><path d="M12,10 C10,7 11,4 12,2 C13,4 14,7 12,10 Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <circle cx="12" cy="12" r="9"/><path d="M10,8 L16.5,12 L10,16 Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+      <circle cx="10" cy="10" r="6"/><line x1="14.6" y1="14.6" x2="21" y2="21"/>
+    </symbol>
+    <symbol id="i-check-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12,3 L20,6 V12 C20,17 16,20 12,21.5 C8,20 4,17 4,12 V6 Z"/><path d="M8,12 l3,3 l5,-6"/>
+    </symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <circle cx="12" cy="12" r="9"/><line x1="12" y1="11" x2="12" y2="16.5"/><circle cx="12" cy="7.5" r="1.2" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+      <rect x="2.5" y="6" width="19" height="12.5" rx="3.5"/><path d="M10,9.3 L15.5,12.2 L10,15.1 Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1.3" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M12,3 a9,9 0 1 0 4.4,16.8 L21,21 l-1.2,-4.2 A9,9 0 0 0 12,3 Z"/>
+      <path d="M9,8.5 q-1,3 2.5,6 q3,2.5 4.5,1 l-1.5,-2 l-1.7,.6 q-1.6,-1 -2.3,-2.6 l.8,-1.5 Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M21,4 L3,11 l6,2.2 2,6 3,-4 5,4.3 Z"/><line x1="9" y1="13.2" x2="18" y2="6.5"/>
+    </symbol>
+    <symbol id="i-github" viewBox="0 0 16 16">
+      <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+    </symbol>
+    <symbol id="i-flourish" viewBox="0 0 420 22" fill="none" stroke="currentColor" stroke-width="1.5">
+      <line x1="0" y1="11" x2="165" y2="11"/><line x1="255" y1="11" x2="420" y2="11"/>
+      <path d="M175,11 l10,-7 l10,7 l-10,7 Z" fill="currentColor" stroke="none"/>
+      <path d="M225,11 l10,-7 l10,7 l-10,7 Z" fill="currentColor" stroke="none"/>
+      <circle cx="210" cy="11" r="5"/><circle cx="210" cy="11" r="1.8" fill="currentColor" stroke="none"/>
+      <circle cx="160" cy="11" r="2" fill="currentColor" stroke="none"/><circle cx="260" cy="11" r="2" fill="currentColor" stroke="none"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="bg-jali" aria-hidden="true"></div>
+<div class="bg-aurora a1" aria-hidden="true"></div>
+<div class="bg-aurora a2" aria-hidden="true"></div>
+
+<!-- ═══ मस्तक — स्क्रॉल के साथ स्वाभाविक रूप से ऊपर जाता है ═══ -->
+<header class="masthead">
+  <div class="brand-row">
+    <svg class="logo" aria-hidden="true"><use href="#i-mandala"/></svg>
+    <span class="brand">Osho Series</span>
+    <span class="presenter-top">प्रस्तुतकर्ता :- अभिषेक</span>
+  </div>
+  <h1 class="grand">पधारो म्हारे देस - राजस्थान की भव्य कला एवं संस्कृति</h1>
+  <svg class="flourish" aria-hidden="true"><use href="#i-flourish"/></svg>
+  <p class="deck-title">राजस्थान के प्रमुख दुर्ग – सज्जनगढ़, ऊँटाला एवं भैंसरोड़गढ़</p>
+  <p class="deck-sub">Osho Series • राजस्थान कला एवं संस्कृति • मेवाड़ अंचल</p>
+  <nav class="nav" aria-label="विषय सूची">
+    <a href="#sajjangarh">सज्जनगढ़</a>
+    <a href="#channel">चैनल</a>
+    <a href="#untala">ऊँटाला</a>
+    <a href="#bhainsrorgarh">भैंसरोड़गढ़</a>
+  </nav>
+</header>
+
+<!-- ═══ डिज़ाइन नियंत्रण — स्थायी दृश्य, सब live ═══ -->
+<div class="toolbar" role="region" aria-label="डिज़ाइन नियंत्रण">
+  <span class="tlabel">थीम:</span>
+  <button class="tbtn" data-set-theme="neelam" aria-pressed="true"><span class="dot dot-neelam"></span>नीलम</button>
+  <button class="tbtn" data-set-theme="markat" aria-pressed="false"><span class="dot dot-markat"></span>मरकत</button>
+  <button class="tbtn" data-set-theme="swarn" aria-pressed="false"><span class="dot dot-swarn"></span>स्वर्ण</button>
+  <button class="tbtn" data-set-theme="marble" aria-pressed="false"><span class="dot dot-marble"></span>संगमरमर</button>
+  <span class="tsep" aria-hidden="true"></span>
+  <button class="tbtn" id="autoBtn" aria-pressed="true">स्वतः थीम: <span>चालू</span></button>
+  <button class="tbtn" id="motionBtn" aria-pressed="true">एनीमेशन: <span>चालू</span></button>
+  <span class="tsep" aria-hidden="true"></span>
+  <button class="tbtn" id="fsMinus" aria-label="अक्षर छोटे करें">A−</button>
+  <span class="fs-label" id="fsLabel">100%</span>
+  <button class="tbtn" id="fsPlus" aria-label="अक्षर बड़े करें">A+</button>
+  <span class="tsep" aria-hidden="true"></span>
+  <button class="tbtn" id="resetBtn">रीसेट</button>
+  <button class="tbtn" id="printBtn"><svg aria-hidden="true"><use href="#i-book"/></svg>PDF / प्रिंट</button>
+</div>
+
+<main>
+
+<!-- ═══════════════ पृष्ठ 1 • सज्जनगढ़ ═══════════════ -->
+<section class="slide s1" id="sajjangarh">
+  <div class="folio">
+    <svg class="corner c-tl" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-tr" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-bl" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-br" aria-hidden="true"><use href="#i-paisley"/></svg>
+
+    <div class="slide-head">
+      <div class="medal" aria-hidden="true">1</div>
+      <div class="titles">
+        <div class="presenter-line">Osho Series • प्रस्तुतकर्ता :- अभिषेक</div>
+        <h2 class="hi-title"><svg class="ticon" aria-hidden="true"><use href="#i-crown"/></svg>1. सज्जनगढ़ दुर्ग – उदयपुर (उदयपुर संभाग)</h2>
+        <span class="u" aria-hidden="true"></span>
+        <div class="en-title" lang="en">Sajjangarh Fort – Udaipur District (Udaipur Division)</div>
+      </div>
+      <div class="page-stamp">पृष्ठ संख्या : 421</div>
+    </div>
+
+    <figure class="figure">
+      <div class="scene-wrap live">
+        <!-- मानसून दृश्य: बांसदरा पहाड़ी, फतेहसागर झील, श्वेत संगमरमर छतरी-महल, मोर, वर्षा -->
+        <svg class="scene" viewBox="0 0 1000 560" role="img" aria-label="बांसदरा पहाड़ी पर मानसून महल, फतेहसागर झील, वर्षा ऋतु, मोर ও চাঁदनी का सजीव दृश्य">
+          <defs>
+            <linearGradient id="s1sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0a0f2e"/><stop offset=".55" stop-color="#14324a"/><stop offset="1" stop-color="#1d5a60"/>
+            </linearGradient>
+            <linearGradient id="s1lake" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#12475c"/><stop offset="1" stop-color="#081f30"/>
+            </linearGradient>
+            <linearGradient id="s1marble" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fdf7e6"/><stop offset="1" stop-color="#dcc9a2"/>
+            </linearGradient>
+            <linearGradient id="s1hillA" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2c5a70"/><stop offset="1" stop-color="#1d3c50"/>
+            </linearGradient>
+            <linearGradient id="s1hillB" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1a3450"/><stop offset="1" stop-color="#12233c"/>
+            </linearGradient>
+            <linearGradient id="s1cloud" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#33477a"/><stop offset="1" stop-color="#1e2c52"/>
+            </linearGradient>
+            <radialGradient id="s1glow"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".85"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient>
+            <radialGradient id="s1pglow"><stop offset="0" stop-color="#f2c14e" stop-opacity=".55"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="1000" height="560" fill="url(#s1sky)"/>
+          <g fill="#ffe9b0">
+            <circle class="a-tw" cx="90" cy="60" r="2"/><circle class="a-tw" style="--d:.5s" cx="160" cy="130" r="1.6"/>
+            <circle class="a-tw" style="--d:1s" cx="240" cy="40" r="2"/><circle class="a-tw" style="--d:1.5s" cx="420" cy="90" r="1.5"/>
+            <circle class="a-tw" style="--d:.8s" cx="520" cy="40" r="2"/><circle class="a-tw" style="--d:2s" cx="610" cy="150" r="1.6"/>
+            <circle class="a-tw" style="--d:.3s" cx="880" cy="60" r="2"/><circle class="a-tw" style="--d:1.2s" cx="940" cy="150" r="1.7"/>
+            <circle class="a-tw" style="--d:1.8s" cx="700" cy="40" r="1.5"/><circle class="a-tw" style="--d:.6s" cx="330" cy="170" r="1.4"/>
+            <circle class="a-tw" style="--d:2.4s" cx="60" cy="200" r="1.5"/><circle class="a-tw" style="--d:1.4s" cx="970" cy="40" r="1.6"/>
+          </g>
+          <g transform="translate(760,120)">
+            <g class="a-spin" opacity=".38" stroke="#e8b64c" fill="none" stroke-width="1.4">
+              <circle r="88" stroke-dasharray="4 8"/><circle r="70" opacity=".7"/>
+              <ellipse cy="-70" rx="5" ry="14"/><ellipse cy="-70" rx="5" ry="14" transform="rotate(45)"/>
+              <ellipse cy="-70" rx="5" ry="14" transform="rotate(90)"/><ellipse cy="-70" rx="5" ry="14" transform="rotate(135)"/>
+              <ellipse cy="-70" rx="5" ry="14" transform="rotate(180)"/><ellipse cy="-70" rx="5" ry="14" transform="rotate(225)"/>
+              <ellipse cy="-70" rx="5" ry="14" transform="rotate(270)"/><ellipse cy="-70" rx="5" ry="14" transform="rotate(315)"/>
+            </g>
+            <circle r="70" fill="url(#s1glow)"/><circle r="30" fill="#ffedb8"/>
+            <circle cx="-9" cy="-6" r="5" fill="#e8cf96" opacity=".5"/><circle cx="8" cy="9" r="3.5" fill="#e8cf96" opacity=".4"/>
+          </g>
+          <g transform="translate(150,80)"><g class="a-drift" fill="url(#s1cloud)" opacity=".92">
+            <ellipse rx="70" ry="22"/><ellipse cx="55" cy="-12" rx="55" ry="20"/><ellipse cx="-55" cy="-6" rx="50" ry="18"/><ellipse cx="20" cy="10" rx="80" ry="18"/>
+          </g></g>
+          <g transform="translate(560,60)"><g class="a-drift" style="--d:-30s" fill="url(#s1cloud)" opacity=".7">
+            <ellipse rx="55" ry="17"/><ellipse cx="42" cy="-9" rx="42" ry="15"/><ellipse cx="-42" cy="-5" rx="38" ry="14"/>
+          </g></g>
+          <g transform="translate(320,150)"><g class="a-drift" style="--d:-14s">
+            <g fill="#22335e"><ellipse rx="85" ry="24"/><ellipse cx="60" cy="-14" rx="60" ry="20"/><ellipse cx="-60" cy="-8" rx="55" ry="18"/></g>
+            <g stroke="#9fd4e8" stroke-width="2" stroke-linecap="round">
+              <line class="a-rain" x1="-60" y1="26" x2="-63" y2="40"/><line class="a-rain" style="--d:.3s" x1="-36" y1="28" x2="-39" y2="42"/>
+              <line class="a-rain" style="--d:.6s" x1="-12" y1="26" x2="-15" y2="40"/><line class="a-rain" style="--d:.9s" x1="12" y1="28" x2="9" y2="42"/>
+              <line class="a-rain" style="--d:1.2s" x1="36" y1="26" x2="33" y2="40"/><line class="a-rain" style="--d:.45s" x1="60" y1="28" x2="57" y2="42"/>
+            </g>
+          </g></g>
+          <path d="M0,320 C150,270 260,300 400,285 C520,272 600,300 720,282 C840,266 930,290 1000,278 L1000,560 L0,560 Z" fill="url(#s1hillA)" opacity=".9"/>
+          <path d="M0,360 C120,330 220,345 330,330 C420,318 470,240 520,218 C570,240 640,320 760,338 C860,350 940,340 1000,352 L1000,560 L0,560 Z" fill="url(#s1hillB)"/>
+          <g transform="translate(520,218)">
+            <ellipse cy="-30" rx="98" ry="62" fill="url(#s1pglow)"/>
+            <rect x="-78" y="-6" width="156" height="10" rx="2" fill="url(#s1marble)"/>
+            <rect x="-58" y="-46" width="116" height="40" rx="3" fill="url(#s1marble)"/>
+            <g fill="#16324a">
+              <path d="M-51,-8 v-20 q7,-11 14,0 v20 Z"/><path d="M-29,-8 v-20 q7,-11 14,0 v20 Z"/>
+              <path d="M-7,-8 v-20 q7,-11 14,0 v20 Z"/><path d="M15,-8 v-20 q7,-11 14,0 v20 Z"/><path d="M37,-8 v-20 q7,-11 14,0 v20 Z"/>
+            </g>
+            <rect x="-62" y="-50" width="124" height="6" fill="#e8d9b8"/>
+            <path d="M-24,-50 C-30,-78 -8,-92 0,-96 C8,-92 30,-78 24,-50 Z" fill="url(#s1marble)" stroke="#caa85c" stroke-width=".8"/>
+            <line x1="0" y1="-96" x2="0" y2="-108" stroke="#e8b64c" stroke-width="2"/>
+            <path class="a-flag" d="M0,-108 l17,4.5 l-17,4.5 Z" fill="#e8890c"/>
+            <line x1="-58" y1="-46" x2="58" y2="-46" stroke="#e8b64c" stroke-width="1" opacity=".6"/>
+            <g transform="translate(-66,0)">
+              <rect x="-10" y="-26" width="3" height="20" fill="#e8d9b8"/><rect x="7" y="-26" width="3" height="20" fill="#e8d9b8"/>
+              <path d="M-13,-26 Q0,-42 13,-26 Z" fill="url(#s1marble)"/><circle cy="-38" r="1.6" fill="#e8b64c"/>
+              <rect x="-13" y="-6" width="26" height="4" fill="#dcc9a2"/>
+            </g>
+            <g transform="translate(66,0)">
+              <rect x="-10" y="-26" width="3" height="20" fill="#e8d9b8"/><rect x="7" y="-26" width="3" height="20" fill="#e8d9b8"/>
+              <path d="M-13,-26 Q0,-42 13,-26 Z" fill="url(#s1marble)"/><circle cy="-38" r="1.6" fill="#e8b64c"/>
+              <rect x="-13" y="-6" width="26" height="4" fill="#dcc9a2"/>
+            </g>
+          </g>
+          <rect y="404" width="1000" height="156" fill="url(#s1lake)"/>
+          <g transform="translate(520,412)" opacity=".13" fill="#fdf7e6">
+            <rect x="-58" y="0" width="116" height="30"/><path d="M-24,0 C-30,20 30,20 24,0 Z"/><rect x="-78" y="30" width="156" height="6"/>
+          </g>
+          <path class="a-shimmer" d="M40,440 q30,6 60,0 t60,0 t60,0" stroke="#f2c14e" stroke-width="2" fill="none" opacity=".5"/>
+          <path class="a-shimmer" style="--d:1.6s" d="M600,480 q30,6 60,0 t60,0 t60,0" stroke="#7fd4e0" stroke-width="2" fill="none" opacity=".5"/>
+          <path class="a-shimmer" style="--d:3s" d="M200,520 q30,6 60,0 t60,0" stroke="#f2c14e" stroke-width="1.6" fill="none" opacity=".4"/>
+          <g transform="translate(250,470)"><g class="a-boat">
+            <path d="M-26,0 Q0,12 26,0 L18,-4 L-18,-4 Z" fill="#3a2a12"/>
+            <line x1="0" y1="-4" x2="0" y2="-22" stroke="#8a5a24" stroke-width="2"/>
+            <path d="M0,-22 Q14,-14 0,-6 Z" fill="#e8d9b8" opacity=".9"/>
+            <circle cx="10" cy="-8" r="3" fill="#241705"/>
+          </g></g>
+          <path d="M0,404 C90,412 170,428 240,452 C150,470 60,470 0,462 Z" fill="#0f1c38"/>
+          <path d="M1000,404 C910,412 830,428 760,452 C850,470 940,470 1000,462 Z" fill="#0f1c38"/>
+          <g transform="translate(120,452)">
+            <g class="a-sway" style="--d:.8s">
+              <g transform="rotate(-60)"><ellipse cy="-32" rx="7" ry="30" fill="#1f7a5d" opacity=".9"/><circle cy="-56" r="3.5" fill="#f2c14e"/><circle cy="-56" r="1.5" fill="#123a3f"/></g>
+              <g transform="rotate(-40)"><ellipse cy="-32" rx="7" ry="30" fill="#238a68" opacity=".9"/><circle cy="-56" r="3.5" fill="#f2c14e"/><circle cy="-56" r="1.5" fill="#123a3f"/></g>
+              <g transform="rotate(-20)"><ellipse cy="-32" rx="7" ry="30" fill="#1f7a5d" opacity=".9"/><circle cy="-56" r="3.5" fill="#f2c14e"/><circle cy="-56" r="1.5" fill="#123a3f"/></g>
+              <g><ellipse cy="-32" rx="7" ry="30" fill="#238a68" opacity=".9"/><circle cy="-56" r="3.5" fill="#f2c14e"/><circle cy="-56" r="1.5" fill="#123a3f"/></g>
+              <g transform="rotate(20)"><ellipse cy="-32" rx="7" ry="30" fill="#1f7a5d" opacity=".9"/><circle cy="-56" r="3.5" fill="#f2c14e"/><circle cy="-56" r="1.5" fill="#123a3f"/></g>
+              <g transform="rotate(40)"><ellipse cy="-32" rx="7" ry="30" fill="#238a68" opacity=".9"/><circle cy="-56" r="3.5" fill="#f2c14e"/><circle cy="-56" r="1.5" fill="#123a3f"/></g>
+              <g transform="rotate(60)"><ellipse cy="-32" rx="7" ry="30" fill="#1f7a5d" opacity=".9"/><circle cy="-56" r="3.5" fill="#f2c14e"/><circle cy="-56" r="1.5" fill="#123a3f"/></g>
+            </g>
+            <path d="M0,6 C-10,-2 -8,-18 2,-22 C10,-25 14,-16 10,-8 C16,-4 14,6 4,8 Z" fill="#1b6a8a"/>
+            <circle cx="6" cy="-24" r="5" fill="#1b6a8a"/><path d="M10,-25 l6,2 l-6,2 Z" fill="#f2c14e"/>
+            <g stroke="#f2c14e" stroke-width="1"><line x1="4" y1="-29" x2="2" y2="-34"/><line x1="6" y1="-29" x2="6" y2="-35"/><line x1="8" y1="-29" x2="10" y2="-34"/></g>
+            <circle cx="2" cy="-35" r="1.2" fill="#f2c14e"/><circle cx="6" cy="-36" r="1.2" fill="#f2c14e"/><circle cx="10" cy="-35" r="1.2" fill="#f2c14e"/>
+            <line x1="-2" y1="8" x2="-2" y2="14" stroke="#8a6a14" stroke-width="1.6"/><line x1="4" y1="8" x2="4" y2="14" stroke="#8a6a14" stroke-width="1.6"/>
+          </g>
+          <g transform="translate(880,500)">
+            <path d="M-34,8 Q-10,16 8,8 Q-10,2 -34,8 Z" fill="#1f7a4d"/>
+            <g class="a-sway" style="--d:2s">
+              <path d="M0,4 C-8,-4 -8,-14 0,-20 C8,-14 8,-4 0,4 Z" fill="#f6d98a" stroke="#caa85c" stroke-width=".8"/>
+              <path d="M-12,4 C-16,-4 -12,-12 -4,-14 C-6,-6 -8,0 -12,4 Z" fill="#e8c56a"/>
+              <path d="M12,4 C16,-4 12,-12 4,-14 C6,-6 8,0 12,4 Z" fill="#e8c56a"/>
+            </g>
+            <g stroke="#1f7a4d" stroke-width="2.4" stroke-linecap="round">
+              <line class="a-sway" x1="26" y1="10" x2="30" y2="-16"/><line class="a-sway" style="--d:.7s" x1="36" y1="10" x2="42" y2="-10"/>
+            </g>
+          </g>
+          <circle class="a-floaty" cx="620" cy="430" r="2.5" fill="#ffe9b0"/>
+          <circle class="a-floaty" style="--d:1.4s" cx="700" cy="470" r="2" fill="#ffe9b0"/>
+          <circle class="a-floaty" style="--d:2.6s" cx="180" cy="500" r="2.2" fill="#ffe9b0"/>
+          <circle class="a-floaty" style="--d:.9s" cx="820" cy="440" r="2" fill="#ffe9b0"/>
+          <rect x="8" y="8" width="984" height="544" rx="10" fill="none" stroke="#e8b64c" stroke-width="1.2" opacity=".28"/>
+        </svg>
+      </div>
+      <figcaption>
+        <div class="cap-hi"><svg aria-hidden="true"><use href="#i-cloud"/></svg>चित्र: बांसदरा पहाड़ी व फतेहसागर झील के समीप सज्जनगढ़ (मानसून पैलेस)</div>
+        <div class="cap-en" lang="en">Illustration: Sajjangarh (Monsoon Palace) on Bansdara Hill near Fateh Sagar Lake</div>
+      </figcaption>
+    </figure>
+
+    <div class="content">
+      <div class="para">
+        <span class="bullet" aria-hidden="true"><svg><use href="#i-palace"/></svg></span>
+        <div class="para-text">
+          <p class="hi">उदयपुर जिले (उदयपुर संभाग) में प्रसिद्ध <b class="k">फतेहसागर झील</b> के पास स्थित ऊँची <b class="k">बांसदरा (बंसधारा) पहाड़ी</b> पर यह भव्य [विशाल व सुंदर] दुर्ग बना हुआ है, जिसका निर्माण <b class="k">महाराणा सज्जनसिंह</b> ने करवाया था।</p>
+          <p class="en" lang="en">This grand fort was built by Maharana Sajjan Singh atop the Bansdara (Bansdhara) hill near Fateh Sagar Lake in Udaipur district (Udaipur division).</p>
+        </div>
+      </div>
+      <div class="para">
+        <span class="bullet" style="--bd:.4s" aria-hidden="true"><svg><use href="#i-signal"/></svg></span>
+        <div class="para-text">
+          <p class="hi">आजकल यह किला देश-विदेश के पर्यटकों [सैलानियों/यात्रियों] के आकर्षण का बड़ा केंद्र है तथा इसके सबसे ऊपरी हिस्से में <b class="k">पुलिस का वायरलेस [बेतार संचार] केंद्र</b> संचालित किया जाता है।</p>
+          <p class="en" lang="en">Today, this fort is a prime attraction for tourists, and a police wireless communication station operates in its uppermost section.</p>
+        </div>
+      </div>
+      <div class="para">
+        <span class="bullet" style="--bd:.8s" aria-hidden="true"><svg><use href="#i-crown"/></svg></span>
+        <div class="para-text">
+          <p class="hi">अपनी अनूठी [अनोखी] आभा और ऊँचाई के कारण इसे <b class="k">'मेवाड़ का मुकुटमणि'</b> [ताज में जड़ा सर्वश्रेष्ठ रत्न] भी कहा जाता है, और वर्षा के बादलों को निहारने हेतु प्रसिद्ध होने से यह <b class="k">'मानसून पैलेस'</b> नाम से भी जाना जाता है।</p>
+          <p class="en" lang="en">Owing to its grandeur and elevation, it is also called 'Mewar ka Mukutmani' (Crown Jewel of Mewar) and is famously known as the 'Monsoon Palace'.</p>
+        </div>
+      </div>
+
+      <aside class="box trick">
+        <div class="box-head"><svg aria-hidden="true"><use href="#i-diya"/></svg><h4>याद करने की ट्रिक (Memory Trick)</h4></div>
+        <p class="hi">"सज्जन मानसून में बांस की फतेह करके मुकुट पहनते हैं!" → (सज्जनसिंह = निर्माता | मानसून पैलेस = उपनाम | बांसदरा पहाड़ी | फतेहसागर झील | मेवाड़ का मुकुटमणि)</p>
+        <p class="en" lang="en">Memory Trick: Connect "Sajjan" (Builder) + "Monsoon" (Palace) + "Bans" (Bansdara Hill) + "Fateh" (Fateh Sagar Lake) + "Mukut" (Mukutmani of Mewar).</p>
+      </aside>
+
+      <aside class="box extra">
+        <div class="box-head"><svg aria-hidden="true"><use href="#i-book"/></svg><h4>अतिरिक्त परीक्षा-उपयोगी ज्ञान (Extra Knowledge)</h4></div>
+        <p class="hi">सन् <b class="k">1884</b> में प्रारंभ यह महल अरावली की पहाड़ी पर लगभग <b class="k">944 मीटर (3,100 फीट)</b> ऊँचाई पर सफेद संगमरमर से बना है; महाराणा सज्जनसिंह इसे एक <b class="k">खगोलीय वेधशाला</b> [तारों व मौसम की गणना का केंद्र] बनाना चाहते थे, किंतु उनके निधन के बाद <b class="k">महाराणा फतेहसिंह</b> ने इसे पूरा करवाया—इसके नीचे सज्जनगढ़ बायोलॉजिकल पार्क भी स्थित है।</p>
+        <p class="en" lang="en">Started in 1884 at ~944 m (3,100 ft) in white marble, Maharana Sajjan Singh originally envisioned it as an astronomical observatory; after his demise, Maharana Fateh Singh completed it, and Sajjangarh Biological Park lies at its foothills.</p>
+      </aside>
+    </div>
+
+    <div class="slide-foot">
+      <span>Osho Series • राजस्थान कला एवं संस्कृति</span>
+      <span class="fr">विषय क्रमांक 1 / 3 • वल्लभनगर व उदयपुर अंचल</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ चैनल पृष्ठ • विशेष शैक्षणिक आमंत्रण ═══════════════ -->
+<section class="slide channel" id="channel">
+  <div class="folio">
+    <svg class="corner c-tl" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-tr" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-bl" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-br" aria-hidden="true"><use href="#i-paisley"/></svg>
+
+    <div class="slide-head">
+      <div class="medal" aria-hidden="true"><svg style="color:#241705"><use href="#i-bell"/></svg></div>
+      <div class="titles">
+        <div class="presenter-line">Osho Series • विशेष शैक्षणिक आमंत्रण • प्रस्तुतकर्ता :- अभिषेक</div>
+        <h2 class="hi-title"><svg class="ticon" aria-hidden="true"><use href="#i-play"/></svg>पढ़ाई का नया अंदाज़</h2>
+        <span class="u" aria-hidden="true"></span>
+        <div class="en-title" lang="en">Reading with Abhishek • Official Digital Learning Platform</div>
+      </div>
+    </div>
+
+    <figure class="figure">
+      <div class="scene-wrap live">
+        <!-- विद्या-दीप दृश्य: खुली पोथी, दीपक, घंटी, प्ले-बटन, तोरण, मंडल -->
+        <svg class="scene" viewBox="0 0 1000 340" role="img" aria-label="खुली पुस्तक पर ज्ञान-दीपक, घंटी, वीडियो प्ले-बटन और तोरण का सजीव दृश्य">
+          <defs>
+            <radialGradient id="scglow"><stop offset="0" stop-color="#f2c14e" stop-opacity=".4"/><stop offset="1" stop-color="#f2c14e" stop-opacity="0"/></radialGradient>
+            <linearGradient id="scgold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2c14e"/><stop offset="1" stop-color="#e8890c"/></linearGradient>
+          </defs>
+          <rect width="1000" height="340" fill="#10173a"/>
+          <circle cx="500" cy="180" r="190" fill="url(#scglow)"/>
+          <g transform="translate(500,180)">
+            <g class="a-spin" opacity=".25" stroke="#e8b64c" fill="none" stroke-width="1.3">
+              <circle r="128" stroke-dasharray="5 9"/><circle r="100" opacity=".7"/>
+              <ellipse cy="-100" rx="6" ry="17"/><ellipse cy="-100" rx="6" ry="17" transform="rotate(30)"/>
+              <ellipse cy="-100" rx="6" ry="17" transform="rotate(60)"/><ellipse cy="-100" rx="6" ry="17" transform="rotate(90)"/>
+              <ellipse cy="-100" rx="6" ry="17" transform="rotate(120)"/><ellipse cy="-100" rx="6" ry="17" transform="rotate(150)"/>
+              <ellipse cy="-100" rx="6" ry="17" transform="rotate(180)"/><ellipse cy="-100" rx="6" ry="17" transform="rotate(210)"/>
+              <ellipse cy="-100" rx="6" ry="17" transform="rotate(240)"/><ellipse cy="-100" rx="6" ry="17" transform="rotate(270)"/>
+              <ellipse cy="-100" rx="6" ry="17" transform="rotate(300)"/><ellipse cy="-100" rx="6" ry="17" transform="rotate(330)"/>
+            </g>
+          </g>
+          <path d="M0,22 Q250,62 500,32 Q750,62 1000,22" stroke="#e8b64c" stroke-width="2" fill="none" opacity=".8"/>
+          <g>
+            <circle class="a-floaty" cx="100" cy="36" r="7" fill="#e8890c"/><circle class="a-floaty" style="--d:.5s" cx="200" cy="47" r="7" fill="#1f7a4d"/>
+            <circle class="a-floaty" style="--d:1s" cx="300" cy="52" r="7" fill="#f2c14e"/><circle class="a-floaty" style="--d:1.5s" cx="400" cy="44" r="7" fill="#e8890c"/>
+            <circle class="a-floaty" style="--d:2s" cx="500" cy="33" r="8" fill="#f2c14e"/><circle class="a-floaty" style="--d:2.5s" cx="600" cy="44" r="7" fill="#1f7a4d"/>
+            <circle class="a-floaty" style="--d:3s" cx="700" cy="52" r="7" fill="#e8890c"/><circle class="a-floaty" style="--d:3.5s" cx="800" cy="47" r="7" fill="#f2c14e"/>
+            <circle class="a-floaty" style="--d:4s" cx="900" cy="36" r="7" fill="#1f7a4d"/>
+          </g>
+          <g fill="#ffe9b0">
+            <circle class="a-tw" cx="140" cy="130" r="2"/><circle class="a-tw" style="--d:1s" cx="860" cy="120" r="2"/>
+            <circle class="a-tw" style="--d:2s" cx="240" cy="250" r="1.7"/><circle class="a-tw" style="--d:.6s" cx="780" cy="260" r="1.7"/>
+          </g>
+          <g transform="translate(500,225)">
+            <path d="M-70,42 L0,22 L70,42 L60,54 L0,36 L-60,54 Z" fill="#8a5a24"/>
+            <path d="M-64,28 C-30,12 -6,14 0,22 L0,36 C-8,28 -34,26 -60,40 Z" fill="#fdf7e6"/>
+            <path d="M64,28 C30,12 6,14 0,22 L0,36 C8,28 34,26 60,40 Z" fill="#f3e6c8"/>
+            <g stroke="#b98a2e" stroke-width="1.2" opacity=".55">
+              <path d="M-52,28 q22,-8 42,-4"/><path d="M-52,33 q22,-8 42,-4"/><path d="M10,24 q22,-4 42,4"/><path d="M10,29 q22,-4 42,4"/>
+            </g>
+            <line x1="0" y1="22" x2="0" y2="36" stroke="#caa85c" stroke-width="1.5"/>
+          </g>
+          <g transform="translate(500,150)">
+            <circle r="26" fill="url(#scglow)"/>
+            <path d="M-16,10 Q0,22 16,10 L12,4 L-12,4 Z" fill="#caa85c"/>
+            <path class="a-flame" d="M0,4 C-6,-6 -2,-16 0,-21 C2,-16 6,-6 0,4 Z" fill="#ffcf6e"/>
+            <circle class="a-floaty" cx="-8" cy="-34" r="2" fill="#ffe9b0"/>
+            <circle class="a-floaty" style="--d:1.2s" cx="6" cy="-42" r="1.7" fill="#ffe9b0"/>
+            <circle class="a-floaty" style="--d:2.2s" cx="0" cy="-54" r="1.5" fill="#ffe9b0"/>
+          </g>
+          <g transform="translate(330,140)">
+            <line x1="0" y1="-26" x2="0" y2="-14" stroke="#caa85c" stroke-width="2"/>
+            <g class="a-bell">
+              <path d="M-16,10 C-16,-10 16,-10 16,10 L20,18 L-20,18 Z" fill="#f2c14e" stroke="#8a6a14" stroke-width="1.4"/>
+              <circle cy="23" r="4" fill="#caa85c"/>
+            </g>
+            <path class="a-tw" d="M28,-2 q8,8 0,16" stroke="#f2c14e" stroke-width="2" fill="none"/>
+            <path class="a-tw" style="--d:1.2s" d="M-28,-2 q-8,8 0,16" stroke="#f2c14e" stroke-width="2" fill="none"/>
+          </g>
+          <g transform="translate(670,150)">
+            <circle class="a-ring" r="40" stroke="#e8890c" stroke-width="2.5" fill="none"/>
+            <circle class="a-ring" style="--d:1.3s" r="40" stroke="#f2c14e" stroke-width="2" fill="none"/>
+            <circle r="30" fill="url(#scgold)" stroke="#8a6a14" stroke-width="1.5"/>
+            <path d="M-8,-14 L16,0 L-8,14 Z" fill="#241705"/>
+          </g>
+          <rect x="8" y="8" width="984" height="324" rx="10" fill="none" stroke="#e8b64c" stroke-width="1.2" opacity=".28"/>
+        </svg>
+      </div>
+      <figcaption>
+        <div class="cap-hi"><svg aria-hidden="true"><use href="#i-diya"/></svg>चित्र: ज्ञान-दीप, खुली पोथी ও विद्या-घंटी — पढ़ाई का नया अंदाज़</div>
+        <div class="cap-en" lang="en">Illustration: Lamp of Knowledge, Open Book &amp; Bell of Learning</div>
+      </figcaption>
+    </figure>
+
+    <div class="content">
+      <div class="lead">
+        <p class="channel-name" lang="en">Reading with Abhishek</p>
+        <p class="hi">चैनल को सब्सक्राइब करें और विषय को और भी ज्यादा गहराई से पढ़ें!</p>
+        <p class="en" lang="en">Subscribe to the Reading with Abhishek YouTube Channel and explore every subject in greater depth!</p>
+      </div>
+
+      <div class="quotes">
+        <div class="quote">
+          <p class="hi">रटने वालों से नहीं, समझने वालों से पढ़ाई होती है।</p>
+          <p class="en" lang="en">True learning comes from understanding, not blind rote memorization.</p>
+        </div>
+        <div class="quote">
+          <p class="hi">यहाँ हर विषय मिलेगा — गहराई से, आसानी से!</p>
+          <p class="en" lang="en">Every topic explained here — in depth and with simplicity!</p>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <a class="bell-badge" href="http://www.youtube.com/@Reading_with__Abhishek" target="_blank" rel="noopener" aria-label="YouTube चैनल — घंटी">🔔</a>
+        <a class="subscribe-btn" href="http://www.youtube.com/@Reading_with__Abhishek" target="_blank" rel="noopener">SUBSCRIBE NOW</a>
+      </div>
+      <p class="daily">⚡ हर दिन नया वीडियो — मिस मत कीजिए! ⚡</p>
+      <p class="daily-en" lang="en">A new video every day — don't miss it!</p>
+
+      <div class="features">
+        <div class="feature"><div class="f-head">📖 गहराई से पढ़ाई</div><div class="f-sub" lang="en">In-Depth Concept Clarity</div></div>
+        <div class="feature"><div class="f-head">🎯 Exam Focused</div><div class="f-sub">परीक्षा-केंद्रित सटीक सामग्री</div></div>
+        <div class="feature"><div class="f-head">💡 आसान भाषा</div><div class="f-sub" lang="en">Simple &amp; Easy Language</div></div>
+      </div>
+
+      <aside class="box verify">
+        <div class="para">
+          <span class="bullet" aria-hidden="true"><svg><use href="#i-search"/></svg></span>
+          <div class="para-text">
+            <p class="hi">🔍 पढ़ने का निर्देश (Student Guide): यदि मोबाइल या स्क्रीन पर अक्षर छोटे लगें, तो अपनी दो उँगलियों (Pinch Zoom) या Ctrl + '+' से पेज को ज़ूम इन करके पढ़ें ताकि हर शब्द स्पष्ट दिखे।</p>
+            <p class="en" lang="en">Reading Tip: Please zoom in on the page (Pinch-to-Zoom on mobile or Ctrl + '+' on desktop) for crystal-clear reading.</p>
+          </div>
+        </div>
+      </aside>
+
+      <div class="backup-card">
+        <svg class="s-icon ic-yt" aria-hidden="true"><use href="#i-youtube"/></svg>
+        <div>
+          <div class="bk-title">बैकअप चैनल</div>
+          <div>हमारे दूसरे बैकअप चैनल को भी सब्सक्राइब करें</div>
+          <div class="s-act" lang="en">Subscribe to our Backup Channel (Reading with Abhishek 2.0)</div>
+        </div>
+      </div>
+
+      <div class="social-grid">
+        <a class="social-card" href="https://www.instagram.com/reading__with__abhishek" target="_blank" rel="noopener">
+          <svg class="s-icon ic-ig" aria-hidden="true"><use href="#i-instagram"/></svg>
+          <div><div class="s-name">Instagram</div><div class="s-act" lang="en">Follow Us</div></div>
+        </a>
+        <a class="social-card" href="https://whatsapp.com/channel/0029Vaxf8513AzNR2Ct7gx2G" target="_blank" rel="noopener">
+          <svg class="s-icon ic-wa" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          <div><div class="s-name">WhatsApp</div><div class="s-act" lang="en">Join Channel</div></div>
+        </a>
+        <a class="social-card" href="https://t.me/ReadingWithAbhishek912" target="_blank" rel="noopener">
+          <svg class="s-icon ic-tg" aria-hidden="true"><use href="#i-telegram"/></svg>
+          <div><div class="s-name">Telegram</div><div class="s-act" lang="en">Official Notes</div></div>
+        </a>
+        <a class="social-card" href="https://github.com/ReadingwithAbhishek" target="_blank" rel="noopener">
+          <svg class="s-icon ic-gh" aria-hidden="true"><use href="#i-github"/></svg>
+          <div><div class="s-name">GitHub</div><div class="s-act" lang="en">HTML Archive</div></div>
+        </a>
+      </div>
+
+      <aside class="box secure">
+        <div class="para">
+          <span class="bullet" aria-hidden="true"><svg><use href="#i-check-shield"/></svg></span>
+          <div class="para-text">
+            <p class="hi">🛡️ सुरक्षा चेतावनी: सुरक्षा के लिए केवल हमारे आधिकारिक Telegram चैनल से डाउनलोड किए गए HTML का ही उपयोग करें; किसी अन्य स्रोत या व्यक्ति से प्राप्त HTML को न खोलें, उसमें वायरस या फ़ोन हैक होने का ख़तरा हो सकता है।</p>
+            <p class="en" lang="en">Security Notice: For your safety, only use HTML files downloaded from our official Telegram channel; do not open files from any other source or person, as they may contain viruses or pose a phone-hacking risk.</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="slide-foot">
+      <span>Reading with Abhishek • आधिकारिक डिजिटल अध्ययन मंच</span>
+      <span class="fr">YouTube व सोशल मीडिया जुड़ने का पृष्ठ</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ पृष्ठ 2 • ऊँटाला ═══════════════ -->
+<section class="slide s2" id="untala">
+  <div class="folio">
+    <svg class="corner c-tl" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-tr" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-bl" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-br" aria-hidden="true"><use href="#i-paisley"/></svg>
+
+    <div class="slide-head">
+      <div class="medal" aria-hidden="true">2</div>
+      <div class="titles">
+        <div class="presenter-line">Osho Series • प्रस्तुतकर्ता :- अभिषेक</div>
+        <h2 class="hi-title"><svg class="ticon" aria-hidden="true"><use href="#i-sword"/></svg>2. ऊँटाला का किला – वल्लभनगर, उदयपुर (उदयपुर संभाग)</h2>
+        <span class="u" aria-hidden="true"></span>
+        <div class="en-title" lang="en">Untala Fort – Vallabhnagar, Udaipur District (Udaipur Division)</div>
+      </div>
+      <div class="page-stamp">पृष्ठ संख्या : 422</div>
+    </div>
+
+    <figure class="figure">
+      <div class="scene-wrap live">
+        <!-- शौर्य दृश्य: कीलों वाला द्वार, युद्ध-हाथी, ढाल-तलवार, ध्वजाएँ, नगाड़े -->
+        <svg class="scene" viewBox="0 0 1000 520" role="img" aria-label="लोहे की कीलों वाला द्वार, उसे चुनौती देता सजा हुआ युद्ध-हाथी, ढाल-तलवार और लहराती ध्वजाओं का सजीव दृश्य">
+          <defs>
+            <linearGradient id="s2sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2b1a06"/><stop offset=".6" stop-color="#6b3f10"/><stop offset="1" stop-color="#c8862a"/>
+            </linearGradient>
+            <linearGradient id="s2ground" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#8a5a1c"/><stop offset="1" stop-color="#4a2f0c"/>
+            </linearGradient>
+            <linearGradient id="s2wood" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#7a4a1c"/><stop offset="1" stop-color="#5a3410"/>
+            </linearGradient>
+            <linearGradient id="s2steel" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#6a7086"/><stop offset="1" stop-color="#3a3f52"/>
+            </linearGradient>
+            <linearGradient id="s2eleph" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#5a6078"/><stop offset="1" stop-color="#3f4459"/>
+            </linearGradient>
+            <radialGradient id="s2sun"><stop offset="0" stop-color="#ffd98a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="1000" height="520" fill="url(#s2sky)"/>
+          <g transform="translate(700,140)">
+            <circle r="82" fill="url(#s2sun)"/>
+            <g class="a-spin-f" stroke="#f2c14e" stroke-width="3" stroke-linecap="round" opacity=".8">
+              <line y1="-46" y2="-58"/><line y1="-46" y2="-58" transform="rotate(45)"/>
+              <line y1="-46" y2="-58" transform="rotate(90)"/><line y1="-46" y2="-58" transform="rotate(135)"/>
+              <line y1="-46" y2="-58" transform="rotate(180)"/><line y1="-46" y2="-58" transform="rotate(225)"/>
+              <line y1="-46" y2="-58" transform="rotate(270)"/><line y1="-46" y2="-58" transform="rotate(315)"/>
+            </g>
+            <circle r="34" fill="#ffdf94"/>
+          </g>
+          <circle class="a-floaty" cx="250" cy="180" r="2.4" fill="#ffe9b0" opacity=".8"/>
+          <circle class="a-floaty" style="--d:1.6s" cx="480" cy="120" r="2" fill="#ffe9b0" opacity=".7"/>
+          <circle class="a-floaty" style="--d:2.8s" cx="880" cy="220" r="2.2" fill="#ffe9b0" opacity=".8"/>
+          <path d="M0,330 C200,300 380,320 560,308 C760,296 880,318 1000,306 L1000,520 L0,520 Z" fill="#241505" opacity=".85"/>
+          <rect y="392" width="1000" height="128" fill="url(#s2ground)"/>
+          <g stroke="#3a2408" stroke-width="2" stroke-linecap="round" opacity=".7">
+            <path d="M60,470 q4,-10 8,0"/><path d="M300,490 q4,-10 8,0"/><path d="M840,480 q4,-10 8,0"/><path d="M560,500 q4,-10 8,0"/>
+          </g>
+          <g transform="translate(700,250)">
+            <rect x="-95" y="0" width="22" height="150" fill="url(#s2wood)"/>
+            <rect x="73" y="0" width="22" height="150" fill="url(#s2wood)"/>
+            <rect x="-100" y="-12" width="32" height="14" fill="#8a5a24"/><rect x="68" y="-12" width="32" height="14" fill="#8a5a24"/>
+            <path d="M-95,-12 Q0,-78 95,-12 L95,-2 Q0,-64 -95,-2 Z" fill="#8a5a24" stroke="#e8b64c" stroke-width="1" opacity=".98"/>
+            <g transform="translate(0,-64)">
+              <circle r="6" fill="#f2c14e"/><path d="M-4,-5 L0,-14 L4,-5 Z" fill="#f2c14e"/>
+              <path class="a-flag" d="M0,-14 l20,5 l-20,5 Z" fill="#e8890c"/>
+            </g>
+            <rect x="-68" y="8" width="136" height="142" rx="4" fill="url(#s2wood)" stroke="#3a2408" stroke-width="2"/>
+            <g stroke="#4a2c0c" stroke-width="2"><line x1="-34" y1="10" x2="-34" y2="148"/><line x1="0" y1="10" x2="0" y2="148"/><line x1="34" y1="10" x2="34" y2="148"/></g>
+            <g fill="url(#s2steel)" stroke="#262a38" stroke-width="1">
+              <path d="M-55,38 L-41,38 L-48,22 Z"/><path d="M-23,38 L-9,38 L-16,22 Z"/><path d="M9,38 L23,38 L16,22 Z"/><path d="M41,38 L55,38 L48,22 Z"/>
+              <path d="M-55,78 L-41,78 L-48,62 Z"/><path d="M-23,78 L-9,78 L-16,62 Z"/><path d="M9,78 L23,78 L16,62 Z"/><path d="M41,78 L55,78 L48,62 Z"/>
+              <path d="M-55,118 L-41,118 L-48,102 Z"/><path d="M-23,118 L-9,118 L-16,102 Z"/><path d="M9,118 L23,118 L16,102 Z"/><path d="M41,118 L55,118 L48,102 Z"/>
+            </g>
+            <rect x="-70" y="30" width="6" height="16" fill="#caa85c"/><rect x="-70" y="110" width="6" height="16" fill="#caa85c"/>
+            <circle cx="-52" cy="86" r="5" fill="none" stroke="#caa85c" stroke-width="2"/><circle cx="52" cy="86" r="5" fill="none" stroke="#caa85c" stroke-width="2"/>
+            <g transform="translate(-40,-6)"><g class="a-bell"><line y2="8" stroke="#caa85c" stroke-width="1.6"/><path d="M-5,8 Q0,2 5,8 L6,14 L-6,14 Z" fill="#f2c14e"/><circle cy="16" r="1.6" fill="#caa85c"/></g></g>
+            <g transform="translate(40,-6)"><g class="a-bell" style="--d:1.4s"><line y2="8" stroke="#caa85c" stroke-width="1.6"/><path d="M-5,8 Q0,2 5,8 L6,14 L-6,14 Z" fill="#f2c14e"/><circle cy="16" r="1.6" fill="#caa85c"/></g></g>
+          </g>
+          <g transform="translate(470,318)"><g class="a-ram">
+            <rect x="-70" y="60" width="26" height="58" rx="6" fill="#3f4459"/><rect x="-30" y="64" width="26" height="54" rx="6" fill="#454b62"/>
+            <rect x="30" y="64" width="26" height="54" rx="6" fill="#3f4459"/><rect x="66" y="60" width="26" height="58" rx="6" fill="#454b62"/>
+            <path d="M-95,20 C-95,-30 -40,-58 10,-56 C60,-54 92,-24 92,16 C92,52 60,70 0,70 C-60,70 -95,56 -95,20 Z" fill="url(#s2eleph)"/>
+            <path d="M-95,30 q-14,10 -10,28" stroke="#3a3f54" stroke-width="4" fill="none" class="a-sway"/>
+            <path d="M-70,-40 C-20,-62 40,-60 78,-30 L70,10 C20,-14 -30,-14 -64,6 Z" fill="#e8890c" stroke="#f2c14e" stroke-width="2" opacity=".96"/>
+            <g fill="#f6d98a"><circle cx="-40" cy="-34" r="3"/><circle cx="-10" cy="-40" r="3"/><circle cx="20" cy="-40" r="3"/><circle cx="48" cy="-30" r="3"/><circle cx="-25" cy="-16" r="3"/><circle cx="15" cy="-18" r="3"/></g>
+            <circle cx="92" cy="-6" r="38" fill="#4a5068"/>
+            <path d="M70,-30 C40,-44 36,4 62,16 C74,20 84,10 82,-6 Z" fill="#3a3f54" class="a-sway" style="--d:.6s"/>
+            <circle cx="102" cy="-14" r="3" fill="#1c1f2c"/><circle cx="103" cy="-15" r="1" fill="#f3e9d2"/>
+            <path d="M84,-38 q10,-8 22,-2" stroke="#f2c14e" stroke-width="2.5" fill="none"/><circle cx="96" cy="-42" r="2.5" fill="#f2c14e"/>
+            <g class="a-trunk"><path d="M108,4 C126,20 128,44 116,64 C110,74 100,78 96,72 C104,64 112,48 104,32 C100,22 100,12 104,4 Z" fill="#4a5068"/></g>
+            <path d="M104,18 Q120,26 128,20" stroke="#f6e8c8" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <line x1="0" y1="-58" x2="0" y2="-96" stroke="#caa85c" stroke-width="2.5"/>
+            <path class="a-flag" style="--d:.8s" d="M0,-96 l32,8 l-32,8 Z" fill="#e8890c"/>
+            <circle cx="12" cy="-88" r="4" fill="#f6d98a"/>
+            <line x1="-64" y1="112" x2="-48" y2="112" stroke="#caa85c" stroke-width="2"/><line x1="72" y1="112" x2="88" y2="112" stroke="#caa85c" stroke-width="2"/>
+          </g></g>
+          <path class="a-pulse" d="M600,330 l6,-14 l6,14 l14,6 l-14,6 l-6,14 l-6,-14 l-14,-6 Z" fill="#f2c14e"/>
+          <g transform="translate(150,130)"><g class="a-floaty">
+            <g transform="rotate(45)"><rect x="-4" y="-72" width="8" height="92" rx="3" fill="#c9d1e9"/><rect x="-14" y="16" width="28" height="6" rx="2" fill="#caa85c"/><rect x="-3" y="22" width="6" height="16" rx="2" fill="#8a5a24"/></g>
+            <g transform="rotate(-45)"><rect x="-4" y="-72" width="8" height="92" rx="3" fill="#aab4d4"/><rect x="-14" y="16" width="28" height="6" rx="2" fill="#caa85c"/><rect x="-3" y="22" width="6" height="16" rx="2" fill="#8a5a24"/></g>
+            <circle r="40" fill="#2e3350" stroke="#e8b64c" stroke-width="3"/>
+            <circle cx="-14" cy="-14" r="4" fill="#f2c14e"/><circle cx="14" cy="-14" r="4" fill="#f2c14e"/>
+            <circle cx="-14" cy="14" r="4" fill="#f2c14e"/><circle cx="14" cy="14" r="4" fill="#f2c14e"/>
+            <circle r="7" fill="#e8890c"/>
+            <line class="a-gleam" x1="0" y1="-36" x2="0" y2="36" stroke="#ffffff" stroke-width="3" opacity=".6" stroke-linecap="round"/>
+          </g></g>
+          <g transform="translate(80,240)">
+            <line y2="150" stroke="#6b4218" stroke-width="4"/><circle r="4" fill="#f2c14e"/>
+            <path class="a-flag" d="M0,4 L70,17 L0,30 Z" fill="#e8890c"/>
+          </g>
+          <g transform="translate(930,250)">
+            <line y2="140" stroke="#6b4218" stroke-width="4"/><circle r="4" fill="#f2c14e"/>
+            <path class="a-flag" style="--d:1.2s" d="M0,4 L-64,16 L0,28 Z" fill="#1f7a4d" style="transform-origin:100% 50%"/>
+          </g>
+          <g transform="translate(140,470)"><g class="a-pulse" style="--d:1s">
+            <path d="M-34,0 Q-34,-22 -8,-22 Q-8,0 -34,0 Z" fill="#8a5a24" stroke="#caa85c" stroke-width="1.5"/>
+            <path d="M8,-22 Q34,-22 34,0 Q8,0 8,-22 Z" fill="#8a5a24" stroke="#caa85c" stroke-width="1.5"/>
+            <line x1="-24" y1="-38" x2="-16" y2="-22" stroke="#caa85c" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="24" y1="-38" x2="16" y2="-22" stroke="#caa85c" stroke-width="2.5" stroke-linecap="round"/>
+          </g></g>
+          <rect x="8" y="8" width="984" height="504" rx="10" fill="none" stroke="#e8b64c" stroke-width="1.2" opacity=".28"/>
+        </svg>
+      </div>
+      <figcaption>
+        <div class="cap-hi"><svg aria-hidden="true"><use href="#i-elephant"/></svg>चित्र: ऊँटाला दुर्ग (1600 ई.) – लोहे की कीलों वाला द्वार व मेवाड़ी शौर्य</div>
+        <div class="cap-en" lang="en">Illustration: Untala Fort (1600 AD) – Spiked Main Gate &amp; Heroic Mewar Assault</div>
+      </figcaption>
+    </figure>
+
+    <div class="content">
+      <div class="para">
+        <span class="bullet" aria-hidden="true"><svg><use href="#i-sword"/></svg></span>
+        <div class="para-text">
+          <p class="hi">इस किले पर दोबारा अधिकार पाने के लिए सन् <b class="k">1600 ई.</b> में <b class="k">महाराणा अमरसिंह प्रथम</b> के समय <b class="k">'ऊँटाला का युद्ध'</b> लड़ा गया, जिसमें <b class="k">10,000 मेवाड़ी वीरों</b> की सेना ने आक्रमण किया; उस समय मुगल सिपहसालार [सेनापति / सैन्य कमांडर] <b class="k">कायम खाँ</b> इस दुर्ग पर तैनात था।</p>
+          <p class="en" lang="en">To reclaim this fort, an army of 10,000 brave Mewar warriors fought the Battle of Untala in 1600 AD during Maharana Amar Singh I's reign, when Mughal commander (Sipahsalar) Qayam Khan was stationed inside.</p>
+        </div>
+      </div>
+      <div class="para">
+        <span class="bullet" style="--bd:.35s" aria-hidden="true"><svg><use href="#i-flag"/></svg></span>
+        <div class="para-text">
+          <p class="hi">इससे पूर्व, <b class="k">महाराणा प्रताप</b> की मृत्यु के बाद जहाँगीर ने उदयपुर जिले (उदयपुर संभाग) के <b class="k">वल्लभनगर</b> में स्थित इस ऊँटाला किले पर अपना अधिकार कर लिया था।</p>
+          <p class="en" lang="en">Prior to this, after Maharana Pratap's demise, Jahangir had captured this Untala Fort situated in Vallabhnagar of Udaipur district (Udaipur division).</p>
+        </div>
+      </div>
+
+      <aside class="box verify">
+        <div class="para">
+          <span class="bullet" style="--bd:.7s" aria-hidden="true"><svg><use href="#i-search"/></svg></span>
+          <div class="para-text">
+            <p class="hi">🔎 किताबों की त्रुटि व ऐतिहासिक सुधार (छात्र स्वयं भी जाँच लें): कई पुस्तकों में यहाँ सीधे सम्राट 'जहाँगीर' का अधिकार लिखा मिलता है; किंतु प्रमाणिक इतिहास के अनुसार सन् 1597 ई. में महाराणा प्रताप के निधन के समय मुगल सम्राट अकबर (1556–1605 ई.) थे तथा 1599–1600 ई. के मेवाड़ अभियान में अकबर के पुत्र शहज़ादा सलीम (जो आगे 1605 ई. में जहाँगीर बने) ने ऊँटाला पर मुगल थाना स्थापित कर कायम खाँ को तैनात किया था (कुछ स्रोत इस युद्ध का समय 1605 ई. के आसपास भी बताते हैं)।</p>
+            <p class="en" lang="en">Historical Correction (Students should verify): Many books loosely state Emperor 'Jahangir' directly; historically, Akbar was Emperor in 1597–1605 AD, and Prince Salim (who became Jahangir in 1605 AD) captured Untala and stationed Qayam Khan during the 1599–1600 AD Mewar campaign (some chronicles date the battle around 1605 AD).</p>
+          </div>
+        </div>
+      </aside>
+
+      <div class="para">
+        <span class="bullet" style="--bd:.5s" aria-hidden="true"><svg><use href="#i-shield"/></svg></span>
+        <div class="para-text">
+          <p class="hi">मेवाड़ की सेना में <b class="k">चुण्डावतों</b> को <b class="k">'हरावल'</b> [युद्ध के मैदान में सेना के सबसे आगे रहने वाला अग्रिम भाग] में रहने का अधिकार प्राप्त था, किंतु हरावल में रहने हेतु चुण्डावतों व <b class="k">शक्तावतों</b> के बीच निरंतर होड़ [तीव्र प्रतिस्पर्धा] रहती थी; इस समस्या के समाधान के लिए महाराणा अमरसिंह ने घोषणा की कि ऊँटाला के युद्ध में जो दुर्ग के अंदर सबसे पहले प्रवेश करेगा, वही हरावल का अधिकारी होगा।</p>
+          <p class="en" lang="en">In Mewar's army, the Chundawats held the right to stay in the 'Harawal' (the frontline vanguard), yet rivalry persisted between Chundawats and Shaktawats; to resolve this, Maharana Amar Singh declared that whoever entered the Untala fort first would claim the Harawal leadership.</p>
+        </div>
+      </div>
+      <div class="para">
+        <span class="bullet" style="--bd:.85s" aria-hidden="true"><svg><use href="#i-elephant"/></svg></span>
+        <div class="para-text">
+          <p class="hi">युद्ध के दौरान शक्तिसिंह के पुत्र <b class="k">बल्लू शक्तावत</b> किले के मुख्य द्वार पर लगी <b class="k">लोहे की कीलों</b> के सामने स्वयं खड़े हो गए और हाथी से दरवाजे पर टक्कर लगवाकर किले में प्रवेश किया; दूसरी ओर कृष्णदास चुण्डावत के पुत्र <b class="k">रावत जैतसिंह चुण्डावत</b> ने मुगलों की बंदूक की गोली से घायल होने के उपरांत अपना सिर काटकर किले के भीतर फेंक दिया—जब शक्तावतों की टुकड़ी अंदर पहुँची, तो रावत जैतसिंह का सिर पहले से ही दुर्ग में पड़ा था, जिससे हरावल का नेतृत्व चुण्डावतों के अधिकार में ही कायम रहा।</p>
+          <p class="en" lang="en">During the assault, Ballu Shaktawat (son of Shakti Singh) stood against the iron spikes of the main gate so an elephant could ram it open; meanwhile, Rawat Jait Singh Chundawat (son of Krishnadas Chundawat), wounded by Mughal gunfire, severed his own head and threw it inside the fort—when the Shaktawats entered, his head already lay within, thus preserving the Harawal right for the Chundawats.</p>
+        </div>
+      </div>
+
+      <aside class="box verify">
+        <div class="para">
+          <span class="bullet" style="--bd:.2s" aria-hidden="true"><svg><use href="#i-search"/></svg></span>
+          <div class="para-text">
+            <p class="hi">🔎 ऐतिहासिक तथ्य स्पष्टीकरण (छात्र स्वयं भी जाँच लें): 'वीर विनोद' व मेवाड़ी ख्यातों में यह विवरण भी मिलता है कि मुगलों की गोली से गंभीर रूप से घायल होने पर रावत जैतसिंह चुण्डावत ने अपने साथियों से कहकर अपना सिर कटवाकर किले के भीतर फेंकवाया था।</p>
+            <p class="en" lang="en">Historical Clarification (Students may verify): According to 'Vir Vinod' and Mewar chronicles, after being fatally wounded, Rawat Jait Singh instructed his comrades to sever his head and hurl it inside the fort.</p>
+          </div>
+        </div>
+      </aside>
+
+      <aside class="box trick">
+        <div class="box-head"><svg aria-hidden="true"><use href="#i-diya"/></svg><h4>याद करने की ट्रिक (Memory Trick)</h4></div>
+        <p class="hi">"अमर के 1600 ऊँट बल से कील तोड़ें, पर जैत का सिर हरावल जोड़ें!" → (अमरसिंह = महाराणा | 1600 ई. = युद्ध वर्ष | बल्लू शक्तावत = कील-हाथी बलिदान | जैतसिंह चुण्डावत = सिर फेंककर हरावल जीता)</p>
+        <p class="en" lang="en">Memory Trick: "In Amar's 1600 Untala battle, Ballu braved the spikes, while Jait's severed head kept the Harawal with Chundawats."</p>
+      </aside>
+
+      <aside class="box extra">
+        <div class="box-head"><svg aria-hidden="true"><use href="#i-lotus"/></svg><h4>अतिरिक्त परीक्षा-उपयोगी ज्ञान (Extra Knowledge)</h4></div>
+        <p class="hi">प्राचीन 'ऊँटाला' क्षेत्र को आधुनिक समय में भारत के लौह पुरुष <b class="k">सरदार वल्लभभाई पटेल</b> के नाम पर <b class="k">'वल्लभनगर'</b> (जिला उदयपुर) के रूप में जाना जाता है; इस ऐतिहासिक युद्ध में सर्वोच्च बलिदान देने वाले रावत जैतसिंह चुण्डावत <b class="k">सलूम्बर ठिकाने</b> के शूरवीर थे।</p>
+        <p class="en" lang="en">Historic 'Untala' is today known as 'Vallabhnagar' (Udaipur district) after Sardar Vallabhbhai Patel; Rawat Jait Singh Chundawat, who made the supreme sacrifice here, belonged to the brave Salumber chieftaincy.</p>
+      </aside>
+    </div>
+
+    <div class="slide-foot">
+      <span>Osho Series • मेवाड़ का शौर्य इतिहास</span>
+      <span class="fr">विषय क्रमांक 2 / 3 • वल्लभनगर (उदयपुर जिला)</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ पृष्ठ 3 • भैंसरोड़गढ़ ═══════════════ -->
+<section class="slide s3" id="bhainsrorgarh">
+  <div class="folio">
+    <svg class="corner c-tl" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-tr" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-bl" aria-hidden="true"><use href="#i-paisley"/></svg>
+    <svg class="corner c-br" aria-hidden="true"><use href="#i-paisley"/></svg>
+
+    <div class="slide-head">
+      <div class="medal" aria-hidden="true">3</div>
+      <div class="titles">
+        <div class="presenter-line">Osho Series • प्रस्तुतकर्ता :- अभिषेक</div>
+        <h2 class="hi-title"><svg class="ticon" aria-hidden="true"><use href="#i-wave"/></svg>3. भैंसरोड़गढ़ – रावतभाटा के निकट, चित्तौड़गढ़ (उदयपुर संभाग)</h2>
+        <span class="u" aria-hidden="true"></span>
+        <div class="en-title" lang="en">Bhainsrorgarh Fort – Near Rawatbhata, Chittorgarh District (Udaipur Division)</div>
+      </div>
+      <div class="page-stamp">पृष्ठ संख्या : 423</div>
+    </div>
+
+    <figure class="figure">
+      <div class="scene-wrap live">
+        <!-- संगम दृश्य: चम्बल-बामनी का मिलन, बाड़ोली शिव मंदिर, बंजारा काफ़िला, नाव, घड़ियाल -->
+        <svg class="scene" viewBox="0 0 1000 520" role="img" aria-label="चम्बल ও बामनी नदियों के संगम, किनारे पर शिव मंदिर, व्यापारिक ऊँट-काफ़िला, नाव और घड़ियाल का सजीव दृश्य">
+          <defs>
+            <linearGradient id="s3sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0d2b26"/><stop offset=".55" stop-color="#1f5a4a"/><stop offset="1" stop-color="#d9b45e"/>
+            </linearGradient>
+            <linearGradient id="s3sand" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#c9a45e"/><stop offset="1" stop-color="#8a6a34"/>
+            </linearGradient>
+            <linearGradient id="s3chambal" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#175e70"/><stop offset="1" stop-color="#0e3c4a"/>
+            </linearGradient>
+            <linearGradient id="s3bamani" x1="1" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1f7a5d"/><stop offset="1" stop-color="#12503c"/>
+            </linearGradient>
+            <linearGradient id="s3merge" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#17607a"/><stop offset="1" stop-color="#0d3a4a"/>
+            </linearGradient>
+            <linearGradient id="s3temple" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f3e6c8"/><stop offset="1" stop-color="#d9c49a"/>
+            </linearGradient>
+            <radialGradient id="s3sun"><stop offset="0" stop-color="#ffe9b0" stop-opacity=".85"/><stop offset="1" stop-color="#ffe9b0" stop-opacity="0"/></radialGradient>
+            <g id="s3camel">
+              <g stroke="#6b4218" stroke-width="4" stroke-linecap="round">
+                <line x1="-24" y1="8" x2="-24" y2="30"/><line x1="-10" y1="10" x2="-10" y2="30"/>
+                <line x1="10" y1="10" x2="10" y2="30"/><line x1="24" y1="8" x2="24" y2="30"/>
+              </g>
+              <path d="M-30,0 C-30,-16 -16,-22 -2,-20 C2,-28 10,-28 14,-20 C28,-22 38,-14 38,-2 C38,8 28,12 0,12 C-20,12 -30,10 -30,0 Z" fill="#7a4a1c"/>
+              <path d="M34,-6 C42,-10 44,-24 42,-30 C40,-36 34,-36 32,-30 C32,-22 30,-12 26,-6 Z" fill="#7a4a1c"/>
+              <ellipse cx="40" cy="-32" rx="6" ry="4" fill="#7a4a1c"/><circle cx="42" cy="-33" r="1" fill="#241705"/>
+              <rect x="-16" y="-32" width="22" height="13" rx="3" fill="#e8890c" stroke="#f2c14e" stroke-width="1.2"/>
+              <rect x="6" y="-30" width="14" height="11" rx="3" fill="#1f7a4d" stroke="#f2c14e" stroke-width="1.2"/>
+              <path d="M-30,2 q-8,4 -6,12" stroke="#6b4218" stroke-width="2.5" fill="none"/>
+            </g>
+          </defs>
+          <rect width="1000" height="310" fill="url(#s3sky)"/>
+          <circle cx="500" cy="150" r="60" fill="url(#s3sun)"/><circle cx="500" cy="150" r="26" fill="#ffe9b0"/>
+          <circle cx="500" cy="150" r="36" fill="none" stroke="#f2c14e" stroke-width="1.2" opacity=".5"/>
+          <g stroke="#0d241e" stroke-width="2.5" fill="none" stroke-linecap="round">
+            <path class="a-bird" d="M200,90 q6,-8 12,0 q6,-8 12,0"/>
+            <path class="a-bird" style="--d:-12s" d="M260,70 q5,-7 10,0 q5,-7 10,0"/>
+            <path class="a-bird" style="--d:-22s" d="M820,100 q6,-8 12,0 q6,-8 12,0"/>
+          </g>
+          <rect y="300" width="1000" height="220" fill="url(#s3sand)"/>
+          <path d="M0,330 C60,250 150,236 230,262 C310,286 360,308 420,330 L0,330 Z" fill="#14352c"/>
+          <path d="M1000,330 C940,244 850,232 770,258 C700,280 650,306 590,330 L1000,330 Z" fill="#1a4034"/>
+          <g transform="translate(840,238)">
+            <rect x="-46" y="44" width="92" height="10" fill="#caa85c"/>
+            <rect x="-40" y="14" width="6" height="32" fill="#d9c49a"/><rect x="34" y="14" width="6" height="32" fill="#d9c49a"/>
+            <rect x="-30" y="4" width="60" height="42" fill="url(#s3temple)" stroke="#8a6a34" stroke-width="1"/>
+            <path d="M-9,46 v-24 q9,-12 18,0 v24 Z" fill="#241705"/>
+            <text x="0" y="-2" text-anchor="middle" font-size="13" fill="#8a6a14" font-family="'Nirmala UI','Mangal',sans-serif">ॐ</text>
+            <path d="M-34,4 C-30,-26 -14,-44 0,-50 C14,-44 30,-26 34,4 Z" fill="url(#s3temple)" stroke="#8a6a34" stroke-width="1"/>
+            <g stroke="#8a6a34" stroke-width="1" opacity=".45" fill="none">
+              <path d="M-28,-8 Q0,-16 28,-8"/><path d="M-22,-22 Q0,-30 22,-22"/><path d="M-14,-36 Q0,-42 14,-36"/>
+            </g>
+            <ellipse cy="-52" rx="10" ry="5" fill="#caa85c"/><circle cy="-60" r="4" fill="#f2c14e"/>
+            <g transform="translate(0,-78)" stroke="#f2c14e" stroke-width="2.4" fill="none" stroke-linecap="round">
+              <line y1="14" y2="-6"/><path d="M-8,-2 C-8,-12 -2,-12 0,-6 C2,-12 8,-12 8,-2"/><line y1="-6" y2="-14"/>
+            </g>
+            <path class="a-flag" d="M4,-70 l18,4 l-18,4 Z" fill="#e8890c"/>
+            <g transform="translate(-20,10)"><g class="a-bell" style="--d:.7s"><line y2="8" stroke="#8a6a14" stroke-width="1.4"/><path d="M-5,8 Q0,2 5,8 L6,14 L-6,14 Z" fill="#f2c14e"/><circle cy="16" r="1.5" fill="#8a6a14"/></g></g>
+            <g transform="translate(-34,48)"><path d="M-6,2 Q0,6 6,2 L4,-1 L-4,-1 Z" fill="#caa85c"/><path class="a-flame" d="M0,-1 C-2,-4 -1,-7 0,-9 C1,-7 2,-4 0,-1 Z" fill="#ffcf6e"/></g>
+            <g transform="translate(34,48)"><path d="M-6,2 Q0,6 6,2 L4,-1 L-4,-1 Z" fill="#caa85c"/><path class="a-flame" style="--d:.8s" d="M0,-1 C-2,-4 -1,-7 0,-9 C1,-7 2,-4 0,-1 Z" fill="#ffcf6e"/></g>
+          </g>
+          <path d="M-20,340 C160,348 320,372 470,428 L530,428 C380,368 200,336 -20,326 Z" fill="url(#s3chambal)"/>
+          <path d="M1020,332 C840,340 680,368 530,428 L470,428 C620,364 800,330 1020,318 Z" fill="url(#s3bamani)"/>
+          <path d="M470,428 C460,460 450,490 440,520 L560,520 C550,490 540,460 530,428 Z" fill="url(#s3merge)"/>
+          <path class="a-flow" d="M0,333 C170,342 330,368 480,424" stroke="#7fd4e0" stroke-width="2.5" fill="none" opacity=".75"/>
+          <path class="a-flow" style="--d:-2s" d="M1000,325 C830,336 670,364 520,424" stroke="#9fe8c0" stroke-width="2.5" fill="none" opacity=".75"/>
+          <path class="a-flow" style="--d:-1s" d="M500,432 C492,462 484,492 478,518" stroke="#7fd4e0" stroke-width="2.5" fill="none" opacity=".75"/>
+          <g transform="translate(500,432)">
+            <g class="a-spin-f" opacity=".55" stroke="#cfeee0" stroke-width="1.6" fill="none">
+              <circle r="10" stroke-dasharray="6 8"/><circle r="17" stroke-dasharray="4 10"/>
+            </g>
+          </g>
+          <g transform="translate(470,470)"><g class="a-boat" style="--d:-8s">
+            <path d="M-30,0 Q0,14 30,0 L22,-5 L-22,-5 Z" fill="#4a2f10"/>
+            <circle cx="6" cy="-14" r="4" fill="#241705"/><path d="M2,-10 q4,-2 8,0 l-1,6 l-6,0 Z" fill="#e8890c"/>
+            <g class="a-paddle"><line x1="14" y1="-12" x2="24" y2="8" stroke="#8a5a24" stroke-width="2.5" stroke-linecap="round"/></g>
+            <path d="M-34,4 q6,4 12,0" stroke="#9fd4e0" stroke-width="1.5" fill="none" opacity=".6"/>
+          </g></g>
+          <g transform="translate(150,300)"><g class="a-caravan">
+            <use href="#s3camel"/>
+            <g transform="translate(96,6) scale(.85)"><use href="#s3camel"/></g>
+            <g transform="translate(-52,4)">
+              <circle cy="-22" r="4.5" fill="#241705"/><path d="M-5,-18 q5,-3 10,0 l2,20 l-14,0 Z" fill="#e8890c"/>
+              <line x1="8" y1="-24" x2="8" y2="4" stroke="#6b4218" stroke-width="2"/>
+            </g>
+          </g></g>
+          <g transform="translate(730,318)">
+            <path d="M-26,0 C-26,-14 -10,-20 6,-18 C20,-16 28,-10 28,-2 C28,8 16,12 -4,12 C-18,12 -26,8 -26,0 Z" fill="#2f2a20"/>
+            <ellipse cx="32" cy="6" rx="8" ry="6" fill="#2f2a20"/>
+            <path d="M28,0 q-4,-8 2,-10 M36,0 q6,-8 0,-10" stroke="#caa85c" stroke-width="2" fill="none"/>
+            <g stroke="#241f16" stroke-width="4" stroke-linecap="round">
+              <line x1="-18" y1="10" x2="-18" y2="24"/><line x1="-6" y1="12" x2="-6" y2="24"/><line x1="10" y1="12" x2="10" y2="24"/><line x1="20" y1="10" x2="20" y2="24"/>
+            </g>
+            <path class="a-sway" d="M-26,2 q-8,6 -6,14" stroke="#241f16" stroke-width="2.5" fill="none"/>
+          </g>
+          <g transform="translate(300,470)" fill="#33523f">
+            <path d="M-40,0 C-20,-8 20,-8 40,-2 L78,2 L40,6 C20,10 -20,10 -40,4 Z"/>
+            <path d="M-20,-6 l4,-4 l4,4 M-6,-7 l4,-4 l4,4 M8,-7 l4,-4 l4,4" stroke="#2a4534" stroke-width="1.5" fill="none"/>
+            <circle class="a-tw" cx="30" cy="-2" r="1.6" fill="#f2c14e"/>
+          </g>
+          <g stroke="#1f7a4d" stroke-width="3" stroke-linecap="round">
+            <line class="a-sway" x1="60" y1="424" x2="56" y2="396"/><line class="a-sway" style="--d:.6s" x1="72" y1="426" x2="74" y2="398"/>
+            <line class="a-sway" style="--d:1.2s" x1="84" y1="424" x2="88" y2="400"/>
+            <line class="a-sway" style="--d:.3s" x1="930" y1="416" x2="926" y2="388"/><line class="a-sway" style="--d:.9s" x1="942" y1="418" x2="946" y2="392"/>
+          </g>
+          <ellipse cx="56" cy="394" rx="3" ry="6" fill="#caa85c"/><ellipse cx="88" cy="398" rx="3" ry="6" fill="#caa85c"/><ellipse cx="926" cy="386" rx="3" ry="6" fill="#caa85c"/>
+          <g transform="translate(620,480)">
+            <path d="M-20,6 Q0,12 20,6 Q0,0 -20,6 Z" fill="#1f7a4d"/>
+            <g class="a-sway" style="--d:1.5s">
+              <path d="M0,2 C-5,-3 -5,-9 0,-13 C5,-9 5,-3 0,2 Z" fill="#f6d98a" stroke="#caa85c" stroke-width=".7"/>
+              <path d="M-8,2 C-11,-3 -8,-8 -3,-9 C-4,-4 -5,0 -8,2 Z" fill="#e8c56a"/>
+              <path d="M8,2 C11,-3 8,-8 3,-9 C4,-4 5,0 8,2 Z" fill="#e8c56a"/>
+            </g>
+          </g>
+          <g transform="translate(120,120)"><g class="a-sway" style="--d:2s" stroke="#f2c14e" stroke-width="2" fill="none" stroke-linecap="round">
+            <line y1="-26" y2="26"/><line x1="-34" y1="-18" x2="34" y2="-18"/>
+            <path d="M-34,-18 L-40,-4 M-34,-18 L-28,-4 M-44,-4 Q-34,6 -24,-4"/>
+            <path d="M34,-18 L28,-4 M34,-18 L40,-4 M24,-4 Q34,6 44,-4"/>
+            <line x1="-10" y1="26" x2="10" y2="26"/>
+          </g>
+          <circle class="a-tw" cx="-14" cy="40" r="3.5" fill="#f2c14e"/><circle class="a-tw" style="--d:1s" cx="0" cy="44" r="3.5" fill="#e8b64c"/><circle class="a-tw" style="--d:2s" cx="14" cy="40" r="3.5" fill="#f2c14e"/>
+          </g>
+          <rect x="8" y="8" width="984" height="504" rx="10" fill="none" stroke="#e8b64c" stroke-width="1.2" opacity=".28"/>
+        </svg>
+      </div>
+      <figcaption>
+        <div class="cap-hi"><svg aria-hidden="true"><use href="#i-boat"/></svg>चित्र: चम्बल व बामनी नदियों के संगम पर भैंसरोड़गढ़ ('राजस्थान का वेल्लोर')</div>
+        <div class="cap-en" lang="en">Illustration: Bhainsrorgarh Fort at the Confluence of Chambal &amp; Bamani Rivers</div>
+      </figcaption>
+    </figure>
+
+    <div class="content">
+      <div class="para">
+        <span class="bullet" aria-hidden="true"><svg><use href="#i-scale"/></svg></span>
+        <div class="para-text">
+          <p class="hi">इस दुर्ग की अनुपम सुंदरता से अभिभूत [गहराई से प्रभावित एवं मंत्रमुग्ध] होकर ब्रिटिश इतिहासकार <b class="k">कर्नल टॉड</b> ने कहा था कि "यदि उन्हें राजपूताना में एक जागीर [राजकीय सम्मान में मिली भूमि या संपत्ति] की पेशकश [प्रस्ताव] की जाए, तो वे <b class="k">भैंसरोड़गढ़</b> को ही चुनेंगे"—उल्लेखनीय है कि भैंसरोड़गढ़ के भवन आज भी ठीक अवस्था में सुरक्षित हैं।</p>
+          <p class="en" lang="en">Deeply fascinated by this fort's beauty, British historian Colonel Tod stated, "If offered a Jagir (estate/property) in Rajputana, I would choose Bhainsrorgarh"; notably, the fort's buildings remain in good condition even today.</p>
+        </div>
+      </div>
+      <div class="para">
+        <span class="bullet" style="--bd:.35s" aria-hidden="true"><svg><use href="#i-camel"/></svg></span>
+        <div class="para-text">
+          <p class="hi">संपूर्ण राजस्थान का यह <b class="k">एकमात्र ऐसा दुर्ग है जो व्यापारियों द्वारा निर्मित</b> किया गया था—इसका निर्माण <b class="k">भैंसाशाह</b> नामक व्यापारी और <b class="k">रोड़ा</b> नामक बंजारे ने पर्वतीय लुटेरों से अपनी रक्षा करने हेतु करवाया था।</p>
+          <p class="en" lang="en">It is the sole fort in Rajasthan constructed by merchants—built by a trader named Bhainsa Shah and a Banjara named Roda to protect themselves from mountain bandits.</p>
+        </div>
+      </div>
+
+      <aside class="box verify">
+        <div class="para">
+          <span class="bullet" style="--bd:.7s" aria-hidden="true"><svg><use href="#i-search"/></svg></span>
+          <div class="para-text">
+            <p class="hi">🔎 किताबों की भिन्नता व ऐतिहासिक सुधार (छात्र स्वयं भी जाँच लें): कुछ पुस्तकों में 'भैंसाशाह' की वर्तनी 'भैसांशाह' व साथी का नाम 'रोड़ा बंजारा' लिखा है, जबकि कर्नल जेम्स टॉड एवं अधिकांश प्रमाणिक इतिहास ग्रंथों में भैंसाशाह (व्यापारी) के साथ सहयोगी का नाम 'रोड़ा चारण' मिलता है (मध्यकाल में चारण भी व्यापारिक काफ़िले/बालद के रक्षक व वाहक होते थे, जिससे कुछ स्रोतों में बंजारा शब्द भी प्रयुक्त हुआ)।</p>
+            <p class="en" lang="en">Historical Clarification (Students should verify): Colonel James Tod and standard historical texts mention merchant Bhainsa Shah alongside 'Roda Charan' (Charans also served as caravan transporters/Banjaras in medieval Rajputana, hence both 'Charan' and 'Banjara' appear in sources).</p>
+          </div>
+        </div>
+      </aside>
+
+      <div class="para">
+        <span class="bullet" style="--bd:.5s" aria-hidden="true"><svg><use href="#i-wave"/></svg></span>
+        <div class="para-text">
+          <p class="hi">चित्तौड़गढ़ जिले (उदयपुर संभाग) में <b class="k">रावतभाटा</b> के निकट यह किला <b class="k">चम्बल व बामनी नदियों के संगम</b> [दो नदियों के आपस में मिलने का स्थान] के समीप एक पहाड़ी पर बना हुआ है तथा इसे <b class="k">'राजस्थान का वैल्लोर'</b> कहकर पुकारा जाता है।</p>
+          <p class="en" lang="en">Situated near Rawatbhata in Chittorgarh district (Udaipur division) on a hillock near the confluence of the Chambal and Bamani rivers, it is renowned as the 'Vellore of Rajasthan'.</p>
+        </div>
+      </div>
+      <div class="para">
+        <span class="bullet" style="--bd:.85s" aria-hidden="true"><svg><use href="#i-temple"/></svg></span>
+        <div class="para-text">
+          <p class="hi">इतिहास के एक कठिन दौर में <b class="k">अलाउद्दीन खिलजी</b> ने आक्रमण के वक्त इस दुर्ग के भीतर मौजूद सभी देव मंदिरों का पूर्ण विनाश [पूरी तरह नष्ट करना] कर दिया था।</p>
+          <p class="en" lang="en">During his invasion, Alauddin Khilji completely destroyed all the sacred Hindu temples situated inside this fort.</p>
+        </div>
+      </div>
+
+      <aside class="box trick">
+        <div class="box-head"><svg aria-hidden="true"><use href="#i-diya"/></svg><h4>याद करने की ट्रिक (Memory Trick)</h4></div>
+        <p class="hi">"चम्बल-बामनी संगम पर भैंसा-रोड़ा ने व्यापार किया, टॉड ने जागीर चुनी और राजस्थान का वेल्लोर पा लिया!" → (चम्बल + बामनी नदी | भैंसाशाह + रोड़ा = निर्माता | टॉड का कथन | राजस्थान का वैल्लोर)</p>
+        <p class="en" lang="en">Memory Trick: "At Chambal-Bamani confluence, Bhainsa &amp; Roda traded; Tod picked this Jagir, famously called Vellore of Rajasthan."</p>
+      </aside>
+
+      <aside class="box extra">
+        <div class="box-head"><svg aria-hidden="true"><use href="#i-boat"/></svg><h4>अतिरिक्त परीक्षा-उपयोगी ज्ञान (Extra Knowledge)</h4></div>
+        <p class="hi">नदियों से घिरे होने तथा पहाड़ी की चोटी पर बसे होने के कारण भैंसरोड़गढ़ <b class="k">'जल दुर्ग (औदुक दुर्ग)'</b> और <b class="k">'गिरि दुर्ग'</b> दोनों श्रेणियों में आता है; इसके समीप ही प्रसिद्ध <b class="k">'भैंसरोड़गढ़ वन्यजीव अभयारण्य'</b> तथा रावतभाटा के पास प्राचीन <b class="k">'बाड़ोली के शिव मंदिर'</b> स्थित हैं।</p>
+        <p class="en" lang="en">Surrounded by rivers atop a rocky ridge, Bhainsrorgarh represents both a Water Fort (Jal/Auduk Durg) and a Hill Fort (Giri Durg); nearby are the Bhainsrorgarh Wildlife Sanctuary and ancient Baroli Temples near Rawatbhata.</p>
+      </aside>
+
+      <aside class="box secure">
+        <div class="para">
+          <span class="bullet" aria-hidden="true"><svg><use href="#i-check-shield"/></svg></span>
+          <div class="para-text">
+            <p class="hi">🛡️ सुरक्षा निर्देश: सुरक्षा के लिए केवल हमारे आधिकारिक Telegram चैनल से डाउनलोड किए गए HTML का ही उपयोग करें; किसी अन्य स्रोत या व्यक्ति से प्राप्त HTML को न खोलें, उसमें वायरस या फ़ोन हैक होने का ख़तरा हो सकता है।</p>
+            <p class="en" lang="en">Security Notice: For your safety, use only HTML files downloaded from our official Telegram channel; do not open files from any other source or person, as they may contain viruses or pose a phone-hacking risk.</p>
+          </div>
+        </div>
+      </aside>
+
+      <aside class="box note">
+        <div class="para">
+          <span class="bullet" style="--bd:.4s" aria-hidden="true"><svg><use href="#i-info"/></svg></span>
+          <div class="para-text">
+            <p class="hi">नोट- अस्वीकरण (Disclaimer): इस वीडियो या html में दी गई जानकारी पूरी तरह से रिसर्च पर आधारित है, फिर भी हम इसकी शत-प्रतिशत सटीकता का दावा नहीं करते। इसे देखने के बाद किए गए किसी भी कार्य या उससे होने वाली हानि के लिए यह चैनल या क्रिएटर उत्तरदायी नहीं है।</p>
+            <p class="en" lang="en">Note – Disclaimer: The information provided in this video or HTML is entirely based on research; however, we do not claim 100% accuracy. This channel or creator is not responsible for any action taken or any loss incurred after viewing it.</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="slide-foot">
+      <span>Osho Series • प्रस्तुतकर्ता :- अभिषेक</span>
+      <span class="fr">विषय क्रमांक 3 / 3 • समाप्त</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<svg class="end-orn" aria-hidden="true"><use href="#i-flourish"/></svg>
+
+<script>
+(function(){
+  "use strict";
+  var body=document.body, root=document.documentElement;
+  var themes=['neelam','markat','swarn','marble'];
+  var idx=0, auto=true, timer=null, fs=1;
+  var reduced=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var motion=!reduced;
+  var swatches=[].slice.call(document.querySelectorAll('[data-set-theme]'));
+  var autoBtn=document.getElementById('autoBtn');
+  var motionBtn=document.getElementById('motionBtn');
+  var fsLabel=document.getElementById('fsLabel');
+
+  function applyTheme(t){
+    idx=themes.indexOf(t); if(idx<0)idx=0;
+    body.setAttribute('data-theme',themes[idx]);
+    swatches.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-set-theme')===themes[idx] ? 'true':'false'); });
+  }
+  function nextTheme(){ applyTheme(themes[(idx+1)%themes.length]); }
+  function startAuto(){ if(timer)clearInterval(timer); timer=setInterval(nextTheme,24000); }
+  function stopAuto(){ if(timer){ clearInterval(timer); timer=null; } }
+  function setAuto(on){
+    auto=on; autoBtn.setAttribute('aria-pressed',on?'true':'false');
+    autoBtn.querySelector('span').textContent=on?'चालू':'बंद';
+    if(on){ startAuto(); } else { stopAuto(); }
+  }
+  function setMotion(on){
+    motion=on; body.classList.toggle('motion-off',!on);
+    motionBtn.setAttribute('aria-pressed',on?'true':'false');
+    motionBtn.querySelector('span').textContent=on?'चालू':'बंद';
+  }
+  function setFs(v){
+    fs=Math.min(1.3,Math.max(0.85,Math.round(v*100)/100));
+    root.style.setProperty('--fs',fs);
+    fsLabel.textContent=Math.round(fs*100)+'%';
+  }
+
+  swatches.forEach(function(b){
+    b.addEventListener('click',function(){ applyTheme(this.getAttribute('data-set-theme')); setAuto(false); });
+  });
+  autoBtn.addEventListener('click',function(){ setAuto(!auto); });
+  motionBtn.addEventListener('click',function(){ setMotion(!motion); });
+  document.getElementById('fsMinus').addEventListener('click',function(){ setFs(fs-0.05); });
+  document.getElementById('fsPlus').addEventListener('click',function(){ setFs(fs+0.05); });
+  document.getElementById('printBtn').addEventListener('click',function(){ window.print(); });
+  document.getElementById('resetBtn').addEventListener('click',function(){
+    applyTheme('neelam'); setFs(1); setMotion(!reduced); setAuto(true);
+  });
+
+  applyTheme('neelam'); setMotion(motion); setAuto(true); setFs(1);
+
+  /* सजावटी शीर्षक-रेखा — सामग्री सदा दृश्य, कुछ भी छिपता नहीं */
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var wraps=[].slice.call(document.querySelectorAll('.scene-wrap'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('seen'); io.unobserve(e.target); }
+      });
+    },{threshold:0.2});
+    slides.forEach(function(s){ io.observe(s); });
+    /*屏幕 के बाहर के चित्रों की एनीमेशन रोकें — पुराने लैपटॉप हेतु हल्का */
+    var pio=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ e.target.classList.toggle('live', e.isIntersecting); });
+    },{rootMargin:'140px'});
+    wraps.forEach(function(w){ pio.observe(w); });
+  } else {
+    slides.forEach(function(s){ s.classList.add('seen'); });
+    wraps.forEach(function(w){ w.classList.add('live'); });
+  }
+})();
+</script>
+</body>
+</html>
