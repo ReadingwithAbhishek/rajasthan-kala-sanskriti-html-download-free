@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="darbar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>कोटा संभाग के ऐतिहासिक किले — संपूर्ण अध्ययन नोट्स | Reading with Abhishek</title>
+<meta name="description" content="गागरोन दुर्ग (झालावाड़, कोटा संभाग) — संपूर्ण द्विभाषी अध्ययन नोट्स | Osho Series | Reading with Abhishek">
+<style>
+/* ═════════ शाही थीम चर (लाल रंग पूर्णतः वर्जित) ═════════ */
+:root{
+ --gold:#e8b64c; --gold2:#f2c14e; --goldD:#a8781f; --saff:#f59e0b; --emerald:#178a63; --sapphire:#3f6fd0; --teal:#178a94; --plum:#7a5cc4; --bronze:#b0762a;
+ --bgA:#10173a; --bgB:#1d2b60; --bgC:#0a102c; --patOp:.05;
+ --sheet1:#fbf4e2; --sheet2:#f3e6c9; --ink:#2c2514; --soft:#6a5d43; --head:#20307a; --en:#5c5340; --line:#d9c493; --line2:#c9ae74;
+ --chipBg:#f7edd6; --chipLn:#cfae62;
+ --hdrInk:#f6e7bd; --hdrSoft:#cfd6f2; --panelBg:rgba(10,14,40,.55); --panelLn:rgba(232,182,76,.55); --panelInk:#f2e6c8;
+ --corrBg:#fdf1da; --corrLn:#d9a441; --corrInk:#7a5310;
+ --trickBg:#e7f4ec; --trickLn:#2f9a6e; --trickInk:#14563c;
+ --extraBg:#e9effc; --extraLn:#4a6fc4; --extraInk:#23407c;
+ --sceneA:#1c2652; --sceneB:#101736; --scrollT:#141c40; --scrollTh:#e8b64c; --btnInk:#241a05;
+ --shadow:0 10px 28px rgba(4,8,26,.45);
+ --fs:17px;
+}
+html[data-theme="pothi"]{--bgA:#ecdcb6;--bgB:#dfc796;--bgC:#cfb47f;--patOp:.07;--hdrInk:#4a3413;--hdrSoft:#6b5327;--panelBg:rgba(255,250,236,.72);--panelLn:rgba(122,84,26,.5);--panelInk:#4a3413;--head:#7a4a12;--scrollT:#e3d2a8;--scrollTh:#a8781f;--sheet1:#fffaef;--sheet2:#f7ecd4;--shadow:0 10px 26px rgba(90,66,20,.28)}
+html[data-theme="emerald"]{--bgA:#0e2f26;--bgB:#175243;--bgC:#08201a;--hdrInk:#f0e9c8;--hdrSoft:#cfe6d2;--panelBg:rgba(6,26,20,.55);--head:#0d5c46;--scrollT:#0c2b22;--extraBg:#e7f2f0;--extraLn:#2b8a80;--extraInk:#14544c}
+html[data-theme="night"]{--bgA:#070d22;--bgB:#101a3c;--bgC:#05081a;--sheet1:#161f3d;--sheet2:#121a33;--ink:#efe6cd;--soft:#c9bd9f;--head:#f2c14e;--en:#b9c6e8;--line:#3c4c80;--line2:#54639c;--chipBg:#1b2547;--chipLn:#8a7434;--corrBg:#2b2410;--corrLn:#caa14c;--corrInk:#f0d9a0;--trickBg:#12281f;--trickLn:#3fae7e;--trickInk:#bfe8cf;--extraBg:#16203c;--extraLn:#6f8fd8;--extraInk:#c9d8f6;--sceneA:#0e1631;--sceneB:#090f24;--scrollT:#0a1128;--shadow:0 10px 28px rgba(0,0,0,.6)}
+/* ═════════ आधार ═════════ */
+*{margin:0;padding:0;box-sizing:border-box}
+html{font-size:var(--fs);scroll-behavior:smooth;overflow-x:clip}
+body{font-family:'Noto Sans Devanagari','Nirmala UI','Mangal',system-ui,sans-serif;color:var(--ink);background:var(--bgB);overflow-x:clip;line-height:1.8;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:'Noto Serif Devanagari','Adobe Devanagari','Mangal',Georgia,serif}
+a{color:var(--goldD)} a:hover{color:var(--saff)}
+::selection{background:var(--gold);color:#241a05}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:var(--scrollT)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--gold2),var(--goldD));border-radius:8px;border:2px solid var(--scrollT)}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#ffd97a,var(--gold))}
+*{scrollbar-width:thin;scrollbar-color:var(--scrollTh) var(--scrollT)}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px;border-radius:6px}
+/* ═════════ पृष्ठभूमि दरबार ═════════ */
+.bg{position:fixed;inset:0;z-index:-2;background:linear-gradient(160deg,var(--bgA),var(--bgB) 46%,var(--bgC));pointer-events:none}
+.bg::before{content:"";position:absolute;inset:0;opacity:var(--patOp);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cg fill='none' stroke='%23e8b64c' stroke-width='1'%3E%3Cpath d='M28 2 54 28 28 54 2 28Z'/%3E%3Ccircle cx='28' cy='28' r='4'/%3E%3Cpath d='M28 12 44 28 28 44 12 28Z'/%3E%3C/g%3E%3C/svg%3E")}
+.glow{position:fixed;z-index:-1;border-radius:50%;pointer-events:none}
+.glow.g1{width:56vmax;height:56vmax;left:-18vmax;top:-20vmax;background:radial-gradient(circle,rgba(232,182,76,.20),transparent 62%);animation:drift 30s ease-in-out infinite alternate}
+.glow.g2{width:60vmax;height:60vmax;right:-22vmax;bottom:-24vmax;background:radial-gradient(circle,rgba(63,111,208,.20),transparent 62%);animation:drift 38s ease-in-out infinite alternate-reverse}
+.orn{position:fixed;z-index:-1;color:var(--gold);opacity:.32;pointer-events:none}
+.orn svg{display:block;width:100%;height:100%}
+.orn.o1{width:34px;height:34px;left:2.5%;top:34%;animation:floatY 11s ease-in-out infinite alternate}
+.orn.o2{width:26px;height:26px;right:3%;top:52%;animation:floatY 13s .8s ease-in-out infinite alternate-reverse}
+.orn.o3{width:30px;height:30px;left:4%;bottom:9%;animation:floatY 15s 1.4s ease-in-out infinite alternate}
+/* ═════════ शीर्ष (चिपका नहीं — साथ स्क्रॉल होता है) ═════════ */
+.masthead{position:relative;max-width:1180px;margin:0 auto;padding:0 18px 8px;text-align:center;color:var(--hdrInk)}
+.toran{display:block;width:100%;height:44px;color:var(--gold);animation:bob 5.5s ease-in-out infinite alternate}
+.welcome{display:inline-flex;align-items:center;gap:12px;margin:14px auto 4px;letter-spacing:.28em;font-weight:700;color:var(--gold2);font-size:.95rem}
+.welcome svg{width:20px;height:20px;animation:mkSway 3.6s ease-in-out infinite alternate}
+.osho{display:inline-flex;align-items:center;gap:9px;margin:8px auto 10px;padding:6px 18px;border:1px solid var(--panelLn);border-radius:999px;background:var(--panelBg);color:var(--gold2);font-weight:700;letter-spacing:.14em;font-size:.85rem}
+.osho svg{width:18px;height:18px;animation:spin 26s linear infinite}
+.masthead h1{font-size:clamp(1.5rem,3.6vw,2.55rem);line-height:1.45;color:var(--gold2);text-shadow:0 2px 0 rgba(0,0,0,.28);font-weight:800}
+.masthead .subEn{font-family:Georgia,'Times New Roman',serif;font-size:clamp(.95rem,1.8vw,1.15rem);color:var(--hdrSoft);margin-top:6px;font-style:italic}
+.meta-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin:16px 0 6px}
+.presenter{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;border-radius:999px;background:var(--panelBg);border:1px solid var(--panelLn);color:var(--panelInk);font-weight:600}
+.presenter svg{width:18px;height:18px;color:var(--gold2)}
+.yt-btn{display:inline-flex;align-items:center;gap:9px;padding:9px 20px;border-radius:999px;background:linear-gradient(135deg,var(--gold2),var(--saff));color:var(--btnInk);font-weight:800;text-decoration:none;border:1px solid #8a6a1c;box-shadow:0 4px 14px rgba(232,182,76,.35);transition:box-shadow .25s,filter .25s}
+.yt-btn:hover{color:var(--btnInk);filter:brightness(1.08);box-shadow:0 6px 22px rgba(242,193,78,.55)}
+.yt-btn svg{width:20px;height:20px}
+/* नियंत्रण-पट्ट */
+.controls{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin:16px auto 6px;padding:12px 14px;max-width:940px;background:var(--panelBg);border:1px solid var(--panelLn);border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.ctl-label{font-size:.8rem;font-weight:700;letter-spacing:.08em;color:var(--gold2);margin-inline-end:2px}
+.theme-btn{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;border:1px solid var(--panelLn);background:transparent;color:var(--panelInk);font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;transition:box-shadow .25s,border-color .25s}
+.theme-btn .sw{width:16px;height:16px;border-radius:50%;border:1px solid rgba(232,182,76,.7)}
+.theme-btn:hover{box-shadow:0 0 12px rgba(232,182,76,.4)}
+.theme-btn[aria-pressed="true"]{border-color:var(--gold2);box-shadow:0 0 0 2px rgba(242,193,78,.35),0 0 14px rgba(232,182,76,.45);background:rgba(232,182,76,.14)}
+.ctl{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border-radius:999px;border:1px solid var(--panelLn);background:transparent;color:var(--panelInk);font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;transition:box-shadow .25s}
+.ctl:hover{box-shadow:0 0 12px rgba(232,182,76,.4)}
+.ctl svg{width:15px;height:15px;color:var(--gold2)}
+.navchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0 10px}
+.navchips a{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;border:1px solid var(--panelLn);color:var(--hdrInk);text-decoration:none;font-size:.85rem;font-weight:600;background:var(--panelBg);transition:box-shadow .25s,border-color .25s}
+.navchips a:hover{border-color:var(--gold2);box-shadow:0 0 14px rgba(232,182,76,.45);color:var(--gold2)}
+.navchips svg{width:13px;height:13px;color:var(--gold2)}
+/* ═════════ पोथी-पृष्ठ (शीट) ═════════ */
+main{max-width:1180px;margin:0 auto;padding:10px 16px 30px}
+.sheet{position:relative;background:linear-gradient(175deg,var(--sheet1),var(--sheet2));border:2px solid var(--line2);outline:1px solid var(--line);outline-offset:5px;border-radius:14px;box-shadow:var(--shadow);padding:clamp(16px,3.4vw,42px);margin:26px 0}
+.corner{position:absolute;width:44px;height:44px;color:var(--goldD);opacity:.85;pointer-events:none}
+.corner.tl{top:8px;left:8px}.corner.tr{top:8px;right:8px;transform:scaleX(-1)}.corner.bl{bottom:8px;left:8px;transform:scaleY(-1)}.corner.br{bottom:8px;right:8px;transform:scale(-1)}
+.ch-band{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:16px 18px;border-radius:12px;background:linear-gradient(120deg,var(--sceneA),var(--sceneB));border:1px solid var(--goldD);color:#f4e7c6;box-shadow:inset 0 0 0 1px rgba(232,182,76,.35)}
+.ch-medal{flex:0 0 auto;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ffe9ad,var(--gold) 55%,var(--goldD));color:#3a2a08;font-weight:900;font-size:1.5rem;border:2px solid #8a6a1c;box-shadow:0 4px 12px rgba(0,0,0,.4);font-family:Georgia,serif}
+.ch-titles{flex:1 1 300px;min-width:0}
+.ch-titles h2{font-size:clamp(1.15rem,2.6vw,1.7rem);color:var(--gold2);line-height:1.5}
+.ch-titles .en{font-family:Georgia,serif;font-style:italic;color:#cfd6f2;font-size:.95rem;margin-top:3px}
+.page-stamp{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:2px dashed var(--gold);border-radius:10px;color:var(--gold2);font-weight:800;font-size:.9rem;background:rgba(232,182,76,.08);transform:rotate(-2deg)}
+.page-stamp svg{width:16px;height:16px}
+.intro{margin:20px 0 6px}
+/* द्विभाषी ग्रिड — ज़ूम/छोटे पर्दे पर अपने-आप एक कॉलम */
+.bi{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px 26px}
+.bi>*{min-width:0;max-width:100%}
+.hi{font-weight:500}
+.hi strong{color:var(--head);font-weight:800}
+.en{font-family:Georgia,'Times New Roman',serif;color:var(--en);font-size:.93em;line-height:1.75}
+.en b,.en strong{color:var(--head)}
+/* ═════════ दृश्य-फ्रेम ═════════ */
+.scene{position:relative;margin:20px 0;border-radius:14px;border:2px solid var(--goldD);box-shadow:inset 0 0 0 1px rgba(232,182,76,.4),0 8px 22px rgba(6,10,30,.35);overflow:hidden;background:linear-gradient(160deg,var(--sceneA),var(--sceneB))}
+.scene .base{display:block;width:100%;height:auto}
+.fl{position:absolute;pointer-events:none}
+.fl svg{display:block;width:100%;height:auto}
+.scene3d{perspective:1100px}
+.scene3d .scene{transform:rotateX(4deg);transform-origin:50% 100%;animation:breath 13s ease-in-out infinite alternate}
+.hero-cap{margin:12px 2px 0;font-size:.92rem;color:var(--soft);text-align:center;font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;justify-content:center}
+.lg{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--chipBg);border:1px solid var(--chipLn);font-size:.83rem;font-weight:600;transition:box-shadow .25s,border-color .25s}
+.lg:hover{border-color:var(--gold2);box-shadow:0 0 12px rgba(232,182,76,.5)}
+.lg .n{flex:0 0 auto;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold2),var(--goldD));color:#2c1f06;font-size:.72rem;font-weight:900;font-family:Georgia,serif}
+/* ═════════ अनुभाग ═════════ */
+.sec{margin-top:34px}
+.sec-head{position:relative;display:flex;align-items:center;gap:14px;padding:14px 18px 16px;border-radius:12px 12px 4px 4px;background:linear-gradient(120deg,var(--sceneA),var(--sceneB));border:1px solid var(--goldD);color:#f2e6c8;overflow:hidden}
+.sec-head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:radial-gradient(circle at 8px -3px,transparent 7px,var(--gold) 7.5px,var(--gold) 9px,transparent 9.5px);background-size:16px 8px;opacity:.9}
+.sec-num{flex:0 0 auto;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ffe9ad,var(--gold) 60%,var(--goldD));color:#3a2a08;font-weight:900;font-size:1.25rem;font-family:Georgia,serif;border:2px solid #8a6a1c}
+.sec-head h2{flex:1 1 240px;min-width:0;font-size:clamp(1.05rem,2.3vw,1.45rem);color:var(--gold2);line-height:1.5}
+.sec-head .sec-en{display:block;font-family:Georgia,serif;font-style:italic;font-weight:400;font-size:.82rem;color:#cfd6f2;margin-top:2px}
+.sec-ico{flex:0 0 auto;width:34px;height:34px;color:var(--gold2);animation:mkSway 4s ease-in-out infinite alternate}
+.sweep{position:absolute;left:18px;right:18px;bottom:10px;height:2px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);transform:scaleX(1);transform-origin:left}
+html.js .sweep{transform:scaleX(0);transition:transform 1.1s ease .1s}
+html.js .lit .sweep{transform:scaleX(1)}
+/* ═════════ बिंदु-सूची (हिलते राजस्थानी मार्कर) ═════════ */
+.points{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:12px}
+.pt{position:relative;padding:14px 16px 14px 50px;background:var(--sheet1);border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:10px;transition:box-shadow .3s,border-color .3s}
+.pt:hover{border-color:var(--gold2);box-shadow:0 0 0 1px rgba(242,193,78,.5),0 0 18px rgba(232,182,76,.4)}
+.mk{position:absolute;left:14px;top:16px;width:21px;height:21px;color:var(--goldD);animation:mkSway 3.4s ease-in-out infinite alternate}
+li:nth-child(2n)>.mk{animation-delay:.7s}li:nth-child(3n)>.mk{animation-delay:1.3s}li:nth-child(5n)>.mk{animation-delay:2s}
+html[data-theme="night"] .mk{color:var(--gold2)}
+/* विशेष बॉक्स */
+.box{position:relative;padding:14px 16px 14px 50px;border-radius:10px;border:1px dashed;transition:box-shadow .3s}
+.box .mk{animation:mkSway 3s ease-in-out infinite alternate}
+.box-tag{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:.8rem;letter-spacing:.05em;padding:3px 12px;border-radius:999px;margin-bottom:8px;border:1px solid}
+.corr{background:var(--corrBg);border-color:var(--corrLn);color:var(--corrInk)}
+.corr .mk,.corr .box-tag{color:var(--corrInk)}
+.corr .box-tag{border-color:var(--corrLn);background:rgba(217,164,65,.16)}
+.corr .hi strong{color:var(--corrInk)}
+.corr .en{color:var(--corrInk);opacity:.92}
+.corr-foot{margin-top:10px;padding-top:8px;border-top:1px dashed var(--corrLn);font-size:.82rem;font-style:italic;display:block}
+.trick{background:var(--trickBg);border-color:var(--trickLn);color:var(--trickInk)}
+.trick .mk,.trick .box-tag{color:var(--trickInk)}
+.trick .box-tag{border-color:var(--trickLn);background:rgba(47,154,110,.14)}
+.trick .rhyme{font-family:'Noto Serif Devanagari','Mangal',serif;font-weight:800;font-size:1.06rem;line-height:1.7}
+.trick .en{color:var(--trickInk);opacity:.9}
+.extra{background:var(--extraBg);border-color:var(--extraLn);color:var(--extraInk)}
+.extra .mk,.extra .box-tag{color:var(--extraInk)}
+.extra .box-tag{border-color:var(--extraLn);background:rgba(74,111,196,.14)}
+.extra .en{color:var(--extraInk);opacity:.9}
+.extra .hi strong{color:var(--extraInk)}
+/* साका उप-खंड */
+.saka{padding:16px;border-radius:12px;background:linear-gradient(160deg,rgba(245,158,11,.12),rgba(232,182,76,.05));border:1px solid var(--saff)}
+html[data-theme="night"] .saka{background:linear-gradient(160deg,rgba(245,158,11,.14),rgba(232,182,76,.05))}
+.saka-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.year{flex:0 0 auto;padding:6px 14px;border-radius:10px;background:linear-gradient(135deg,var(--saff),var(--goldD));color:#2c1f06;font-weight:900;font-family:Georgia,serif;font-size:1.05rem;border:1px solid #8a6a1c;box-shadow:0 3px 10px rgba(176,118,42,.4)}
+.saka-head h3{font-size:1.08rem;color:var(--head)}
+.saka .points{margin-top:6px}
+.saka .pt{background:var(--sheet1)}
+/* विभाजक */
+.divider{display:flex;align-items:center;gap:12px;margin:30px 0 4px;color:var(--goldD)}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line2),transparent)}
+.divider svg{width:22px;height:22px;animation:mkSway 4.2s ease-in-out infinite alternate}
+/* ═════════ आमंत्रण पृष्ठ ═════════ */
+.promo{text-align:center}
+.promo h2{color:var(--head);font-size:clamp(1.2rem,2.6vw,1.65rem);margin-bottom:6px}
+.promo .lead{font-weight:700;color:var(--head);font-size:1.05rem;margin:12px 0 2px}
+.promo .lead-en{font-family:Georgia,serif;font-style:italic;color:var(--en);font-size:.93rem}
+.promo .mantra{font-family:'Noto Serif Devanagari','Mangal',serif;font-weight:800;font-size:1.12rem;color:var(--head);margin-top:14px;line-height:1.8}
+.promo .mantra-en{font-family:Georgia,serif;font-style:italic;color:var(--en);font-size:.92rem;margin-top:4px}
+.sub-btn{position:relative;display:inline-flex;align-items:center;gap:10px;margin:18px auto 6px;padding:13px 34px;border-radius:999px;background:linear-gradient(135deg,var(--gold2),var(--saff));color:var(--btnInk);font-weight:900;font-size:1.08rem;text-decoration:none;border:2px solid #8a6a1c;box-shadow:0 6px 20px rgba(232,182,76,.45);overflow:hidden;transition:box-shadow .3s,filter .3s}
+.sub-btn:hover{color:var(--btnInk);filter:brightness(1.07);box-shadow:0 8px 28px rgba(242,193,78,.65)}
+.sub-btn::after{content:"";position:absolute;top:0;bottom:0;width:46%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);animation:shine 3.6s ease-in-out infinite}
+.sub-btn svg{width:22px;height:22px;animation:bob 1.6s ease-in-out infinite alternate}
+.daily{font-weight:800;color:var(--bronze);margin-top:8px}
+html[data-theme="night"] .daily{color:var(--gold2)}
+.pchips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+.pchip{padding:8px 16px;border-radius:999px;background:var(--chipBg);border:1px solid var(--chipLn);font-weight:700;font-size:.92rem;transition:box-shadow .25s}
+.pchip:hover{box-shadow:0 0 14px rgba(232,182,76,.5)}
+.tipbox{margin:16px auto;max-width:860px;text-align:start;padding:13px 16px;border-radius:10px;background:var(--extraBg);border:1px solid var(--extraLn);color:var(--extraInk);font-size:.92rem}
+.tipbox .en{color:var(--extraInk)}
+.social{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:16px 0}
+.soc{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:12px;border:1px solid var(--chipLn);background:var(--chipBg);color:var(--ink);text-decoration:none;font-weight:700;font-size:.88rem;transition:box-shadow .25s,border-color .25s}
+.soc:hover{border-color:var(--gold2);box-shadow:0 0 16px rgba(232,182,76,.5);color:var(--head)}
+.soc svg{width:18px;height:18px;color:var(--goldD)}
+html[data-theme="night"] .soc svg{color:var(--gold2)}
+.backup{display:block;margin:10px auto;max-width:860px;padding:13px 16px;border-radius:12px;background:linear-gradient(120deg,rgba(232,182,76,.16),rgba(245,158,11,.08));border:1px dashed var(--goldD);color:var(--ink);text-decoration:none;font-weight:700;transition:box-shadow .25s}
+.backup:hover{box-shadow:0 0 18px rgba(232,182,76,.5);color:var(--head)}
+.backup .en{display:block;font-weight:400}
+.warnbox{margin:16px auto;max-width:900px;text-align:start;padding:13px 16px;border-radius:10px;background:var(--corrBg);border:1px solid var(--corrLn);color:var(--corrInk);font-size:.92rem}
+.warnbox .en{color:var(--corrInk)}
+/* ═════════ फुटर ═════════ */
+.foot{max-width:1180px;margin:0 auto 40px;padding:0 16px}
+.foot-inner{background:linear-gradient(160deg,var(--sceneA),var(--sceneB));border:1px solid var(--goldD);border-radius:14px;padding:22px;color:#e9dfc2;box-shadow:var(--shadow)}
+.foot-inner .en{color:#c4cdec}
+.foot-inner a{color:var(--gold2)}
+.foot-diyas{display:flex;justify-content:center;gap:22px;margin-bottom:14px;color:var(--gold2)}
+.foot-diyas svg{width:30px;height:30px}
+.foot-diyas .flick{animation:flick 1.5s ease-in-out infinite alternate;transform-origin:50% 90%}
+.foot-note{font-size:.92rem;margin-top:12px;padding-top:12px;border-top:1px dashed rgba(232,182,76,.5)}
+/* ऊपर-जाएँ बटन */
+.toTop{position:fixed;right:18px;bottom:18px;z-index:50;width:52px;height:52px;border-radius:50%;border:2px solid #8a6a1c;background:linear-gradient(135deg,var(--gold2),var(--goldD));color:#2c1f06;cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.4);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s,transform .3s,visibility .3s}
+.toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toTop:hover{filter:brightness(1.08)}
+.toTop svg{width:22px;height:22px}
+/* ═════════ कीफ्रेम्स (केवल transform/opacity — हल्का) ═════════ */
+@keyframes mkSway{from{transform:rotate(-7deg) translateY(-1px)}to{transform:rotate(7deg) translateY(1.5px)}}
+@keyframes bob{from{transform:translateY(-2px)}to{transform:translateY(2px)}}
+@keyframes drift{from{transform:translate(-26px,-12px)}to{transform:translate(26px,14px)}}
+@keyframes floatY{from{transform:translateY(-9px) rotate(-6deg)}to{transform:translateY(9px) rotate(6deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinRev{to{transform:rotate(-360deg)}}
+@keyframes flick{from{transform:scaleY(.9) scaleX(.96)}to{transform:scaleY(1.14) scaleX(1.04)}}
+@keyframes glowP{from{opacity:.35}to{opacity:.95}}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.18)}}
+@keyframes rise{0%{transform:translateY(8px);opacity:0}25%{opacity:.95}100%{transform:translateY(-30px);opacity:0}}
+@keyframes wave{from{transform:skewX(-7deg)}to{transform:skewX(8deg)}}
+@keyframes shimmer{from{opacity:.12}to{opacity:.5}}
+@keyframes sail{from{transform:translateX(-26px)}to{transform:translateX(42px)}}
+@keyframes fly{from{transform:translateX(-120%)}to{transform:translateX(760%)}}
+@keyframes armSwing{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(15deg)}}
+@keyframes stoneFly{0%{transform:translate(0,0);opacity:0}12%{opacity:1}55%{transform:translate(120px,-74px);opacity:1}100%{transform:translate(230px,26px);opacity:0}}
+@keyframes glint{0%{transform:translateX(-46px);opacity:0}30%{opacity:.85}100%{transform:translateX(66px);opacity:0}}
+@keyframes shine{0%{left:-60%}55%,100%{left:130%}}
+@keyframes breath{from{transform:rotateX(4deg) scale(1)}to{transform:rotateX(4deg) scale(1.008)}}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+@keyframes emberRise{0%{transform:translateY(4px) scale(.9);opacity:0}30%{opacity:.9}100%{transform:translateY(-34px) scale(1.1);opacity:0}}
+.no-anim *,.no-anim *::before,.no-anim *::after{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}}
+/* ═════════ उत्तरदायी (ज़ूम-मित्र) ═════════ */
+@media (max-width:1024px){.orn{display:none}.scene3d .scene{transform:none;animation:none}}
+@media (max-width:900px){.sec-ico{display:none}.ch-band{gap:12px}.masthead h1{letter-spacing:0}}
+@media (max-width:600px){:root{--fs:16px}.bi{grid-template-columns:1fr}.pt,.box{padding-left:44px}.mk{left:11px;width:19px;height:19px}.corner{width:30px;height:30px}.ch-medal{width:50px;height:50px;font-size:1.15rem}.page-stamp{transform:none}.controls{gap:8px}.glow{display:none}.legend{justify-content:flex-start}}
+/* ═════════ प्रिंट / PDF ═════════ */
+@media print{
+ *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;animation:none!important;transition:none!important}
+ html,body{background:#fff!important;overflow:visible}
+ .bg,.glow,.orn,.controls,.toTop,.navchips,.toran{display:none!important}
+ .masthead{color:#3a2a08}
+ .masthead h1,.welcome,.osho{color:#8a6a1c;text-shadow:none}
+ .masthead .subEn{color:#5c5340}
+ .sheet{box-shadow:none;outline-offset:3px;margin:14px 0;break-inside:auto}
+ .pt,.box,.sec-head,.scene,.ch-band,.legend,.saka-head,.tipbox,.warnbox,.backup,.foot-inner{break-inside:avoid}
+ #sheet422{break-before:page}
+ .scene3d .scene{transform:none}
+ html.js .sweep{transform:scaleX(1)!important}
+ .fl{display:none}
+ a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ═════════ राजस्थानी प्रतीक-स्प्राइट ═════════ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-paisley" viewBox="0 0 24 24"><path fill="currentColor" d="M13.2 2C8 5 5 9.4 5 14a7 7 0 0 0 14 0c0-4.2-3.1-5.4-3.1-8.2 0-1.8-1-3-2.7-3.8z"/><circle cx="12" cy="14.4" r="2.5" fill="none" stroke="#fff8e6" stroke-width="1.4"/></symbol>
+<symbol id="i-lotus" viewBox="0 0 24 24"><path fill="currentColor" d="M12 4c1.8 2.2 2.7 4.4 2.7 6.6 0 1.5-.9 2.9-2.7 3.9-1.8-1-2.7-2.4-2.7-3.9C9.3 8.4 10.2 6.2 12 4zM5 8.6c2.5.6 4.3 1.8 5.4 3.6.7 1.2.8 2.6.2 4.2-2-.2-3.5-1-4.4-2.4C5.3 12.6 4.9 10.8 5 8.6zm14 0c.1 2.2-.3 4-1.2 5.4-.9 1.4-2.4 2.2-4.4 2.4-.6-1.6-.5-3 .2-4.2 1.1-1.8 2.9-3 5.4-3.6zM3.5 15.5c2.7 1.9 5.5 2.9 8.5 2.9s5.8-1 8.5-2.9c-1.3 3.4-4.2 5.1-8.5 5.1s-7.2-1.7-8.5-5.1z"/></symbol>
+<symbol id="i-diamond" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5 22.5 12 12 22.5 1.5 12z"/><path fill="none" stroke="#fff8e6" stroke-width="1.5" d="M12 6.2 17.8 12 12 17.8 6.2 12z"/><circle cx="12" cy="12" r="1.8" fill="#fff8e6"/></symbol>
+<symbol id="i-sword" viewBox="0 0 24 24"><path fill="currentColor" d="M19.5 2 21 3.5 11.6 15l-2.1-2.1zM8.2 13.9l1.9 1.9-1.5 1.5 1.2 1.2-1.4 1.4-1.2-1.2-1.6 1.6-2-2 1.6-1.6-1.2-1.2 1.4-1.4 1.2 1.2z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.8 20.5 5v6.2c0 5.2-3.6 8.9-8.5 11-4.9-2.1-8.5-5.8-8.5-11V5z"/><path fill="none" stroke="#fff8e6" stroke-width="1.5" d="M12 5.4v13M7 9.5h10"/></symbol>
+<symbol id="i-crown" viewBox="0 0 24 24"><path fill="currentColor" d="M3 18.5h18l-1.8-9.3-4.4 3.4L12 5.4l-2.8 7.2-4.4-3.4z"/><circle cx="12" cy="3.6" r="1.6" fill="currentColor"/><rect x="3" y="19.6" width="18" height="2" rx="1" fill="currentColor"/></symbol>
+<symbol id="i-quill" viewBox="0 0 24 24"><path fill="currentColor" d="M20.5 3c-6.5.6-11 3.4-13.4 8.4-1 2.1-1.5 4.4-1.6 6.9l1.6 1.5c2.4-.2 4.6-.8 6.6-1.9 4.8-2.5 7.3-7.4 6.8-14.9zM6.8 17.2C8.6 12 12 8.4 17 6.4c-1.4 5.4-4.6 9-10.2 10.8z"/><path fill="currentColor" d="M4.4 19.6 3 22.4l1.4.6 1.5-2.6z"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2c.9 0 1.6.7 1.6 1.6v.7c3 .7 5.2 3.3 5.2 6.5v4.4l1.8 2.6H3.4l1.8-2.6V11c0-3.2 2.2-5.8 5.2-6.5v-.7c0-.9.7-1.6 1.6-1.6z"/><path fill="currentColor" d="M9.8 19.4h4.4a2.2 2.2 0 0 1-4.4 0z"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 2.7 6.3 6.8.5-5.2 4.4 1.6 6.6L12 16.2 6.1 19.8l1.6-6.6L2.5 8.8l6.8-.5z"/></symbol>
+<symbol id="i-sparkle" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5c.9 5.4 3.1 8.5 10.5 10.5-7.4 2-9.6 5.1-10.5 10.5C11.1 17.1 8.9 14 1.5 12 8.9 10 11.1 6.9 12 1.5z"/></symbol>
+<symbol id="i-stamp" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2.2"/><path fill="currentColor" d="M12 7.2c1.9 0 3.1 1.3 3.1 3 0 1.2-.7 2-1.4 2.9-.5.6-.8 1.1-.9 1.9h-1.6c-.1-.8-.4-1.3-.9-1.9-.7-.9-1.4-1.7-1.4-2.9 0-1.7 1.2-3 3.1-3zM8.6 16.4h6.8v1.8H8.6z"/></symbol>
+<symbol id="i-diya" viewBox="0 0 24 24"><path fill="currentColor" d="M3 14.5h18c-.6 3.6-4.4 5.6-9 5.6s-8.4-2-9-5.6z"/><path fill="currentColor" d="M12 4.2c1.5 2 2.3 3.5 2.3 4.9A2.3 2.3 0 0 1 12 11.4a2.3 2.3 0 0 1-2.3-2.3c0-1.4.8-2.9 2.3-4.9z"/></symbol>
+<symbol id="i-mountain" viewBox="0 0 24 24"><path fill="currentColor" d="m8.5 5 6 10.4L17 12l5 8.5H2z"/><circle cx="17.5" cy="5.5" r="2.3" fill="currentColor"/></symbol>
+<symbol id="i-gate" viewBox="0 0 24 24"><path fill="currentColor" d="M4 21V9.5C4 5.9 7.6 3 12 3s8 2.9 8 6.5V21h-4.6v-9.8c0-1.9-1.5-3.4-3.4-3.4s-3.4 1.5-3.4 3.4V21z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5.6C10 4.2 7.4 3.6 4 3.6v14.8c3.4 0 6 .6 8 2 2-1.4 4.6-2 8-2V3.6c-3.4 0-6 .6-8 2zm0 2.1c1.6-1 3.7-1.6 6.2-1.7v10.9c-2.5.1-4.6.7-6.2 1.7z"/></symbol>
+<symbol id="i-camel" viewBox="0 0 24 24"><path fill="currentColor" d="M3.4 19.5h1.8l.7-4.2 1.5 1.2.5 3h1.8l.3-4.6h4.4l.4 4.6h1.8l.5-3.2 1.3-1 .6 4.2h1.8l-.8-6.4c.9-.7 1.4-1.7 1.4-2.9V6.4l1.6-.7-.5-1.7-2.6.6c-.8.2-1.3.9-1.3 1.7v3.2c-.4-.3-.9-.5-1.5-.5-.9-1.6-2-2.4-3.2-2.4s-2.2.8-3 2.3c-.8-1.5-1.8-2.3-3-2.3-1.9 0-3.4 1.9-3.7 4.7z"/></symbol>
+<symbol id="i-safa" viewBox="0 0 24 24"><path fill="currentColor" d="M4 14.5C4 9.8 7.6 6 12 6s8 3.8 8 8.5c-2.4-1.6-5-2.4-8-2.4s-5.6.8-8 2.4z"/><path fill="currentColor" d="M3.2 16.4c2.7-1.9 5.6-2.8 8.8-2.8s6.1.9 8.8 2.8l-1 2.2c-2.4-1.5-5-2.2-7.8-2.2s-5.4.7-7.8 2.2zM12 3l1.6 2.4h-3.2z"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="currentColor"/><path fill="#fff8e6" d="M9.6 7.6v8.8l7.4-4.4z"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.5" fill="currentColor"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.9-1.2A9.5 9.5 0 1 0 12 2.5zm4.9 13.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a13 13 0 0 1-5.9-5.1c-.4-.7-.7-1.5-.7-2.2 0-.8.4-1.5.8-1.9.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.4 0 .6l-.4.6-.3.3c-.1.1-.2.3-.1.5.2.4.8 1.3 1.6 2 .9.8 1.7 1.1 2.1 1.3.2.1.4.1.5-.1l.8-1c.2-.2.3-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></symbol>
+<symbol id="i-plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 3.2 2.9 10.6c-.8.3-.8 1.4 0 1.7l4.6 1.5 1.7 5.4c.2.7 1.1.9 1.6.3l2.4-2.6 4.6 3.4c.6.4 1.4.1 1.6-.6l3.2-15.2c.2-.8-.6-1.5-1.1-1.3zM8.9 13.9l9.3-6.9-7.3 8-.3 3z"/></symbol>
+<symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.6" fill="currentColor"/><circle cx="6" cy="19" r="2.6" fill="currentColor"/><circle cx="18" cy="8" r="2.6" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="2.2" d="M6 7.6v8.8M18 10.6c0 4-4 4.6-7.5 5.2"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path fill="currentColor" d="M7 3h10v4H7zM4 8.5h16a2 2 0 0 1 2 2V16h-4v5H6v-5H2v-5.5a2 2 0 0 1 2-2zM8 14h8v5H8z"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path fill="currentColor" d="M12 4 3.5 13h5v7h7v-7h5z"/></symbol>
+<symbol id="i-chakra" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path stroke="currentColor" stroke-width="1.6" d="M12 2.6v18.8M2.6 12h18.8M5.4 5.4l13.2 13.2M18.6 5.4 5.4 18.6"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" d="M6 2.5v19"/><path fill="currentColor" d="M7 3.5h12l-3.4 3.5L19 10.5H7z"/></symbol>
+<symbol id="i-corner" viewBox="0 0 44 44"><path fill="none" stroke="currentColor" stroke-width="2" d="M2 42C2 20 20 2 42 2"/><path fill="currentColor" d="M10 34c-3-6 0-12 6-13 4-.8 5-3 4.6-6 4 2 5 6 3 9-1.6 2.4-4.5 2.6-6 5-1.2 2-1 4.6.4 7-3 .6-6-.6-8-2z"/><circle cx="7" cy="37" r="2" fill="currentColor"/><circle cx="37" cy="7" r="2" fill="currentColor"/></symbol>
+</defs>
+</svg>
+
+<!-- पृष्ठभूमि -->
+<div class="bg" aria-hidden="true"></div>
+<div class="glow g1" aria-hidden="true"></div>
+<div class="glow g2" aria-hidden="true"></div>
+<span class="orn o1" aria-hidden="true"><svg><use href="#i-paisley"/></svg></span>
+<span class="orn o2" aria-hidden="true"><svg><use href="#i-lotus"/></svg></span>
+<span class="orn o3" aria-hidden="true"><svg><use href="#i-sparkle"/></svg></span>
+
+<!-- ═════════ शीर्ष-दरबार (स्क्रॉल के साथ ऊपर जाता है) ═════════ -->
+<header class="masthead" id="top">
+<svg class="toran" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true">
+<defs><pattern id="toranP" width="60" height="44" patternUnits="userSpaceOnUse">
+<path d="M0 4 Q30 16 60 4" fill="none" stroke="#e8b64c" stroke-width="2"/>
+<path d="M14 8c-4 8-2 14 3 18 5-4 7-10 3-18z" fill="#178a63"/>
+<path d="M40 8c-4 8-2 14 3 18 5-4 7-10 3-18z" fill="#f59e0b"/>
+<circle cx="30" cy="16" r="3.4" fill="#f2c14e"/><path d="M30 19v7" stroke="#e8b64c" stroke-width="1.6"/><circle cx="30" cy="29" r="2.6" fill="#e8b64c"/>
+</pattern></defs>
+<rect width="1200" height="44" fill="url(#toranP)"/>
+</svg>
+<div class="welcome"><svg aria-hidden="true"><use href="#i-paisley"/></svg>॥ पधारो म्हारे देस ॥<svg aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-paisley"/></svg></div>
+<div><span class="osho"><svg aria-hidden="true"><use href="#i-chakra"/></svg>Osho Series</span></div>
+<h1>कोटा संभाग के ऐतिहासिक किले — संपूर्ण अध्ययन नोट्स</h1>
+<p class="subEn">(Kota Division Forts — Complete Study Notes)</p>
+<div class="meta-row">
+<span class="presenter"><svg aria-hidden="true"><use href="#i-quill"/></svg>प्रस्तुतकर्ता :- अभिषेक</span>
+<a class="yt-btn" href="http://www.youtube.com/@Reading_with__Abhishek" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg>Reading with Abhishek (YouTube)</a>
+</div>
+<div class="controls" role="group" aria-label="डिज़ाइन नियंत्रण">
+<span class="ctl-label">शाही थीम :</span>
+<button type="button" class="theme-btn" data-set-theme="darbar" aria-pressed="true"><span class="sw" style="background:linear-gradient(135deg,#1d2b60,#e8b64c)"></span>शाही दरबार</button>
+<button type="button" class="theme-btn" data-set-theme="pothi" aria-pressed="false"><span class="sw" style="background:linear-gradient(135deg,#dfc796,#7a4a12)"></span>स्वर्ण पोथी</button>
+<button type="button" class="theme-btn" data-set-theme="emerald" aria-pressed="false"><span class="sw" style="background:linear-gradient(135deg,#175243,#e8b64c)"></span>पन्ना महल</button>
+<button type="button" class="theme-btn" data-set-theme="night" aria-pressed="false"><span class="sw" style="background:linear-gradient(135deg,#070d22,#3f6fd0)"></span>नीलम रात्रि</button>
+<button type="button" class="ctl" id="fontMinus" aria-label="अक्षर छोटे करें">A−</button>
+<button type="button" class="ctl" id="fontPlus" aria-label="अक्षर बड़े करें">A+</button>
+<button type="button" class="ctl" id="animToggle" aria-pressed="false"><svg aria-hidden="true"><use href="#i-sparkle"/></svg><span>एनिमेशन : चालू</span></button>
+<button type="button" class="ctl" id="printBtn"><svg aria-hidden="true"><use href="#i-print"/></svg>प्रिंट / PDF</button>
+</div>
+<nav class="navchips" aria-label="अध्याय सूची">
+<a href="#sheet421"><svg aria-hidden="true"><use href="#i-diamond"/></svg>अध्याय 1 · गागरोन</a>
+<a href="#sec1"><svg aria-hidden="true"><use href="#i-mountain"/></svg>उत्पत्ति व भूगोल</a>
+<a href="#sec2"><svg aria-hidden="true"><use href="#i-gate"/></svg>द्वार व यंत्र</a>
+<a href="#promo"><svg aria-hidden="true"><use href="#i-play"/></svg>चैनल आमंत्रण</a>
+<a href="#sheet422"><svg aria-hidden="true"><use href="#i-diamond"/></svg>अध्याय 2</a>
+<a href="#sec4"><svg aria-hidden="true"><use href="#i-sword"/></svg>दो साके</a>
+<a href="#sec5"><svg aria-hidden="true"><use href="#i-crown"/></svg>शासक व UNESCO</a>
+<a href="#sec6"><svg aria-hidden="true"><use href="#i-book"/></svg>अमर ग्रंथ</a>
+</nav>
+</header>
+
+<main>
+<!-- ═════════════════ पृष्ठ 421 ═════════════════ -->
+<section class="sheet" id="sheet421">
+<svg class="corner tl" aria-hidden="true"><use href="#i-corner"/></svg><svg class="corner tr" aria-hidden="true"><use href="#i-corner"/></svg><svg class="corner bl" aria-hidden="true"><use href="#i-corner"/></svg><svg class="corner br" aria-hidden="true"><use href="#i-corner"/></svg>
+
+<div class="ch-band">
+<span class="ch-medal">1</span>
+<div class="ch-titles">
+<h2>अध्याय 1 : गागरोन का किला — जिला झालावाड़ (कोटा संभाग)</h2>
+<p class="en">Chapter 1: Gagron Fort — Jhalawar District (Kota Division)</p>
+</div>
+<span class="page-stamp"><svg aria-hidden="true"><use href="#i-stamp"/></svg>पृष्ठ संख्या : 421</span>
+</div>
+
+<div class="intro bi">
+<p class="hi">प्रिय विद्यार्थियों, आज हम कोटा संभाग के अंतर्गत आने वाले झालावाड़ जिले की गौरवशाली धरोहर और भारत के सर्वश्रेष्ठ 'जल दुर्ग' — गागरोन के किले को बिल्कुल सरल और रोचक भाषा में समझेंगे।</p>
+<p class="en">Dear students, today we will understand in simple and engaging language the Gagron Fort, a glorious heritage of Jhalawar district under Kota division and India's finest 'Water Fort'.</p>
+</div>
+
+<!-- ═══ मुख्य भव्य दृश्य : गागरोन जल दुर्ग (सबसे भव्य चित्र) ═══ -->
+<div class="scene3d">
+<figure class="scene" role="img" aria-label="गागरोन जल दुर्ग — आहु व कालीसिंध के संगम पर चट्टान पर स्थित किला">
+<svg class="base" viewBox="0 0 960 560">
+<defs>
+<linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2560"/><stop offset=".55" stop-color="#3a3f8a"/><stop offset="1" stop-color="#e8a93e"/></linearGradient>
+<radialGradient id="hSun"><stop offset="0" stop-color="#fff6d0"/><stop offset=".55" stop-color="#f6c453"/><stop offset="1" stop-color="#f6c453" stop-opacity="0"/></radialGradient>
+<linearGradient id="hWL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a6fc8"/><stop offset="1" stop-color="#1a3c7c"/></linearGradient>
+<linearGradient id="hWR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22a0a6"/><stop offset="1" stop-color="#0f5f66"/></linearGradient>
+<linearGradient id="hWM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4da8"/><stop offset="1" stop-color="#122a5e"/></linearGradient>
+<linearGradient id="hRock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a7b4a"/><stop offset="1" stop-color="#5d4526"/></linearGradient>
+<linearGradient id="hWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efd7a2"/><stop offset="1" stop-color="#c9a869"/></linearGradient>
+<linearGradient id="hBank" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26503c"/><stop offset="1" stop-color="#12241d"/></linearGradient>
+</defs>
+<rect width="960" height="352" fill="url(#hSky)"/>
+<circle cx="120" cy="52" r="1.8" fill="#f6e7c2" opacity=".8"/><circle cx="250" cy="34" r="1.4" fill="#f6e7c2" opacity=".7"/><circle cx="420" cy="60" r="1.6" fill="#f6e7c2" opacity=".75"/><circle cx="560" cy="30" r="1.4" fill="#f6e7c2" opacity=".6"/><circle cx="660" cy="72" r="1.7" fill="#f6e7c2" opacity=".7"/>
+<circle cx="788" cy="118" r="58" fill="url(#hSun)"/><circle cx="788" cy="118" r="30" fill="#f9d878"/>
+<path d="M0 322 90 268 170 300 260 252 340 296 430 262 520 300 640 250 760 292 860 258 960 300V352H0Z" fill="#262f66" opacity=".92"/>
+<g stroke="#e8b64c" fill="none" stroke-width="2.4" opacity=".95"><path d="M56 96c-10-14-6-34 8-42M116 96c10-14 6-34-8-42"/><path d="M60 88c-8-8-8-20-2-28M112 88c8-8 8-20 2-28"/></g>
+<path d="m86 62 4.4 9.6 10.4 1-7.8 6.9 2.3 10.3L86 84.4l-9.3 5.4L79 79.5l-7.8-6.9 10.4-1z" fill="#f2c14e"/>
+<text x="86" y="126" text-anchor="middle" font-size="12" font-weight="700" fill="#f2c14e" font-family="Georgia,serif">UNESCO · 2013</text>
+<rect y="330" width="960" height="230" fill="url(#hWM)"/>
+<path d="M0 336C160 340 260 380 360 452L300 500C180 440 80 400 0 392Z" fill="url(#hWL)"/>
+<path d="M960 336C800 340 700 380 600 452L660 500C780 440 880 400 960 392Z" fill="url(#hWR)"/>
+<text x="120" y="352" font-size="15" font-weight="700" fill="#dbe9ff" font-family="'Noto Sans Devanagari','Mangal',sans-serif">आहु नदी</text>
+<text x="742" y="352" font-size="15" font-weight="700" fill="#d8f4f2" font-family="'Noto Sans Devanagari','Mangal',sans-serif">कालीसिंध नदी</text>
+<ellipse cx="480" cy="488" rx="92" ry="16" fill="none" stroke="#bfe3ff" stroke-width="2" opacity=".4"/>
+<ellipse cx="480" cy="488" rx="54" ry="9" fill="none" stroke="#bfe3ff" stroke-width="1.6" opacity=".35"/>
+<path d="M300 470C310 380 330 320 380 280L580 280C630 320 650 380 660 470C560 502 400 502 300 470Z" fill="url(#hRock)"/>
+<path d="M360 282 600 282 588 262 372 262Z" fill="#a9895a"/>
+<path d="M330 400c60 14 240 14 300 0M340 430c60 12 220 12 280 0M356 360c50 12 198 12 248 0" stroke="#3e2e16" stroke-width="2" fill="none" opacity=".4"/>
+<g opacity=".16" transform="translate(0,634.5) scale(1,-0.35)" fill="#f2d9a0"><rect x="372" y="238" width="216" height="26"/><rect x="462" y="206" width="36" height="34"/><path d="M556 238a16 16 0 0 1 32 0z"/><path d="M380 238 392 196 404 238Z"/></g>
+<rect x="372" y="238" width="216" height="26" fill="url(#hWall)"/>
+<g fill="#d9ba7e"><rect x="376" y="228" width="12" height="10"/><rect x="400" y="228" width="12" height="10"/><rect x="424" y="228" width="12" height="10"/><rect x="448" y="228" width="12" height="10"/><rect x="500" y="228" width="12" height="10"/><rect x="524" y="228" width="12" height="10"/><rect x="548" y="228" width="12" height="10"/><rect x="572" y="228" width="12" height="10"/></g>
+<circle cx="372" cy="252" r="14" fill="#b08d52"/><circle cx="588" cy="252" r="14" fill="#b08d52"/>
+<rect x="366" y="240" width="12" height="8" fill="#c9a869"/><rect x="582" y="240" width="12" height="8" fill="#c9a869"/>
+<path d="M402 264v-18a13 13 0 0 1 26 0v18z" fill="#6b4e26"/><path d="M470 264v-18a13 13 0 0 1 26 0v18z" fill="#6b4e26"/><path d="M538 264v-18a13 13 0 0 1 26 0v18z" fill="#6b4e26"/>
+<circle cx="415" cy="222" r="4.6" fill="#f2c14e"/><g stroke="#f2c14e" stroke-width="1.4"><path d="M415 214v-3M415 233v-3M407 222h-3M426 222h-3"/></g>
+<path d="M483 226c-3-2-4.4-4.4-4.4-7 1.6 0 3.2.6 4.4 1.8 1.2-1.2 2.8-1.8 4.4-1.8 0 2.6-1.4 5-4.4 7z" fill="#f2c14e"/>
+<path d="M551 226v-9m-5 3v-5m10 5v-5M546 215c0 3 2 5 5 5s5-2 5-5" stroke="#f2c14e" stroke-width="1.7" fill="none"/>
+<path d="M380 238 392 196 404 238Z" fill="#f4e6c2"/><path d="M384 224h16M387 212h10" stroke="#c9a869" stroke-width="1.6"/>
+<circle cx="392" cy="192" r="3.4" fill="#f2c14e"/><path d="M392 190v-18" stroke="#8a6a1c" stroke-width="2"/>
+<path d="M556 238a16 16 0 0 1 32 0z" fill="#f4e6c2"/><rect x="554" y="236" width="36" height="5" fill="#d9b97e"/>
+<path d="M577 214a7 7 0 1 1-6-10 8 8 0 1 0 6 10z" fill="#f2c14e"/>
+<rect x="462" y="206" width="36" height="34" fill="url(#hWall)"/><g fill="#d9ba7e"><rect x="464" y="198" width="8" height="8"/><rect x="476" y="198" width="8" height="8"/><rect x="488" y="198" width="8" height="8"/></g>
+<path d="M480 198v-30" stroke="#8a6a1c" stroke-width="2"/><path d="M588 238v-24" stroke="#8a6a1c" stroke-width="2"/>
+<path d="M0 470C60 452 120 470 150 560L0 560Z" fill="url(#hBank)"/><path d="M960 470C900 452 840 470 810 560L960 560Z" fill="url(#hBank)"/>
+<g fill="#2e5a40"><circle cx="46" cy="470" r="16"/><circle cx="86" cy="492" r="20"/><circle cx="24" cy="500" r="14"/><circle cx="912" cy="470" r="16"/><circle cx="874" cy="492" r="20"/><circle cx="936" cy="500" r="14"/></g>
+<g stroke="#cfe6ff" stroke-width="2" fill="none" opacity=".3" stroke-dasharray="12 16"><path d="M60 506q40 8 90 0t90 0"/><path d="M640 522q40 8 90 0t90 0"/><path d="M300 540q50 8 110 0t110 0"/></g>
+<g font-family="Georgia,serif" font-size="11.5" font-weight="700" text-anchor="middle">
+<g><circle cx="322" cy="352" r="10" fill="#f2c14e" stroke="#7a5310" stroke-width="1.5"/><text x="322" y="356" fill="#3a2a08">1</text></g>
+<g><circle cx="150" cy="372" r="10" fill="#f2c14e" stroke="#7a5310" stroke-width="1.5"/><text x="150" y="376" fill="#3a2a08">2</text></g>
+<g><circle cx="810" cy="372" r="10" fill="#f2c14e" stroke="#7a5310" stroke-width="1.5"/><text x="810" y="376" fill="#3a2a08">3</text></g>
+<g><circle cx="480" cy="492" r="10" fill="#f2c14e" stroke="#7a5310" stroke-width="1.5"/><text x="480" y="496" fill="#3a2a08">4</text></g>
+<g><circle cx="560" cy="274" r="10" fill="#f2c14e" stroke="#7a5310" stroke-width="1.5"/><text x="560" y="278" fill="#3a2a08">5</text></g>
+<g><circle cx="480" cy="188" r="10" fill="#f2c14e" stroke="#7a5310" stroke-width="1.5"/><text x="480" y="192" fill="#3a2a08">6</text></g>
+<g><circle cx="440" cy="252" r="10" fill="#f2c14e" stroke="#7a5310" stroke-width="1.5"/><text x="440" y="256" fill="#3a2a08">7</text></g>
+<g><circle cx="604" cy="224" r="10" fill="#f2c14e" stroke="#7a5310" stroke-width="1.5"/><text x="604" y="228" fill="#3a2a08">8</text></g>
+<g><circle cx="366" cy="212" r="10" fill="#f2c14e" stroke="#7a5310" stroke-width="1.5"/><text x="366" y="216" fill="#3a2a08">9</text></g>
+<g><circle cx="86" cy="144" r="10" fill="#f2c14e" stroke="#7a5310" stroke-width="1.5"/><text x="86" y="148" fill="#3a2a08">10</text></g>
+</g>
+</svg>
+<span class="fl" style="left:76.6%;top:8.5%;width:11.5%;animation:spin 48s linear infinite" aria-hidden="true"><svg viewBox="0 0 110 110"><g fill="none" stroke="#f2c14e" stroke-width="2" opacity=".85"><circle cx="55" cy="55" r="50" stroke-dasharray="6 8"/><g fill="#f2c14e" stroke="none"><path d="M55 2c3 8 3 14 0 20-3-6-3-12 0-20z"/><path d="M55 108c3-8 3-14 0-20-3 6-3 12 0 20z"/><path d="M2 55c8-3 14-3 20 0-6 3-12 3-20 0z"/><path d="M108 55c-8-3-14-3-20 0 6 3 12 3 20 0z"/><path d="M17.5 17.5c7.8 3.4 12 7.6 14.2 14.2-6.6-2.2-10.8-6.4-14.2-14.2z"/><path d="M92.5 92.5c-7.8-3.4-12-7.6-14.2-14.2 6.6 2.2 10.8 6.4 14.2 14.2z"/><path d="M92.5 17.5c-3.4 7.8-7.6 12-14.2 14.2 2.2-6.6 6.4-10.8 14.2-14.2z"/><path d="M17.5 92.5c3.4-7.8 7.6-12 14.2-14.2-2.2 6.6-6.4 10.8-14.2 14.2z"/></g></g></svg></span>
+<span class="fl" style="left:5%;top:5%;width:22%;animation:drift 34s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 200 60"><g fill="#f6e7c2" opacity=".8"><ellipse cx="60" cy="38" rx="52" ry="16"/><ellipse cx="110" cy="28" rx="44" ry="18"/><ellipse cx="150" cy="42" rx="40" ry="13"/></g></svg></span>
+<span class="fl" style="left:44%;top:12%;width:17%;animation:drift 44s ease-in-out infinite alternate-reverse" aria-hidden="true"><svg viewBox="0 0 200 60"><g fill="#f6e7c2" opacity=".65"><ellipse cx="60" cy="38" rx="52" ry="15"/><ellipse cx="115" cy="30" rx="46" ry="16"/></g></svg></span>
+<span class="fl" style="left:40.9%;top:27.5%;width:3%;transform-origin:left center;animation:wave 2.6s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 30 20"><path d="M0 2h27l-7 6 7 6H0z" fill="#f59e0b"/></svg></span>
+<span class="fl" style="left:50.1%;top:26.5%;width:3.4%;transform-origin:left center;animation:wave 2.2s .4s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 30 20"><path d="M0 2h27l-7 6 7 6H0z" fill="#f59e0b"/></svg></span>
+<span class="fl" style="left:61.4%;top:34.6%;width:2.8%;transform-origin:left center;animation:wave 2.9s .8s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 30 20"><path d="M0 2h27l-7 6 7 6H0z" fill="#f2c14e"/></svg></span>
+<span class="fl" style="top:7%;left:0;width:12%;animation:fly 46s linear infinite" aria-hidden="true"><svg viewBox="0 0 100 30"><path d="M10 18q8-10 16 0 8-10 16 0M62 10q6-8 12 0 6-8 12 0" stroke="#1c2450" stroke-width="2.6" fill="none"/></svg></span>
+<span class="fl" style="top:15%;left:0;width:9%;animation:fly 58s 6s linear infinite" aria-hidden="true"><svg viewBox="0 0 100 30"><path d="M20 16q7-9 14 0 7-9 14 0" stroke="#2a356e" stroke-width="2.4" fill="none"/></svg></span>
+<span class="fl" style="left:26%;top:81%;width:7%;animation:sail 26s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 80 60"><path d="M8 44h64l-10 12H18z" fill="#7a5310"/><path d="M40 8v34" stroke="#5d4526" stroke-width="3"/><path d="M42 10 66 34H42z" fill="#f6e7c2"/></svg></span>
+<span class="fl" style="left:37%;top:87%;width:2.6%" aria-hidden="true"><svg viewBox="0 0 26 26"><path d="M2 17h22c-.8 4.4-5.4 6.8-11 6.8S2.8 21.4 2 17z" fill="#b0762a"/><path class="hf" d="M13 4c2 2.6 3 4.6 3 6.4A3 3 0 0 1 13 13.4a3 3 0 0 1-3-3c0-1.8 1-3.8 3-6.4z" fill="#ffd97a" style="transform-origin:50% 88%;animation:flick 1.5s ease-in-out infinite alternate"/></svg></span>
+<span class="fl" style="left:50%;top:90%;width:2.6%" aria-hidden="true"><svg viewBox="0 0 26 26"><path d="M2 17h22c-.8 4.4-5.4 6.8-11 6.8S2.8 21.4 2 17z" fill="#b0762a"/><path d="M13 4c2 2.6 3 4.6 3 6.4A3 3 0 0 1 13 13.4a3 3 0 0 1-3-3c0-1.8 1-3.8 3-6.4z" fill="#ffd97a" style="transform-origin:50% 88%;animation:flick 1.7s .5s ease-in-out infinite alternate"/></svg></span>
+<span class="fl" style="left:63%;top:85%;width:2.6%" aria-hidden="true"><svg viewBox="0 0 26 26"><path d="M2 17h22c-.8 4.4-5.4 6.8-11 6.8S2.8 21.4 2 17z" fill="#b0762a"/><path d="M13 4c2 2.6 3 4.6 3 6.4A3 3 0 0 1 13 13.4a3 3 0 0 1-3-3c0-1.8 1-3.8 3-6.4z" fill="#ffd97a" style="transform-origin:50% 88%;animation:flick 1.4s .9s ease-in-out infinite alternate"/></svg></span>
+<span class="fl" style="left:8%;right:8%;top:84%;height:12%;background:linear-gradient(90deg,transparent,rgba(255,240,200,.4),transparent);animation:shimmer 5s ease-in-out infinite alternate" aria-hidden="true"></span>
+<span class="fl" style="left:39%;top:83.5%;width:22%;animation:glowP 4s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 200 40"><ellipse cx="100" cy="20" rx="92" ry="13" fill="none" stroke="#ffe9ad" stroke-width="2"/></svg></span>
+</figure>
+</div>
+<div class="legend">
+<span class="lg"><span class="n">1</span>विंध्याचल पर्वतमाला की चट्टान (Vindhyachal Rock)</span>
+<span class="lg"><span class="n">2</span>आहु नदी (Ahu River)</span>
+<span class="lg"><span class="n">3</span>कालीसिंध नदी (Kali Sindh)</span>
+<span class="lg"><span class="n">4</span>संगम : सामेल (Saamel)</span>
+<span class="lg"><span class="n">5</span>बिना नींव के कठोर चट्टान पर खड़ा दुर्ग (No Dug Foundation)</span>
+<span class="lg"><span class="n">6</span>गीध कराई (ऊँचा भाग)</span>
+<span class="lg"><span class="n">7</span>सूरजपोल • गणेशपोल • भैरवपोल</span>
+<span class="lg"><span class="n">8</span>मीठेशाह दरगाह</span>
+<span class="lg"><span class="n">9</span>मधुसूदन मंदिर</span>
+<span class="lg"><span class="n">10</span>UNESCO विश्व धरोहर (21 जून 2013)</span>
+</div>
+<p class="hero-cap">चित्र : आहु व कालीसिंध नदियों के संगम ('सामेल') पर बिना नींव के चट्टान पर स्थित गागरोन जल दुर्ग (2D/3D दृश्य)</p>
+
+<!-- ═══ अनुभाग 1 ═══ -->
+<section class="sec" id="sec1">
+<div class="sec-head"><span class="sec-num">1</span><h2>उत्पत्ति, नामकरण एवं अनोखी भौगोलिक स्थिति<span class="sec-en">1. Origin, Naming &amp; Unique Geographical Location</span></h2><svg class="sec-ico" aria-hidden="true"><use href="#i-mountain"/></svg><i class="sweep"></i></div>
+
+<figure class="scene" role="img" aria-label="आहु व कालीसिंध संगम का मानचित्र — 23 हेक्टेयर क्षेत्र, पाषाणकालीन उपकरण">
+<svg class="base" viewBox="0 0 800 300">
+<defs><linearGradient id="mBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c2652"/><stop offset="1" stop-color="#101736"/></linearGradient><linearGradient id="mAhu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a6fc8"/><stop offset="1" stop-color="#2a4da8"/></linearGradient></defs>
+<rect width="800" height="300" fill="url(#mBg)"/>
+<g stroke="#e8b64c" stroke-width="1" opacity=".14"><path d="M0 60h800M0 120h800M0 180h800M0 240h800M100 0v300M200 0v300M300 0v300M400 0v300M500 0v300M600 0v300M700 0v300"/></g>
+<path d="M30 42C160 60 280 110 388 196" stroke="url(#mAhu)" stroke-width="26" fill="none" stroke-linecap="round"/>
+<path d="M770 50C640 66 520 112 412 196" stroke="#1f9aa0" stroke-width="26" fill="none" stroke-linecap="round"/>
+<path d="M400 200 400 292" stroke="#2a4da8" stroke-width="36" fill="none" stroke-linecap="round"/>
+<path d="M60 52C170 68 270 112 360 186M740 60C630 74 530 116 440 186" stroke="#bfe3ff" stroke-width="2" fill="none" opacity=".4" stroke-dasharray="10 12"/>
+<path d="M330 190c0-42 30-70 70-70s70 28 70 70-30 62-70 62-70-20-70-62z" fill="#8a6b3f"/>
+<path d="M348 176h104v26H348z" fill="#e9cf9a"/><g fill="#d9ba7e"><rect x="352" y="168" width="9" height="8"/><rect x="368" y="168" width="9" height="8"/><rect x="384" y="168" width="9" height="8"/><rect x="400" y="168" width="9" height="8"/><rect x="416" y="168" width="9" height="8"/><rect x="432" y="168" width="9" height="8"/></g>
+<path d="M390 176v-12a10 10 0 0 1 20 0v12z" fill="#6b4e26"/>
+<ellipse cx="400" cy="188" rx="98" ry="76" fill="none" stroke="#f2c14e" stroke-width="2" stroke-dasharray="9 8" opacity=".85"/>
+<text x="96" y="34" font-size="16" font-weight="700" fill="#dbe9ff" font-family="'Noto Sans Devanagari','Mangal',sans-serif">आहु नदी</text>
+<text x="628" y="36" font-size="16" font-weight="700" fill="#d8f4f2" font-family="'Noto Sans Devanagari','Mangal',sans-serif">कालीसिंध नदी</text>
+<text x="400" y="286" text-anchor="middle" font-size="15" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">संगम : सामेल</text>
+<g transform="translate(96,222)"><path d="M0 26C-4 8 6-6 18-8c10-2 16 4 14 14-2 8-10 10-14 18-3 6-12 6-18 2z" fill="#9a7b4f"/><path d="M44 30c-2-14 6-24 16-26 8-2 14 4 12 12-2 7-8 8-12 15-3 5-12 5-16-1z" fill="#b08d52"/><text x="26" y="56" text-anchor="middle" font-size="13" font-weight="600" fill="#e8cf9a" font-family="'Noto Sans Devanagari','Mangal',sans-serif">पाषाण उपकरण</text></g>
+<g transform="translate(716,232)"><circle r="34" fill="none" stroke="#e8b64c" stroke-width="2"/><circle r="26" fill="none" stroke="#e8b64c" stroke-width="1" opacity=".5"/><text y="-40" text-anchor="middle" font-size="12" fill="#f2c14e" font-family="Georgia,serif">N</text></g>
+<text x="400" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">विंध्याचल चट्टान · बिना नींव</text>
+</svg>
+<span class="fl" style="left:86.5%;top:66%;width:6.5%;animation:sway 6s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 60 60"><path d="M30 4 36 30 30 56 24 30Z" fill="#f2c14e"/><path d="M4 30 30 24 56 30 30 36Z" fill="#b0762a"/><circle cx="30" cy="30" r="4" fill="#fff6d0"/></svg></span>
+<span class="fl" style="left:41%;top:6%;width:18%;animation:glowP 3.6s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 150 40"><rect x="2" y="2" width="146" height="36" rx="18" fill="rgba(232,182,76,.16)" stroke="#f2c14e" stroke-width="1.6"/><text x="75" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">क्षेत्रफल : 23 हेक्टेयर</text></svg></span>
+<span class="fl" style="left:6%;top:70%;width:4%;animation:floatY 9s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#e8b64c"><use href="#i-paisley"/></svg></span>
+</figure>
+
+<ul class="points">
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-paisley"/></svg><div class="bi"><p class="hi"><strong>पर्वतमाला संबंधी विशेष तथ्य:</strong> ध्यान रखें कि यह दुर्ग अरावली पर्वतमाला पर नहीं बना है, बल्कि विंध्याचल पर्वतमाला की विशाल चट्टान पर अवस्थित [स्थित] है।</p><p class="en"><strong>Important mountain fact:</strong> Note that this fort is not located on the Aravalli range, rather it stands on a rock of the Vindhyachal mountain range.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-paisley"/></svg><div class="bi"><p class="hi"><strong>बिना नींव वाला इकलौता किला:</strong> समूचे राजस्थान का यह एकमात्र ऐसा दुर्ग है, जो जमीन खोदकर बनाई गई किसी भी नींव [बुनियाद] के बिना सीधी कठोर चट्टान पर खड़ा है।</p><p class="en"><strong>Only fort without a foundation:</strong> It is the sole fort in Rajasthan standing directly on solid hard rock without any dug foundation.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-paisley"/></svg><div class="bi"><p class="hi"><strong>औदक दुर्ग / जल दुर्ग ('सामेल' संगम):</strong> यह प्रसिद्ध जल दुर्ग [चारों तरफ जल से घिरा किला] आहु और कालीसिंध नदियों के मिलन स्थान पर निर्मित है; इस संगम को स्थानीय भाषा में 'सामेल' कहा जाता है।</p><p class="en"><strong>Audak / Water Fort ('Saamel' Confluence):</strong> This water fort is built at the confluence of the Ahu and Kali Sindh rivers, locally called 'Saamel'.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-paisley"/></svg><div class="bi"><p class="hi"><strong>निर्माण व खींची वंश की स्थापना:</strong> 11वीं सदी में डोड परमारों (बीजलदेव) द्वारा इस किले का निर्माण करवाया गया था; आगे चलकर खींची राजवंश के संस्थापक देवनसिंह खींची उर्फ धारू ने बीजलदेव से इसे छीन लिया और इसका नाम 'गागरोन' रखा।</p><p class="en"><strong>Construction &amp; Khichi naming:</strong> Built in the 11th century by Dod Parmars (Bijaldev); later, Devansingh Khichi alias Dharu (founder of the Khichi dynasty) seized it from Bijaldev and named it 'Gagron'.</p></div></li>
+<li class="box corr"><svg class="mk" aria-hidden="true"><use href="#i-stamp"/></svg><span class="box-tag">ऐतिहासिक तथ्य सुधार</span><div class="bi"><p class="hi"><strong>ऐतिहासिक काल सुधार:</strong> अधिकांश प्रामाणिक इतिहास व यूनेस्को/पर्यटन स्रोतों में डोड परमार राजा बीजलदेव द्वारा दुर्ग का निर्माण मुख्यतः 12वीं सदी (लगभग 7वीं–12वीं सदी के क्रम में) माना जाता है।</p><p class="en"><strong>Historical Period Correction:</strong> Most standard historical and tourism records date Dod Parmar king Bijaldev's construction primarily to the 12th century.</p></div><span class="corr-foot">किताबों में गलती / ऐतिहासिक तथ्यों के आधार पर सुधारा गया — छात्र भी अवश्य जांच लें।<br>Correction based on historical facts due to book variation — students should also verify.</span></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-paisley"/></svg><div class="bi"><p class="hi"><strong>उपनाम व 'गर्गराटपुर' का कारण:</strong> इतिहास में इसे गर्गराटपुर, डोडगढ़ और धूलरगढ़ उपनामों से पुकारा गया है; चूँकि यह स्थान भगवान श्रीकृष्ण के पुरोहित [कुलगुरु] गर्गाचारी की साधना स्थली थी, इसलिए उनके नाम से इसे 'गर्गराटपुर' कहा जाता है।</p><p class="en"><strong>Surnames &amp; Gargaratpur origin:</strong> Known as Gargaratpur, Dodgarh, and Dhulargarh; it is called 'Gargaratpur' after Gargacharya, Lord Krishna's priest, who practiced meditation here.</p></div></li>
+<li class="box corr"><svg class="mk" aria-hidden="true"><use href="#i-stamp"/></svg><span class="box-tag">शुद्ध वर्तनी सुधार</span><div class="bi"><p class="hi"><strong>शुद्ध वर्तनी सुधार:</strong> पुस्तकों में कहीं-कहीं मुद्रण त्रुटिवश 'गर्गाचारी' छपा मिलता है, जबकि श्रीकृष्ण के कुलगुरु का शुद्ध ऐतिहासिक नाम 'ऋषि गर्गाचार्य' है।</p><p class="en"><strong>Spelling Correction:</strong> Some books misprint 'Gargachari', whereas the correct historical name of Lord Krishna's priest is 'Rishi Gargacharya'.</p></div><span class="corr-foot">किताबों में गलती / वर्तनी तथ्यों के आधार पर सुधारा गया — छात्र भी अवश्य जांच लें।<br>Spelling error in books corrected on factual basis — students should also verify.</span></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-paisley"/></svg><div class="bi"><p class="hi"><strong>दुर्ग का कुल क्षेत्रफल:</strong> 'यूनेस्को नामांकन डोजियर फॉर हिल फोर्ट्स ऑफ राजस्थान' [Unesco Nomination dossier for hill forts of Rajasthan] के स्रोत के अनुसार इस किले का कुल क्षेत्रफल 23 हेक्टेयर है।</p><p class="en"><strong>Total area:</strong> According to the UNESCO Nomination Dossier for Hill Forts of Rajasthan, the total area of this fort is 23 hectares.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-paisley"/></svg><div class="bi"><p class="hi"><strong>पाषाणकालीन प्रसिद्धि:</strong> प्रागैतिहासिक काल से जुड़े पाषाणकालीन [पत्थर युग के] उपकरणों व औजारों की प्राप्ति के लिए भी गागरोन दुर्ग विख्यात है।</p><p class="en"><strong>Stone Age fame:</strong> Gagron Fort is also renowned for Stone Age tools and implements found here.</p></div></li>
+<li class="box trick"><svg class="mk" aria-hidden="true"><use href="#i-sparkle"/></svg><span class="box-tag">स्मरण ट्रिक (Memory Trick)</span><p class="rhyme">"आ-का सामेला और गर्ग-डोड की धूल में बीजल-धारू"</p><p class="hi">→ <strong>आ</strong>हु + <strong>का</strong>लीसिंध = <strong>सामेल</strong>; उपनाम = <strong>गर्ग</strong>राटपुर, <strong>डोड</strong>गढ़, <strong>धूल</strong>रगढ़; निर्माण = <strong>बीजल</strong>देव, नामकरण = <strong>धारू</strong> (देवनसिंह)।</p><p class="en"><strong>Trick:</strong> "Aa-Ka Saamela" = Ahu + Kali Sindh confluence ('Saamel'); Surnames = Gargaratpur, Dodgarh, Dhulargarh; Built by Bijaldev, Named by Dharu.</p></li>
+<li class="box extra"><svg class="mk" aria-hidden="true"><use href="#i-star"/></svg><span class="box-tag">अतिरिक्त परीक्षा ज्ञान (Extra Knowledge)</span><div class="bi"><p class="hi">गागरोन दुर्ग के आस-पास के जंगल प्रसिद्ध <strong>'गागरोनी तोते' (हीरामन तोता)</strong> के लिए भी जाने जाते थे, जो बिल्कुल मनुष्यों की तरह स्पष्ट आवाज में बोलने में माहिर था।</p><p class="en">The forests around Gagron Fort were also famed for the 'Gagroni Parrot' (Hiraman parrot), known for speaking clearly like humans.</p></div></li>
+</ul>
+</section>
+
+<div class="divider" aria-hidden="true"><svg><use href="#i-paisley"/></svg><svg><use href="#i-diamond"/></svg><svg style="transform:scaleX(-1)"><use href="#i-paisley"/></svg></div>
+
+<!-- ═══ अनुभाग 2 ═══ -->
+<section class="sec" id="sec2">
+<div class="sec-head"><span class="sec-num">2</span><h2>दुर्ग के प्रमुख द्वार, स्मारक, दरगाह व युद्ध यंत्र<span class="sec-en">2. Major Gates, Monuments, Dargah &amp; War Machines</span></h2><svg class="sec-ico" aria-hidden="true"><use href="#i-gate"/></svg><i class="sweep"></i></div>
+
+<figure class="scene" role="img" aria-label="सूरजपोल, गणेशपोल, भैरवपोल द्वार तथा मीठेशाह दरगाह व टकसाल">
+<svg class="base" viewBox="0 0 800 300">
+<rect width="800" height="300" fill="url(#mBg)"/>
+<rect y="238" width="800" height="62" fill="#2a1f3e"/><path d="M0 238h800" stroke="#e8b64c" stroke-width="2" opacity=".6"/>
+<g fill="#e9cf9a"><rect x="30" y="120" width="180" height="120"/><rect x="250" y="120" width="180" height="120"/><rect x="470" y="120" width="180" height="120"/></g>
+<g fill="#d9ba7e"><rect x="36" y="106" width="16" height="14"/><rect x="66" y="106" width="16" height="14"/><rect x="96" y="106" width="16" height="14"/><rect x="126" y="106" width="16" height="14"/><rect x="156" y="106" width="16" height="14"/><rect x="186" y="106" width="16" height="14"/><rect x="256" y="106" width="16" height="14"/><rect x="286" y="106" width="16" height="14"/><rect x="316" y="106" width="16" height="14"/><rect x="346" y="106" width="16" height="14"/><rect x="376" y="106" width="16" height="14"/><rect x="406" y="106" width="16" height="14"/><rect x="476" y="106" width="16" height="14"/><rect x="506" y="106" width="16" height="14"/><rect x="536" y="106" width="16" height="14"/><rect x="566" y="106" width="16" height="14"/><rect x="596" y="106" width="16" height="14"/><rect x="626" y="106" width="16" height="14"/></g>
+<path d="M78 240v-72c0-26 19-42 42-42s42 16 42 42v72z" fill="#3a2c14"/><path d="M84 240v-70c0-22 16-36 36-36s36 14 36 36v70z" fill="#1c2652"/>
+<path d="M298 240v-72c0-26 19-42 42-42s42 16 42 42v72z" fill="#3a2c14"/><path d="M304 240v-70c0-22 16-36 36-36s36 14 36 36v70z" fill="#1c2652"/>
+<path d="M518 240v-72c0-26 19-42 42-42s42 16 42 42v72z" fill="#3a2c14"/><path d="M524 240v-70c0-22 16-36 36-36s36 14 36 36v70z" fill="#1c2652"/>
+<path d="M78 172q42-30 84 0M298 172q42-30 84 0M518 172q42-30 84 0" stroke="#e8b64c" stroke-width="2.4" fill="none"/>
+<circle cx="120" cy="90" r="12" fill="#f2c14e"/><g stroke="#f2c14e" stroke-width="2"><path d="M120 70v-8M120 118v-8M100 90h-8M148 90h-8M106 76l-6-6M140 104l-6-6M134 76l6-6M100 110l6-6"/></g>
+<path d="M340 96c-6-4-9-9-9-14 3.4 0 6.6 1.4 9 3.8 2.4-2.4 5.6-3.8 9-3.8 0 5-3 10-9 14z" fill="#f2c14e"/><path d="M330 98h20" stroke="#f2c14e" stroke-width="2"/>
+<path d="M560 96v-20m-9 7v-11m18 11v-11M551 72c0 6 4 10 9 10s9-4 9-10" stroke="#f2c14e" stroke-width="2.6" fill="none"/>
+<text x="120" y="268" text-anchor="middle" font-size="16" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">सूरजपोल</text>
+<text x="340" y="268" text-anchor="middle" font-size="16" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">गणेशपोल</text>
+<text x="560" y="268" text-anchor="middle" font-size="16" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">भैरवपोल</text>
+<g transform="translate(724,150)"><rect x="-42" y="46" width="84" height="44" fill="#e9cf9a"/><path d="M-34 46a34 34 0 0 1 68 0z" fill="#f4e6c2"/><path d="M8 4a10 10 0 1 1-8-14 12 12 0 1 0 8 14z" fill="#f2c14e"/><text y="112" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">मीठेशाह दरगाह</text></g>
+<g transform="translate(716,44)"><circle r="11" fill="#f2c14e" stroke="#8a6a1c" stroke-width="1.6"/><circle cx="20" cy="6" r="11" fill="#e8b64c" stroke="#8a6a1c" stroke-width="1.6"/><circle cx="8" cy="18" r="11" fill="#d9a441" stroke="#8a6a1c" stroke-width="1.6"/><text x="10" y="46" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e8cf9a" font-family="'Noto Sans Devanagari','Mangal',sans-serif">टकसाल</text></g>
+</svg>
+<span class="fl" style="left:41.2%;top:47%;width:3.4%;transform-origin:50% 0;animation:sway 2.8s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 24 30"><path d="M12 0v4" stroke="#e8b64c" stroke-width="2"/><path d="M12 4c4 0 7 3 7 7v6l2 3H3l2-3v-6c0-4 3-7 7-7z" fill="#f2c14e"/><circle cx="12" cy="24" r="2.4" fill="#b0762a"/></svg></span>
+<span class="fl" style="left:86.6%;top:41%;width:5%;animation:glowP 3.2s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="rgba(242,193,78,.28)"/></svg></span>
+<span class="fl" style="left:12.2%;top:20%;width:5.6%;animation:spinRev 24s linear infinite" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#ffe9ad"><use href="#i-chakra"/></svg></span>
+</figure>
+
+<figure class="scene" role="img" aria-label="ढेंकुली, अर्रादा, मगरबी व मंजनीक — दुर्ग रक्षा के युद्ध यंत्र">
+<svg class="base" viewBox="0 0 800 260">
+<rect width="800" height="260" fill="url(#mBg)"/>
+<rect y="212" width="800" height="48" fill="#2a1f3e"/><path d="M0 212h800" stroke="#e8b64c" stroke-width="2" opacity=".6"/>
+<g transform="translate(180,212)"><path d="M-56 0 0-92 56 0" fill="none" stroke="#b08d52" stroke-width="9" stroke-linecap="round"/><path d="M-40 0h80" stroke="#8a6b3f" stroke-width="8"/><rect x="-14" y="-104" width="28" height="16" rx="4" fill="#8a6b3f"/></g>
+<g transform="translate(470,212) scale(.72)"><path d="M-56 0 0-92 56 0" fill="none" stroke="#9a7b4f" stroke-width="9" stroke-linecap="round"/><path d="M-40 0h80" stroke="#7a5f36" stroke-width="8"/><path d="M0-92 44-128" stroke="#b08d52" stroke-width="8" stroke-linecap="round"/><circle cx="48" cy="-132" r="10" fill="#5d4526"/></g>
+<g transform="translate(600,212)"><path d="M-20 0h40l-6-26h-28z" fill="#8a6b3f"/><path d="M0-30c-6-8-4-16 2-22 5 6 8 12 4 20 4-2 6-6 6-10 5 8 2 18-12 24-8-4-10-12 0-22z" fill="#f59e0b"/><path d="M0-34c-2-4-1-8 1-11 2 3 3 6 1 11z" fill="#ffd97a"/></g>
+<g fill="#e9cf9a"><rect x="680" y="120" width="100" height="92"/></g><g fill="#d9ba7e"><rect x="684" y="108" width="14" height="12"/><rect x="708" y="108" width="14" height="12"/><rect x="732" y="108" width="14" height="12"/><rect x="756" y="108" width="14" height="12"/></g><path d="M710 212v-40a14 14 0 0 1 28 0v40z" fill="#3a2c14"/>
+<text x="180" y="242" text-anchor="middle" font-size="15" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">ढेंकुली · मंजनीक</text>
+<text x="470" y="242" text-anchor="middle" font-size="15" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">अर्रादा (पत्थर फेंकने वाला)</text>
+<text x="612" y="242" text-anchor="middle" font-size="15" font-weight="700" fill="#ffd9a0" font-family="'Noto Sans Devanagari','Mangal',sans-serif">मगरबी (ज्वलनशील)</text>
+<text x="730" y="96" text-anchor="middle" font-size="12.5" fill="#e8cf9a" font-family="'Noto Sans Devanagari','Mangal',sans-serif">शत्रु प्राचीर</text>
+</svg>
+<span class="fl" style="left:14.2%;top:26%;width:16%;transform-origin:50% 88%;animation:armSwing 3.4s ease-in-out infinite" aria-hidden="true"><svg viewBox="0 0 130 110"><path d="M65 96 22 22" stroke="#e9cf9a" stroke-width="8" stroke-linecap="round"/><path d="M14 14c8-6 18-6 24 2l-8 12c-8 2-14-4-16-14z" fill="#b0762a"/><circle cx="24" cy="18" r="7" fill="#5d4526"/><circle cx="65" cy="96" r="7" fill="#8a6a1c"/></svg></span>
+<span class="fl" style="left:20%;top:30%;width:2.4%;animation:stoneFly 3.4s ease-in infinite" aria-hidden="true"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="#9a7b4f"/><path d="M5 8q5-4 10 0" stroke="#5d4526" stroke-width="1.6" fill="none"/></svg></span>
+<span class="fl" style="left:73%;top:56%;width:4%;animation:flick 1.3s ease-in-out infinite alternate;transform-origin:50% 90%" aria-hidden="true"><svg viewBox="0 0 30 40"><path d="M15 2c7 9 10 15 10 21a10 10 0 0 1-20 0c0-6 3-12 10-21z" fill="#f59e0b"/><path d="M15 14c3.4 4.4 5 7.6 5 10.4a5 5 0 0 1-10 0c0-2.8 1.6-6 5-10.4z" fill="#ffd97a"/></svg></span>
+</figure>
+
+<ul class="points">
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-diamond"/></svg><div class="bi"><p class="hi"><strong>विशाल 'जालिम कोट' एवं मुख्य प्रवेश द्वार:</strong> किले में प्रवेश करने हेतु सूरजपोल, गणेशपोल व भैरवपोल नामक दरवाजे बने हैं, तथा कोटा के सेनापति झाला जालिमसिंह द्वारा निर्मित विशाल परकोटा [बाहरी सुरक्षा दीवार] 'जालिम कोट' कहलाता है।</p><p class="en"><strong>'Zalim Kot' &amp; Main Gates:</strong> Entry gates named Surajpol, Ganeshpol, and Bhairavpol exist here, while the huge outer rampart built by Kota commander Jhala Zalimsingh is called 'Zalim Kot'.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-diamond"/></svg><div class="bi"><p class="hi"><strong>मीठेशाह की ऐतिहासिक दरगाह:</strong> खींची शासक जैत्रसिंह के समय जब अलाउद्दीन खिलजी ने यहाँ असफल [नाकाम] आक्रमण किया था, तब खुरासन के प्रसिद्ध सूफी संत हम्मीदुदीन चिश्ती (मीठेशाह) यहाँ आए थे; यहीं पर उनका देहांत हुआ और उनकी मजार पर औरंगजेब द्वारा बनवाई गई ऐतिहासिक दरगाह यहाँ स्थित है।</p><p class="en"><strong>Dargah of Meethe Shah:</strong> During Khichi king Jaitrasingh's rule when Alauddin made an unsuccessful attack, renowned Sufi saint Hamiduddin Chishti (Meethe Shah) of Khorasan arrived; he died here, and Aurangzeb built a historic dargah over his tomb.</p></div></li>
+<li class="box corr"><svg class="mk" aria-hidden="true"><use href="#i-stamp"/></svg><span class="box-tag">शुद्ध वर्तनी सुधार</span><div class="bi"><p class="hi"><strong>शुद्ध वर्तनी सुधार:</strong> कई पुस्तकों में 'हम्मीदुदीन' छपा है, जबकि इन सूफी संत का शुद्ध व प्रामाणिक नाम 'ख्वाजा हमीदुद्दीन चिश्ती' (मीठेशाह) है।</p><p class="en"><strong>Spelling Correction:</strong> Many books print 'Hammidudin', whereas the accurate name of this Sufi saint is 'Khwaja Hamiduddin Chishti' (Meethe Shah).</p></div><span class="corr-foot">किताबों में गलती / वर्तनी तथ्यों के आधार पर सुधारा गया — छात्र भी अवश्य जांच लें।<br>Book typo corrected on factual basis — students should also verify.</span></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-diamond"/></svg><div class="bi"><p class="hi"><strong>औरंगजेब निर्मित बुलंद दरवाजा एवं टकसाल:</strong> इसी किले में स्थित प्रसिद्ध 'बुलंद दरवाजा' मुगल शासक औरंगजेब ने बनवाया था, और इस दुर्ग में कोटा राज्य की टकसाल [सिक्के ढालने का कारखाना] भी संचालित होती थी।</p><p class="en"><strong>Buland Darwaza &amp; Mint:</strong> The Buland Darwaza inside this fort was built by Aurangzeb, and the coin mint of the Kota state also operated inside the fort.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-diamond"/></svg><div class="bi"><p class="hi"><strong>धार्मिक व बलिदान स्थल (मधुसूदन मंदिर व जौहर कुंड):</strong> दुर्ग परिसर में भगवान श्रीकृष्ण को समर्पित 'मधुसूदन मंदिर' बना हुआ है तथा वीरांगनाओं के त्याग की स्मृति में यहाँ 'जौहर कुंड' भी बना है।</p><p class="en"><strong>Sacred &amp; Sacrifice Sites:</strong> Inside the fort are built the Madhusudan Temple and a historic Jauhar Kund.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-diamond"/></svg><div class="bi"><p class="hi"><strong>शत्रु-दमन के विशेष युद्ध यंत्र (ढेंकुली व अर्रादा):</strong> किले की रक्षा के लिए यहाँ 'ढेंकुली' यंत्र लगा है जिससे शत्रुओं पर पत्थरों की वर्षा की जाती थी, और इसके साथ ही ज्वलनशील [आग बरसाने वाले] पदार्थ फेंकने वाला 'अर्रादा' नामक यंत्र भी यहाँ मौजूद है।</p><p class="en"><strong>War Machines (Dhenkuli &amp; Arrada):</strong> The fort houses 'Dhenkuli', a machine for showering stones on enemies, along with 'Arrada', a catapult for throwing burning/flammable materials.</p></div></li>
+<li class="box corr"><svg class="mk" aria-hidden="true"><use href="#i-stamp"/></svg><span class="box-tag">ऐतिहासिक तथ्य सुधार (अत्यंत महत्वपूर्ण)</span><div class="bi"><p class="hi"><strong>ऐतिहासिक तथ्य सुधार (अत्यंत महत्वपूर्ण):</strong> अमीर खुसरो कृत <strong>'तारीखे अलाई'</strong> एवं राजस्थान के प्रामाणिक दुर्ग इतिहास के अनुसार <strong>'अर्रादा' वास्तव में पत्थरों की वर्षा करने (पत्थर फेंकने) वाला यंत्र</strong> था, जबकि <strong>ज्वलनशील पदार्थ/आग फेंकने वाला यंत्र 'मगरबी'</strong> कहलाता था। (किले के भीतर से रक्षक 'ढेंकुली' व 'मंजनीक' से पत्थर बरसाते थे।)</p><p class="en"><strong>Major Historical Correction:</strong> According to Amir Khusrau's 'Tarikh-i-Alai' and standard fort history, 'Arrada' was actually a stone-hurling catapult, while the machine throwing flammable/burning materials was called 'Maghribi'.</p></div><span class="corr-foot">किताबों में गलती / ऐतिहासिक तथ्यों के आधार पर सुधारा गया — छात्र भी अवश्य जांच लें।<br>Book factual confusion corrected via historical sources — students should also verify.</span></li>
+<li class="box trick"><svg class="mk" aria-hidden="true"><use href="#i-sparkle"/></svg><span class="box-tag">स्मरण ट्रिक (Memory Trick)</span><p class="rhyme">"सूरज-गणेश-भैरव बुलंद टकसाल में मधुसूदन को मीठा चढ़ाते हैं, ढेंकुली-अर्रादा जालिम को भगाते हैं"</p><p class="hi">→ तीनों द्वार, बुलंद दरवाजा, टकसाल, मधुसूदन मंदिर, मीठेशाह दरगाह, दोनों युद्ध यंत्र व जालिम कोट एक ही लाइन में याद!</p><p class="en"><strong>Trick:</strong> One easy rhyme connects all 3 gates, Buland Darwaza, Mint, Madhusudan Temple, Meethe Shah Dargah, both siege engines, and Zalim Kot.</p></li>
+<li class="box extra"><svg class="mk" aria-hidden="true"><use href="#i-star"/></svg><span class="box-tag">अतिरिक्त परीक्षा ज्ञान (Extra Knowledge)</span><div class="bi"><p class="hi">गागरोन दुर्ग चारों ओर से तीन विशाल परकोटों से घिरा हुआ है, और मीठेशाह की दरगाह पर प्रतिवर्ष मुहर्रम माह में हिंदू-मुस्लिम सद्भाव का प्रसिद्ध उर्स मेला लगता है।</p><p class="en">Gagron Fort is protected by three concentric ramparts, and an annual Urs fair promoting communal harmony is held at Meethe Shah's Dargah during Muharram.</p></div></li>
+</ul>
+</section>
+</section>
+
+<!-- ═════════ विशेष अध्ययन आमंत्रण पृष्ठ ═════════ -->
+<section class="sheet promo" id="promo">
+<svg class="corner tl" aria-hidden="true"><use href="#i-corner"/></svg><svg class="corner tr" aria-hidden="true"><use href="#i-corner"/></svg><svg class="corner bl" aria-hidden="true"><use href="#i-corner"/></svg><svg class="corner br" aria-hidden="true"><use href="#i-corner"/></svg>
+<h2 class="serif">✨ विशेष अध्ययन आमंत्रण पृष्ठ — Osho Series ✨</h2>
+<p style="margin-top:4px"><a href="http://www.youtube.com/@Reading_with__Abhishek" target="_blank" rel="noopener" style="font-weight:800">Reading with Abhishek</a></p>
+
+<figure class="scene" role="img" aria-label="मंडल के भीतर प्ले बटन — घंटियों व दीपकों सहित आमंत्रण चित्र" style="max-width:640px;margin-inline:auto">
+<svg class="base" viewBox="0 0 700 300">
+<rect width="700" height="300" fill="url(#mBg)"/>
+<g stroke="#e8b64c" fill="none" opacity=".5"><path d="M0 18Q35 34 70 18T140 18T210 18T280 18T350 18T420 18T490 18T560 18T630 18T700 18" stroke-width="2"/></g>
+<g fill="#178a63"><path d="M35 22c-4 8-2 14 3 18 5-4 7-10 3-18z"/><path d="M175 22c-4 8-2 14 3 18 5-4 7-10 3-18z"/><path d="M315 22c-4 8-2 14 3 18 5-4 7-10 3-18z"/><path d="M455 22c-4 8-2 14 3 18 5-4 7-10 3-18z"/><path d="M595 22c-4 8-2 14 3 18 5-4 7-10 3-18z"/></g>
+<circle cx="350" cy="164" r="86" fill="rgba(232,182,76,.10)"/>
+<circle cx="350" cy="164" r="72" fill="none" stroke="#e8b64c" stroke-width="2.4"/>
+<g fill="#f2c14e"><path d="M350 96c3 8 3 14 0 20-3-6-3-12 0-20z"/><path d="M350 232c3-8 3-14 0-20-3 6-3 12 0 20z"/><path d="M282 164c8-3 14-3 20 0-6 3-12 3-20 0z"/><path d="M418 164c-8-3-14-3-20 0 6 3 12 3 20 0z"/></g>
+<circle cx="350" cy="164" r="52" fill="linear-gradient(#f2c14e,#e8930c)"/><circle cx="350" cy="164" r="52" fill="#e8930c"/><circle cx="350" cy="164" r="52" fill="url(#hSun)" opacity=".55"/>
+<path d="M336 138v52l44-26z" fill="#fff8e6"/>
+<g transform="translate(120,150)"><path d="M0-34v14" stroke="#e8b64c" stroke-width="3"/><path d="M0-20c14 0 24 10 24 24v18l7 10h-62l7-10V4c0-14 10-24 24-24z" fill="#f2c14e"/><circle cy="38" r="7" fill="#b0762a"/></g>
+<g transform="translate(580,150)"><path d="M0-34v14" stroke="#e8b64c" stroke-width="3"/><path d="M0-20c14 0 24 10 24 24v18l7 10h-62l7-10V4c0-14 10-24 24-24z" fill="#f2c14e"/><circle cy="38" r="7" fill="#b0762a"/></g>
+<g fill="#b0762a"><path d="M180 262h44c-2 10-11 15-22 15s-20-5-22-15z"/><path d="M480 262h44c-2 10-11 15-22 15s-20-5-22-15z"/></g>
+</svg>
+<span class="fl" style="left:37.4%;top:16%;width:25.2%;animation:spin 40s linear infinite" aria-hidden="true"><svg viewBox="0 0 180 180"><circle cx="90" cy="90" r="84" fill="none" stroke="#f2c14e" stroke-width="2" stroke-dasharray="5 9" opacity=".85"/></svg></span>
+<span class="fl" style="left:14.4%;top:36%;width:7.4%;transform-origin:50% 0;animation:sway 2.6s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 60 90"><path d="M30 0v10" stroke="#ffe9ad" stroke-width="3"/><path d="M30 10c13 0 22 9 22 22v16l6 9H2l6-9V32c0-13 9-22 22-22z" fill="#ffe9ad"/><circle cx="30" cy="64" r="6" fill="#e8930c"/></svg></span>
+<span class="fl" style="left:78.6%;top:36%;width:7.4%;transform-origin:50% 0;animation:sway 2.6s 1.1s ease-in-out infinite alternate-reverse" aria-hidden="true"><svg viewBox="0 0 60 90"><path d="M30 0v10" stroke="#ffe9ad" stroke-width="3"/><path d="M30 10c13 0 22 9 22 22v16l6 9H2l6-9V32c0-13 9-22 22-22z" fill="#ffe9ad"/><circle cx="30" cy="64" r="6" fill="#e8930c"/></svg></span>
+<span class="fl" style="left:27%;top:22%;width:3.4%;animation:twinkle 2.6s ease-in-out infinite" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#ffe9ad"><use href="#i-sparkle"/></svg></span>
+<span class="fl" style="left:69%;top:64%;width:3%;animation:twinkle 3.2s .9s ease-in-out infinite" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#ffe9ad"><use href="#i-sparkle"/></svg></span>
+<span class="fl" style="left:27.4%;top:78%;width:3.4%;animation:flick 1.5s ease-in-out infinite alternate;transform-origin:50% 90%" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M13 2c4 5.4 6 9 6 12.4A6 6 0 0 1 13 26a6 6 0 0 1-6-6.6C7 11 9 7.4 13 2z" fill="#ffd97a"/></svg></span>
+<span class="fl" style="left:70%;top:78%;width:3.4%;animation:flick 1.7s .6s ease-in-out infinite alternate;transform-origin:50% 90%" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M13 2c4 5.4 6 9 6 12.4A6 6 0 0 1 13 26a6 6 0 0 1-6-6.6C7 11 9 7.4 13 2z" fill="#ffd97a"/></svg></span>
+</figure>
+
+<p class="lead">चैनल को सब्सक्राइब करें और विषय को और भी ज्यादा गहराई से पढ़ें</p>
+<p class="lead-en">Subscribe to the Reading with Abhishek YouTube channel and study every topic in even greater depth!</p>
+<p class="mantra">✨ पढ़ाई का नया अंदाज़ — रटने वालों से नहीं, समझने वालों से पढ़ाई होती है। ✨<br>यहाँ हर विषय मिलेगा — गहराई से, आसानी से!</p>
+<p class="mantra-en">A new style of learning — true education happens through understanding, not rote memorization. Here every subject is taught deeply and easily! 🔔</p>
+<div><a class="sub-btn" href="http://www.youtube.com/@Reading_with__Abhishek" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-bell"/></svg>🔔 SUBSCRIBE NOW 🔔</a></div>
+<p class="daily">⚡ हर दिन नया वीडियो — मिस मत कीजिए! ⚡</p>
+<div class="pchips"><span class="pchip">📖 गहराई से पढ़ाई</span><span class="pchip">🎯 Exam Focused</span><span class="pchip">💡 आसान भाषा</span></div>
+<div class="tipbox"><div class="bi"><p class="hi">🔍 <strong>पढ़ने का विशेष निर्देश:</strong> मोबाइल या लैपटॉप पर सर्वोत्तम व स्पष्ट पठन के लिए कृपया पेज को ज़ूम इन (Zoom In) करके पढ़ें ताकि हर अक्षर और चित्र बिल्कुल साफ दिखाई दे।</p><p class="en"><strong>Reading Tip:</strong> For the best and clearest reading experience on mobile or laptop, please Zoom In on the page.</p></div></div>
+<a class="backup" href="https://youtube.com/@reading_with__abhishek__2.0" target="_blank" rel="noopener">बैकअप चैनल (Backup Channel) — हमारे दूसरे बैकअप चैनल (Reading with Abhishek 2.0) को भी सब्सक्राइब करें ➔<span class="en">Click here to subscribe to our second Backup YouTube Channel as well!</span></a>
+<div class="social">
+<a class="soc" href="https://www.instagram.com/reading__with__abhishek" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-camera"/></svg>Instagram चैनल से जुड़ें</a>
+<a class="soc" href="https://whatsapp.com/channel/0029Vaxf8513AzNR2Ct7gx2G" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-phone"/></svg>WhatsApp चैनल ज्वाइन करें</a>
+<a class="soc" href="https://t.me/ReadingWithAbhishek912" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-plane"/></svg>Telegram (आधिकारिक चैनल)</a>
+<a class="soc" href="https://github.com/ReadingwithAbhishek" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-branch"/></svg>GitHub पेज देखें</a>
+</div>
+<div class="warnbox"><div class="bi"><p class="hi">⚠️ <strong>सुरक्षा चेतावनी:</strong> सुरक्षा के लिए केवल हमारे आधिकारिक Telegram चैनल से डाउनलोड किए गए HTML का ही उपयोग करें; किसी अन्य स्रोत या व्यक्ति से प्राप्त HTML को न खोलें, उसमें वायरस या फ़ोन हैक होने का ख़तरा हो सकता है।</p><p class="en"><strong>Security Warning:</strong> For your safety, only use HTML files downloaded from our official Telegram channel; do not open HTML files received from any other source or person, as there may be a risk of virus or phone hacking.</p></div></div>
+</section>
+
+<!-- ═════════════════ पृष्ठ 422 ═════════════════ -->
+<section class="sheet" id="sheet422">
+<svg class="corner tl" aria-hidden="true"><use href="#i-corner"/></svg><svg class="corner tr" aria-hidden="true"><use href="#i-corner"/></svg><svg class="corner bl" aria-hidden="true"><use href="#i-corner"/></svg><svg class="corner br" aria-hidden="true"><use href="#i-corner"/></svg>
+
+<div class="ch-band">
+<span class="ch-medal">2</span>
+<div class="ch-titles">
+<h2>अध्याय 2 : गागरोन दुर्ग — संत परंपरा, दो साके, शासक व अमर साहित्य</h2>
+<p class="en">Chapter 2: Gagron Fort — Saint Legacy, Two Sakas, Rulers &amp; Immortal Literature</p>
+</div>
+<span class="page-stamp"><svg aria-hidden="true"><use href="#i-stamp"/></svg>पृष्ठ संख्या : 422</span>
+</div>
+
+<!-- अध्याय-2 मंगल पट्टिका : चार विषय-पदक -->
+<figure class="scene" role="img" aria-label="संत परंपरा, साके, शासक व साहित्य — चार विषय पदक">
+<svg class="base" viewBox="0 0 900 240">
+<rect width="900" height="240" fill="url(#mBg)"/>
+<path d="M0 200h900" stroke="#e8b64c" stroke-width="1.6" opacity=".5"/>
+<g stroke="#e8b64c" stroke-width="1.4" opacity=".35" fill="none"><path d="M118 120h132M348 120h132M578 120h132"/></g>
+<g transform="translate(70,120)"><circle r="52" fill="rgba(232,182,76,.12)" stroke="#e8b64c" stroke-width="2.4"/><path d="M-26 26 -10-24 8 6 18-12 30 26Z" fill="#9a7b4f"/><path d="M-30 26h64" stroke="#e8b64c" stroke-width="2"/><text y="76" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">गीध कराई</text></g>
+<g transform="translate(300,120)"><circle r="52" fill="rgba(232,182,76,.12)" stroke="#e8b64c" stroke-width="2.4"/><path d="M-22 8a22 22 0 0 1 44 0z" fill="#f4e6c2"/><rect x="-26" y="8" width="52" height="6" fill="#d9b97e"/><path d="M-20 14v20M-7 14v20M7 14v20M20 14v20" stroke="#e9cf9a" stroke-width="4"/><rect x="-28" y="34" width="56" height="5" fill="#d9b97e"/><circle cy="-18" r="3.4" fill="#f2c14e"/><text y="76" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">संत छतरियाँ</text></g>
+<g transform="translate(530,120)"><circle r="52" fill="rgba(232,182,76,.12)" stroke="#e8b64c" stroke-width="2.4"/><path d="M-20-24 20 24M20-24-20 24" stroke="#e9cf9a" stroke-width="5" stroke-linecap="round"/><path d="M-26-14l8-8M26-14l-8-8" stroke="#f2c14e" stroke-width="4"/><path d="M0-6c10 4 16 10 16 20-10-2-16-8-16-20-0 12-6 18-16 20 0-10 6-16 16-20z" fill="#f59e0b" opacity=".9"/><text y="76" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">दो साके</text></g>
+<g transform="translate(760,120)"><circle r="52" fill="rgba(232,182,76,.12)" stroke="#e8b64c" stroke-width="2.4"/><path d="M0-16c-8-6-18-8-28-8v42c10 0 20 2 28 8 8-6 18-8 28-8v-42c-10 0-20 2-28 8z" fill="#f4e6c2"/><path d="M0-14v40" stroke="#b0762a" stroke-width="2"/><path d="M-20-12h14M-20-4h14M-20 4h14M6-12h14M6-4h14M6 4h14" stroke="#b0762a" stroke-width="1.6"/><text y="76" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">अमर साहित्य</text></g>
+</svg>
+<span class="fl" style="left:2.6%;top:14%;width:10%;animation:fly 30s linear infinite" aria-hidden="true"><svg viewBox="0 0 100 30"><path d="M30 16q8-10 16 0 8-10 16 0" stroke="#ffe9ad" stroke-width="2.4" fill="none"/></svg></span>
+<span class="fl" style="left:31.8%;top:22%;width:3%;animation:flick 1.6s ease-in-out infinite alternate;transform-origin:50% 90%" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M13 2c4 5.4 6 9 6 12.4A6 6 0 0 1 13 26a6 6 0 0 1-6-6.6C7 11 9 7.4 13 2z" fill="#ffd97a"/></svg></span>
+<span class="fl" style="left:53.5%;top:26%;width:10%;animation:glint 3.8s ease-in-out infinite" aria-hidden="true"><svg viewBox="0 0 90 90"><rect x="38" y="0" width="12" height="90" fill="rgba(255,248,230,.7)" transform="rotate(45 45 45)"/></svg></span>
+<span class="fl" style="left:86.4%;top:24%;width:4%;transform-origin:50% 90%;animation:sway 3.2s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#ffe9ad"><use href="#i-quill"/></svg></span>
+<span class="fl" style="left:16%;top:8%;width:2.6%;transform-origin:left center;animation:wave 2.4s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 30 20"><path d="M0 2h27l-7 6 7 6H0z" fill="#f59e0b"/></svg></span>
+<span class="fl" style="left:72%;top:8%;width:2.6%;transform-origin:left center;animation:wave 2.8s .7s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 30 20"><path d="M0 2h27l-7 6 7 6H0z" fill="#f2c14e"/></svg></span>
+</figure>
+
+<!-- ═══ अनुभाग 3 ═══ -->
+<section class="sec" id="sec3">
+<div class="sec-head"><span class="sec-num">3</span><h2>गीध कराई एवं संत 'पीपाराव' की भक्ति परंपरा<span class="sec-en">3. Geedh Karai Cliff &amp; Devotional Legacy of Saint Piparao</span></h2><svg class="sec-ico" aria-hidden="true"><use href="#i-lotus"/></svg><i class="sweep"></i></div>
+
+<figure class="scene" role="img" aria-label="गीध कराई चट्टान, नदी किनारे संत पीपा व रामानंद की छतरियाँ, एकतारा व दीप">
+<svg class="base" viewBox="0 0 800 300">
+<rect width="800" height="300" fill="url(#mBg)"/>
+<circle cx="672" cy="66" r="26" fill="#f6c453" opacity=".9"/><circle cx="672" cy="66" r="40" fill="url(#hSun)"/>
+<rect y="234" width="800" height="66" fill="url(#hWM)"/>
+<g stroke="#cfe6ff" stroke-width="1.8" fill="none" opacity=".35" stroke-dasharray="10 12"><path d="M40 252q40 8 90 0t90 0M420 268q40 8 90 0t90 0M240 284q45 8 100 0t100 0"/></g>
+<path d="M40 234 60 90 130 70 190 96 210 234Z" fill="#5d4526"/><path d="M60 90 130 70 190 96 168 110 90 112Z" fill="#8a6b3f"/><path d="M76 150h110M70 190h124" stroke="#3e2e16" stroke-width="2" opacity=".5"/>
+<text x="126" y="60" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">गीध कराई</text>
+<g transform="translate(430,168)"><path d="M-34 12a34 34 0 0 1 68 0z" fill="#f4e6c2"/><circle cy="-26" r="4" fill="#f2c14e"/><rect x="-40" y="12" width="80" height="7" fill="#d9b97e"/><path d="M-30 19v42M-10 19v42M10 19v42M30 19v42" stroke="#e9cf9a" stroke-width="5"/><rect x="-44" y="61" width="88" height="8" fill="#d9b97e"/><text y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">संत पीपा छतरी</text></g>
+<g transform="translate(600,168)"><path d="M-34 12a34 34 0 0 1 68 0z" fill="#f4e6c2"/><circle cy="-26" r="4" fill="#f2c14e"/><rect x="-40" y="12" width="80" height="7" fill="#d9b97e"/><path d="M-30 19v42M-10 19v42M10 19v42M30 19v42" stroke="#e9cf9a" stroke-width="5"/><rect x="-44" y="61" width="88" height="8" fill="#d9b97e"/><text y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">स्वामी रामानंद छतरी</text></g>
+<g transform="translate(292,196)"><circle cy="26" r="17" fill="#b0762a"/><path d="M0 10V-56" stroke="#8a6b3f" stroke-width="5"/><path d="M3-52 3 12" stroke="#ffe9ad" stroke-width="1.6"/><circle cy="-58" r="5" fill="#8a6b3f"/><text y="66" text-anchor="middle" font-size="12.5" fill="#e8cf9a" font-family="'Noto Sans Devanagari','Mangal',sans-serif">एकतारा</text></g>
+<g fill="#b0762a"><path d="M356 244h34c-1.6 8-8.6 12-17 12s-15.4-4-17-12z"/><path d="M676 244h34c-1.6 8-8.6 12-17 12s-15.4-4-17-12z"/></g>
+</svg>
+<span class="fl" style="left:4%;top:10%;width:11%;animation:fly 34s linear infinite" aria-hidden="true"><svg viewBox="0 0 100 40"><path d="M20 22q10-14 22-2 12-12 22 2-10-4-22 6-12-10-22-6z" fill="#1c2450"/></svg></span>
+<span class="fl" style="left:45.2%;top:72%;width:3%;animation:flick 1.5s ease-in-out infinite alternate;transform-origin:50% 90%" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M13 2c4 5.4 6 9 6 12.4A6 6 0 0 1 13 26a6 6 0 0 1-6-6.6C7 11 9 7.4 13 2z" fill="#ffd97a"/></svg></span>
+<span class="fl" style="left:85.2%;top:72%;width:3%;animation:flick 1.7s .5s ease-in-out infinite alternate;transform-origin:50% 90%" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M13 2c4 5.4 6 9 6 12.4A6 6 0 0 1 13 26a6 6 0 0 1-6-6.6C7 11 9 7.4 13 2z" fill="#ffd97a"/></svg></span>
+<span class="fl" style="left:37%;top:44%;width:3%;animation:rise 4s ease-out infinite" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l10-2v11" stroke="#ffe9ad" stroke-width="2" fill="none"/><circle cx="6.6" cy="18" r="3" fill="#ffe9ad"/><circle cx="16.6" cy="14" r="3" fill="#ffe9ad"/></svg></span>
+<span class="fl" style="left:40%;top:50%;width:2.4%;animation:rise 4.6s 1.6s ease-out infinite" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l10-2v11" stroke="#f2c14e" stroke-width="2" fill="none"/><circle cx="6.6" cy="18" r="3" fill="#f2c14e"/><circle cx="16.6" cy="14" r="3" fill="#f2c14e"/></svg></span>
+</figure>
+
+<ul class="points">
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-lotus"/></svg><div class="bi"><p class="hi"><strong>मृत्युदंड का सर्वोच्च स्थल 'गीध कराई':</strong> इस दुर्ग का सबसे ऊँचा पहाड़ी भाग 'गीध कराई' के नाम से जाना जाता है, जहाँ से मृत्युदंड [प्राणदंड / मौत की सजा] प्राप्त व्यक्तियों को नीचे फेंक दिया जाता था।</p><p class="en"><strong>'Geedh Karai' Execution Cliff:</strong> The highest ridge of the fort is called 'Geedh Karai', from where individuals sentenced to death were thrown down.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-lotus"/></svg><div class="bi"><p class="hi"><strong>पीपाराव (राजा प्रतापसिंह से संत पीपा):</strong> जैत्रसिंह के तीन पीढ़ी बाद गागरोन के खींची शासक प्रतापसिंह का जन्म इसी किले में हुआ था; वे दिल्ली के सुल्तान फिरोजशाह तुगलक के समकालीन [एक ही समय के] थे और उन्होंने राजसी जीवन त्यागकर भक्ति मार्ग अपनाया।</p><p class="en"><strong>Piparao (Pratapsingh to Saint Pipa):</strong> Born in this fort three generations after Jaitrasingh, Khichi ruler Pratapsingh was a contemporary of Firoz Shah Tughlaq and adopted the path of devotion.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-lotus"/></svg><div class="bi"><p class="hi"><strong>संत पीपा व गुरु रामानंद की छतरियाँ:</strong> दुर्ग के पास बहती हुई नदी के किनारे ही संत पीपा की छतरी [स्मारक छतरी] बनी है, और ठीक इसी स्थल पर स्वामी रामानंद की छतरी भी निर्मित है।</p><p class="en"><strong>Chhatris of Saint Pipa &amp; Ramanand:</strong> By the river bank near the fort stands Saint Pipa's chhatri, and Ramanand's chhatri is also constructed right here.</p></div></li>
+<li class="box extra"><svg class="mk" aria-hidden="true"><use href="#i-star"/></svg><span class="box-tag">अतिरिक्त परीक्षा ज्ञान (Extra Knowledge)</span><div class="bi"><p class="hi">संत पीपाजी (प्रतापसिंह) राजस्थान में निर्गुण भक्ति धारा के अग्रदूत और दर्जी समाज के आराध्य माने जाते हैं; यहाँ चैत्र पूर्णिमा को बड़ा धार्मिक मेला आयोजित होता है।</p><p class="en">Saint Pipa is regarded as a pioneer of Nirguna Bhakti in Rajasthan and the patron saint of the tailor community; a major fair occurs here on Chaitra Purnima.</p></div></li>
+</ul>
+</section>
+
+<div class="divider" aria-hidden="true"><svg><use href="#i-sword"/></svg><svg><use href="#i-shield"/></svg><svg style="transform:scaleX(-1)"><use href="#i-sword"/></svg></div>
+
+<!-- ═══ अनुभाग 4 ═══ -->
+<section class="sec" id="sec4">
+<div class="sec-head"><span class="sec-num">4</span><h2>गागरोन दुर्ग के दो गौरवशाली साके (1423 ई. व 1444 ई.)<span class="sec-en">4. The Two Historic Sakas of Gagron Fort (1423 CE &amp; 1444 CE)</span></h2><svg class="sec-ico" aria-hidden="true"><use href="#i-shield"/></svg><i class="sweep"></i></div>
+
+<figure class="scene" role="img" aria-label="केसरिया व जौहर — 1423 और 1444 के दो साके, जौहर कुंड की सम्मानपूर्ण स्वर्ण ज्योति">
+<svg class="base" viewBox="0 0 800 300">
+<rect width="800" height="300" fill="url(#mBg)"/>
+<g transform="translate(160,140)"><path d="M0-64 52-44v56c0 34-22 56-52 70-30-14-52-36-52-70v-56z" fill="rgba(232,182,76,.14)" stroke="#e8b64c" stroke-width="2.6"/><path d="M-26-26 26 26M26-26-26 26" stroke="#e9cf9a" stroke-width="5" stroke-linecap="round"/><text y="6" text-anchor="middle" font-size="26" font-weight="800" fill="#ffe9ad" font-family="Georgia,serif" dy="46">1423</text><text y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#ffd9a0" font-family="'Noto Sans Devanagari','Mangal',sans-serif">अचलदास × होशंगशाह</text></g>
+<g transform="translate(640,140)"><path d="M0-64 52-44v56c0 34-22 56-52 70-30-14-52-36-52-70v-56z" fill="rgba(232,182,76,.14)" stroke="#e8b64c" stroke-width="2.6"/><path d="M-26-26 26 26M26-26-26 26" stroke="#e9cf9a" stroke-width="5" stroke-linecap="round"/><text y="6" text-anchor="middle" font-size="26" font-weight="800" fill="#ffe9ad" font-family="Georgia,serif" dy="46">1444</text><text y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#ffd9a0" font-family="'Noto Sans Devanagari','Mangal',sans-serif">पाल्हणसी × महमूद खिलजी</text></g>
+<g transform="translate(400,190)"><path d="M-56 40h112l-12-16h-88z" fill="#8a6b3f"/><path d="M-40 24h80l-9-13h-62z" fill="#a9895a"/><path d="M-26 11h52l-7-10h-38z" fill="#c9a869"/><text y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">जौहर कुंड</text></g>
+<g transform="translate(400,64)"><path d="M-30 8C-30-14-16-28 0-28S30-14 30 8c-9-6-19-9-30-9s-21 3-30 9z" fill="#f59e0b"/><path d="M-34 14c11-7 22-10 34-10s23 3 34 10l-4 8c-9-5-19-8-30-8s-21 3-30 8z" fill="#e8930c"/><text y="46" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffd9a0" font-family="'Noto Sans Devanagari','Mangal',sans-serif">केसरिया</text></g>
+<path d="M64 236V70M736 236V70" stroke="#8a6a1c" stroke-width="4"/>
+<text x="400" y="292" text-anchor="middle" font-size="13.5" font-weight="700" fill="#e8cf9a" font-family="'Noto Sans Devanagari','Mangal',sans-serif">1444 के बाद नाम : मुस्तफाबाद</text>
+</svg>
+<span class="fl" style="left:45.6%;top:44%;width:9%;animation:flick 1.4s ease-in-out infinite alternate;transform-origin:50% 92%" aria-hidden="true"><svg viewBox="0 0 70 90"><path d="M35 4c14 18 21 30 21 42a21 21 0 0 1-42 0c0-12 7-24 21-42z" fill="#f59e0b"/><path d="M35 28c7 9 10.6 15.4 10.6 21.4A10.6 10.6 0 0 1 35 60a10.6 10.6 0 0 1-10.6-10.6c0-6 3.6-12.4 10.6-21.4z" fill="#ffd97a"/></svg></span>
+<span class="fl" style="left:6.8%;top:23%;width:5%;transform-origin:left center;animation:wave 2.5s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 40 26"><path d="M0 2h37l-10 8 10 8H0z" fill="#f59e0b"/></svg></span>
+<span class="fl" style="left:91%;top:23%;width:5%;transform-origin:left center;animation:wave 2.9s .6s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 40 26"><path d="M0 2h37l-10 8 10 8H0z" fill="#f2c14e"/></svg></span>
+<span class="fl" style="left:14%;top:30%;width:12%;animation:glint 4.2s ease-in-out infinite" aria-hidden="true"><svg viewBox="0 0 90 90"><rect x="38" y="0" width="12" height="90" fill="rgba(255,248,230,.65)" transform="rotate(45 45 45)"/></svg></span>
+<span class="fl" style="left:47%;top:52%;width:1.8%;animation:emberRise 3s ease-out infinite" aria-hidden="true"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="4" fill="#ffd97a"/></svg></span>
+<span class="fl" style="left:52%;top:56%;width:1.5%;animation:emberRise 3.6s 1.2s ease-out infinite" aria-hidden="true"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="4" fill="#f59e0b"/></svg></span>
+</figure>
+
+<div class="intro bi">
+<p class="hi">राजपूत वीरों द्वारा केसरिया तथा वीरांगनाओं द्वारा जौहर किए जाने की इस पावन परंपरा के अंतर्गत गागरोन में कुल दो साके संपन्न हुए हैं:</p>
+<p class="en">Two historic Sakas (combined sacrifice of Kesariya by warriors and Jauhar by queens) took place at Gagron Fort:</p>
+</div>
+
+<ul class="points">
+<li class="saka">
+<div class="saka-head"><span class="year">1423</span><h3 class="serif">❖ प्रथम साका — वर्ष 1423 ई. (First Saka — 1423 CE)</h3></div>
+<ul class="points">
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-sword"/></svg><div class="bi"><p class="hi"><strong>साहित्यिक साक्ष्य:</strong> इस प्रथम साके का सजीव वर्णन चारण कवि शिवदास गाडण ने अपनी डिंगल भाषा की रचना 'अचलदास खींची री वचनिका' [वीरगाथा काव्य] में किया है।</p><p class="en"><strong>Literary source:</strong> This Saka was vividly described by Shivdas Gadan in his Dingal-language work 'Achaldas Khichi Ri Vachanika'.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-sword"/></svg><div class="bi"><p class="hi"><strong>युद्ध के प्रमुख नायक:</strong> यह भीषण संग्राम मांडू के सुल्तान होशंगशाह और गागरोन के शासक अचलदास खींची (जो महाराणा मोकल के दामाद थे) के बीच हुआ था।</p><p class="en"><strong>Key combatants:</strong> This fierce battle was fought between Mandu Sultan Hoshang Shah and Gagron ruler Achaldas Khichi (son-in-law of Maharana Mokal).</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-sword"/></svg><div class="bi"><p class="hi"><strong>जौहर एवं वंश की सुरक्षा:</strong> अचलदास की रानी लाला/लीला मेवाड़ी (राणा कुम्भा की बहन) के नेतृत्व में जौहर हुआ; वहीं अचलदास ने अपने राजवंश की रक्षा हेतु अपने बड़े पुत्र पाल्हणसी को दुर्ग से बाहर भेज दिया था।</p><p class="en"><strong>Jauhar &amp; lineage protection:</strong> Queen Lala/Leela Mewari (Kumbha's sister) led the Jauhar; to safeguard his lineage, Achaldas sent his eldest son Palhansi outside.</p></div></li>
+</ul>
+</li>
+<li class="saka">
+<div class="saka-head"><span class="year">1444</span><h3 class="serif">❖ द्वितीय साका — वर्ष 1444 ई. (Second Saka — 1444 CE)</h3></div>
+<ul class="points">
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-shield"/></svg><div class="bi"><p class="hi"><strong>युद्ध वर्णन का ग्रंथ:</strong> गागरोन के इस दूसरे युद्ध का विस्तृत वर्णन ऐतिहासिक ग्रंथ 'मुआसिरे महमूद शाही' में किया गया है।</p><p class="en"><strong>Chronicle record:</strong> This second battle is documented in the historical chronicle 'Maasir-i-Mahmud Shahi'.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-shield"/></svg><div class="bi"><p class="hi"><strong>आक्रमण एवं 'मुस्तफाबाद' नामकरण:</strong> इस बार आक्रमण मांडू शासक महमूद खिलजी प्रथम का था और गागरोन के शासक अचलदास के पुत्र पाल्हणसी थे; विजय के उपरांत महमूद खिलजी ने किले में एक कोट [परकोटा/गढ़] का निर्माण करवाकर इस दुर्ग का नाम 'मुस्तफाबाद' रखा।</p><p class="en"><strong>Invasion &amp; renaming:</strong> Mandu Sultan Mahmud Khilji I attacked while Achaldas's son Palhansi ruled; after victory, Khilji built a fortified enclosure and renamed the fort 'Mustafabad'.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-shield"/></svg><div class="bi"><p class="hi"><strong>सेनापति दाहिरा/धीरा की वीरगति:</strong> मेवाड़ के महाराणा कुम्भा द्वारा सहायता के लिए भेजे गए बहादुर सेनापति दाहिरा (धीरा) भी इस युद्ध में लड़ते हुए मारे गए।</p><p class="en"><strong>Martyrdom of Dahira/Dheera:</strong> Commander Dahira (Dheera), sent by Kumbha to assist Gagron, was also killed in this battle.</p></div></li>
+<li class="box corr"><svg class="mk" aria-hidden="true"><use href="#i-stamp"/></svg><span class="box-tag">नाम स्पष्टीकरण</span><div class="bi"><p class="hi"><strong>नाम स्पष्टीकरण:</strong> प्रामाणिक इतिहास ग्रंथों में महाराणा कुम्भा के इस वीर सेनापति का प्रमुख व शुद्ध प्रचलित नाम 'धीरा' (धीरजदेव) मिलता है ('दाहिरा' इसी का पाठान्तर/वर्तनी रूप है)।</p><p class="en"><strong>Name Clarification:</strong> In standard historical chronicles, the widely recognized name of Maharana Kumbha's brave commander is 'Dheera' (Dheerajdev).</p></div><span class="corr-foot">किताबों में गलती / ऐतिहासिक तथ्यों के आधार पर सुधारा गया — छात्र भी अवश्य जांच लें।<br>Variant spelling clarified on historical basis — students should also verify.</span></li>
+</ul>
+</li>
+<li class="box trick"><svg class="mk" aria-hidden="true"><use href="#i-sparkle"/></svg><span class="box-tag">स्मरण ट्रिक (Memory Trick)</span><p class="rhyme">"1423 में अचल रहा होश, 1444 में पाल महमूद मुस्तफा"</p><p class="hi">→ पहला साका (अचलदास vs होशंगशाह), दूसरा साका (पाल्हणसी vs महमूद खिलजी-I → नया नाम मुस्तफाबाद)।</p><p class="en"><strong>Trick:</strong> "1423 Achal-Hosh, 1444 Pal-Mahmud-Mustafa" memorizes both Sakas with years, rulers, invaders, and renamed fort.</p></li>
+<li class="box extra"><svg class="mk" aria-hidden="true"><use href="#i-star"/></svg><span class="box-tag">अतिरिक्त परीक्षा ज्ञान (Extra Knowledge)</span><div class="bi"><p class="hi">वर्ष 1519 ई. में हुआ प्रसिद्ध 'गागरोन का युद्ध' भी इसी किले से जुड़ा है, जिसमें मेवाड़ के महाराणा सांगा ने मालवा के महमूद खिलजी द्वितीय को हराकर बंदी बना लिया था।</p><p class="en">The famous Battle of Gagron (1519 CE) also occurred here, where Maharana Sanga defeated and captured Sultan Mahmud Khilji II of Malwa.</p></div></li>
+</ul>
+</section>
+
+<div class="divider" aria-hidden="true"><svg><use href="#i-crown"/></svg><svg><use href="#i-diamond"/></svg><svg><use href="#i-crown"/></svg></div>
+
+<!-- ═══ अनुभाग 5 ═══ -->
+<section class="sec" id="sec5">
+<div class="sec-head"><span class="sec-num">5</span><h2>शासकों का अधिकार एवं विश्व धरोहर सम्मान<span class="sec-en">5. Ruler Transitions &amp; World Heritage Recognition</span></h2><svg class="sec-ico" aria-hidden="true"><use href="#i-crown"/></svg><i class="sweep"></i></div>
+
+<figure class="scene" role="img" aria-label="शासकों की शृंखला, UNESCO लॉरेल तथा 5 रुपये का स्मारक डाक टिकट">
+<svg class="base" viewBox="0 0 800 300">
+<rect width="800" height="300" fill="url(#mBg)"/>
+<path d="M40 120H560" stroke="#e8b64c" stroke-width="2.4"/>
+<g font-family="'Noto Sans Devanagari','Mangal',sans-serif" font-size="12.5" font-weight="700" fill="#ffe9ad" text-anchor="middle">
+<g transform="translate(70,120)"><circle r="17" fill="#f2c14e" stroke="#8a6a1c" stroke-width="2"/><path d="M-8 2a8 8 0 0 1 16 0z" fill="#8a5a1c"/><text y="44">होशंगशाह</text></g>
+<g transform="translate(170,120)"><circle r="17" fill="#f2c14e" stroke="#8a6a1c" stroke-width="2"/><path d="M-8 2a8 8 0 0 1 16 0z" fill="#8a5a1c"/><text y="44">महमूद खिलजी-I</text></g>
+<g transform="translate(270,120)"><circle r="17" fill="#f2c14e" stroke="#8a6a1c" stroke-width="2"/><path d="M-9 4-7-6-3-1 0-8 3-1 7-6 9 4z" fill="#8a5a1c"/><text y="44">बहादुरशाह</text></g>
+<g transform="translate(370,120)"><circle r="17" fill="#f2c14e" stroke="#8a6a1c" stroke-width="2"/><path d="M-9 4-7-6-3-1 0-8 3-1 7-6 9 4z" fill="#8a5a1c"/><text y="44">अकबर → पृथ्वीराज</text><text y="62" font-size="11" fill="#e8cf9a">(बीकानेर)</text></g>
+<g transform="translate(470,120)"><circle r="17" fill="#f2c14e" stroke="#8a6a1c" stroke-width="2"/><path d="M-9 4-7-6-3-1 0-8 3-1 7-6 9 4z" fill="#8a5a1c"/><text y="44">जहाँगीर → रतन हाड़ा</text><text y="62" font-size="11" fill="#e8cf9a">(बूँदी)</text></g>
+<g transform="translate(560,120)"><circle r="17" fill="#f2c14e" stroke="#8a6a1c" stroke-width="2"/><path d="M-9 4-7-6-3-1 0-8 3-1 7-6 9 4z" fill="#8a5a1c"/><text y="44">शाहजहाँ → माधोसिंह</text><text y="62" font-size="11" fill="#e8cf9a">(कोटा · 1631)</text></g>
+</g>
+<g transform="translate(150,236)"><circle r="42" fill="rgba(232,182,76,.12)" stroke="#e8b64c" stroke-width="2"/><g stroke="#f2c14e" stroke-width="2.4" fill="none"><path d="M-26 22c-12-10-14-30-4-42M26 22c12-10 14-30 4-42"/></g><g fill="#f2c14e"><path d="M-30 12c-6-2-8-8-6-13 5 1 8 6 6 13zM-33-2c-5-3-6-9-3-13 4 2 6 8 3 13zM30 12c6-2 8-8 6-13-5 1-8 6-6 13zM33-2c5-3 6-9 3-13-4 2-6 8-3 13z"/></g><path d="m0-18 5 11 12 1-9 8 3 12-11-7-11 7 3-12-9-8 12-1z" fill="#ffe9ad"/><text y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#ffe9ad">UNESCO · 21 जून 2013</text></g>
+<g transform="translate(640,210) rotate(-4)"><rect x="-64" y="-52" width="128" height="104" fill="#f6ecd9" stroke="#b0762a" stroke-width="3" stroke-dasharray="6 4"/><rect x="-52" y="-40" width="104" height="62" fill="#1c2652"/><path d="M-40 22v-24h20v-8h8v8h24v-8h8v8h20v24z" fill="#e9cf9a"/><path d="M-6-2v-10a6 6 0 0 1 12 0v10z" fill="#3a2c14"/><path d="M-40 22h80" stroke="#2a4da8" stroke-width="5"/><text x="0" y="40" text-anchor="middle" font-size="15" font-weight="800" fill="#7a5310" font-family="Georgia,serif">₹5 · 2018</text></g>
+<text x="640" y="290" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e8cf9a" font-family="'Noto Sans Devanagari','Mangal',sans-serif">स्मारक डाक टिकट</text>
+</svg>
+<span class="fl" style="left:15.6%;top:63%;width:4%;animation:twinkle 2.8s ease-in-out infinite" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#fff6d0"><use href="#i-star"/></svg></span>
+<span class="fl" style="left:76%;top:56%;width:16%;transform-origin:50% 50%;animation:sway 5s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 130 106"><rect x="1" y="1" width="128" height="104" fill="none" stroke="rgba(255,233,173,.6)" stroke-width="2" stroke-dasharray="6 4"/></svg></span>
+<span class="fl" style="left:88%;top:14%;width:3%;animation:twinkle 3.4s .8s ease-in-out infinite" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#ffe9ad"><use href="#i-sparkle"/></svg></span>
+<span class="fl" style="left:5%;top:16%;width:3%;animation:glowP 3s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#f2c14e"><use href="#i-sparkle"/></svg></span>
+</figure>
+
+<ul class="points">
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-crown"/></svg><div class="bi"><p class="hi"><strong>विश्व धरोहर व 5 रुपये का डाक टिकट:</strong> 21 जून 2013 को यूनेस्को ने इस दुर्ग को 'विश्व धरोहर सूची' में शामिल किया, और वर्ष 2018 में इस ऐतिहासिक किले पर 5 रुपये का डाक टिकट [Commemorative Stamp] जारी किया गया।</p><p class="en"><strong>World Heritage &amp; Stamp:</strong> On 21 June 2013, this fort was inscribed on the UNESCO World Heritage List, and in 2018, a 5-rupee postage stamp was issued on it.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-crown"/></svg><div class="bi"><p class="hi"><strong>अन्य विजेता शासकों का नियंत्रण:</strong> विभिन्न कालखंडों में यह दुर्ग होशंगशाह, महमूद खिलजी प्रथम, बहादुरशाह तथा मुगल सम्राट अकबर के अधिकार [शासन] में रहा है।</p><p class="en"><strong>Successive control:</strong> This fort remained under the authority of Hoshang Shah, Mahmud Khilji I, Bahadur Shah, and Akbar.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-crown"/></svg><div class="bi"><p class="hi"><strong>अकबर द्वारा बीकानेर के पृथ्वीराज राठौड़ को सौंपना:</strong> बादशाह अकबर ने इस किले की जागीर बीकानेर के प्रसिद्ध राजकुमार पृथ्वीराज राठौड़ को सौंप दी थी।</p><p class="en"><strong>Granted by Akbar:</strong> Emperor Akbar entrusted this fort to Prithviraj Rathore of Bikaner.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-crown"/></svg><div class="bi"><p class="hi"><strong>जहाँगीर द्वारा बूँदी के राव रतन हाड़ा को आवंटन:</strong> मुगल सम्राट जहाँगीर के समय में यह किला बूँदी के शासक राव रतन हाड़ा को सौंपा गया था।</p><p class="en"><strong>Granted by Jahangir:</strong> During Jahangir's reign, it was given to Rao Ratan Hada of Bundi.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-crown"/></svg><div class="bi"><p class="hi"><strong>शाहजहाँ व 1631 ई. में कोटा के माधोसिंह को प्राप्ति:</strong> वर्ष 1631 में शाहजहाँ के शासनकाल में जब कोटा राज्य की स्थापना हुई, तब यह किला राव माधोसिंह को दे दिया गया।</p><p class="en"><strong>Kota State founding (1631):</strong> During Shah Jahan's reign in 1631, at the establishment of the Kota state, the fort was granted to Madho Singh.</p></div></li>
+<li class="box extra"><svg class="mk" aria-hidden="true"><use href="#i-star"/></svg><span class="box-tag">अतिरिक्त परीक्षा ज्ञान (Extra Knowledge)</span><div class="bi"><p class="hi">21 जून 2013 को राजस्थान के 6 पहाड़ी किलों को यूनेस्को में जगह मिली (ट्रिक: "चीकू गाजर आम" — चित्तौड़गढ़, कुंभलगढ़, गागरोन, जैसलमेर, रणथंभौर, आमेर); 29 दिसंबर 2018 को इन पर डाक टिकट जारी हुए।</p><p class="en">Six hill forts of Rajasthan entered UNESCO on 21 June 2013 (Trick: Chi-Ku Ga-Ja-R Aam), and commemorative stamps followed on 29 Dec 2018.</p></div></li>
+</ul>
+</section>
+
+<div class="divider" aria-hidden="true"><svg><use href="#i-book"/></svg><svg><use href="#i-quill"/></svg><svg><use href="#i-book"/></svg></div>
+
+<!-- ═══ अनुभाग 6 ═══ -->
+<section class="sec" id="sec6">
+<div class="sec-head"><span class="sec-num">6</span><h2>अमर ग्रंथ : 'वेलि क्रिसन रूकमणी री'<span class="sec-en">6. Immortal Literary Work: 'Veli Krisan Rukmani Ri'</span></h2><svg class="sec-ico" aria-hidden="true"><use href="#i-book"/></svg><i class="sweep"></i></div>
+
+<figure class="scene" role="img" aria-label="खुली पोथी, मोरपंख कलम, बाँसुरी, स्वर्ण मुद्राएँ — 5वाँ वेद, 19वाँ पुराण">
+<svg class="base" viewBox="0 0 800 300">
+<rect width="800" height="300" fill="url(#mBg)"/>
+<g transform="translate(400,160)"><path d="M-170-60C-110-78-50-78 0-58 50-78 110-78 170-60v128c-60-16-120-16-170 4-50-20-110-20-170-4z" fill="#f6ecd9"/><path d="M0-58v130" stroke="#b0762a" stroke-width="3"/><g stroke="#8a6b3f" stroke-width="2" opacity=".7"><path d="M-146-40h116M-146-20h116M-146 0h116M-146 20h116M-146 40h96"/><path d="M30-40h116M30-20h116M30 0h116M30 20h116M30 40h96"/></g><path d="M-170-60C-110-78-50-78 0-58 50-78 110-78 170-60" fill="none" stroke="#b0762a" stroke-width="3"/></g>
+<g transform="translate(120,240)"><rect x="-70" y="-8" width="140" height="14" rx="7" fill="#c9a869"/><g fill="#5d4526"><circle cx="-46" cy="-1" r="3.4"/><circle cx="-26" cy="-1" r="3.4"/><circle cx="-6" cy="-1" r="3.4"/><circle cx="14" cy="-1" r="3.4"/><circle cx="34" cy="-1" r="3.4"/><circle cx="52" cy="-1" r="4.4"/></g><text y="34" text-anchor="middle" font-size="13" font-weight="700" fill="#e8cf9a" font-family="'Noto Sans Devanagari','Mangal',sans-serif">बाँसुरी</text></g>
+<g transform="translate(210,64)"><circle r="24" fill="rgba(232,182,76,.16)" stroke="#f2c14e" stroke-width="2"/><text y="-2" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">5वाँ</text><text y="12" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">वेद</text></g>
+<g transform="translate(590,64)"><circle r="24" fill="rgba(232,182,76,.16)" stroke="#f2c14e" stroke-width="2"/><text y="-2" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">19वाँ</text><text y="12" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">पुराण</text></g>
+<g transform="translate(668,244)"><path d="M-44 10c2-12 10-20 22-22l8-14 6 4-4 12c10 2 18 8 22 16l10 2-2 8-12 0-4 12h-8l2-12h-20l-4 12h-8l3-13c-6-2-10-6-11-11z" fill="#9a7b4f"/><path d="M-14-24c4-6 10-8 16-6" stroke="#e8b64c" stroke-width="2.4" fill="none"/><text y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#e8cf9a" font-family="'Noto Sans Devanagari','Mangal',sans-serif">दस हजार घोड़ों का बल</text></g>
+<text x="400" y="288" text-anchor="middle" font-size="13" font-weight="700" fill="#ffe9ad" font-family="'Noto Sans Devanagari','Mangal',sans-serif">रचना : पृथ्वीराज राठौड़ · गागरोन दुर्ग · डिंगल भाषा</text>
+</svg>
+<span class="fl" style="left:63%;top:26%;width:7%;transform-origin:20% 90%;animation:sway 3.4s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 60 100"><path d="M30 4C48 20 52 44 40 66c-6 11-14 18-22 22l-4-6C22 74 28 64 32 52 38 34 38 18 30 4z" fill="#178a63"/><ellipse cx="35" cy="26" rx="8" ry="11" fill="#3f6fd0"/><ellipse cx="35" cy="26" rx="4.4" ry="6.4" fill="#f2c14e"/><path d="M14 88 8 98" stroke="#e8b64c" stroke-width="3"/></svg></span>
+<span class="fl" style="left:12%;top:60%;width:3%;animation:rise 4.2s ease-out infinite" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l10-2v11" stroke="#ffe9ad" stroke-width="2" fill="none"/><circle cx="6.6" cy="18" r="3" fill="#ffe9ad"/><circle cx="16.6" cy="14" r="3" fill="#ffe9ad"/></svg></span>
+<span class="fl" style="left:18%;top:64%;width:2.4%;animation:rise 4.8s 1.4s ease-out infinite" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l10-2v11" stroke="#f2c14e" stroke-width="2" fill="none"/><circle cx="6.6" cy="18" r="3" fill="#f2c14e"/><circle cx="16.6" cy="14" r="3" fill="#f2c14e"/></svg></span>
+<span class="fl" style="left:80%;top:72%;width:11%;animation:bob 2.4s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 100 60"><path d="M8 44c2-12 10-20 22-22l8-14 6 4-4 12c10 2 18 8 22 16l10 2-2 8-12 0-4 12h-8l2-12h-20l-4 12h-8l3-13c-6-2-10-6-11-11z" fill="#ffe9ad" opacity=".28"/></svg></span>
+<span class="fl" style="left:24.4%;top:14%;width:6%;animation:glowP 3.4s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 50 50"><circle cx="25" cy="25" r="23" fill="rgba(255,233,173,.22)"/></svg></span>
+<span class="fl" style="left:70.4%;top:14%;width:6%;animation:glowP 3.4s 1.2s ease-in-out infinite alternate" aria-hidden="true"><svg viewBox="0 0 50 50"><circle cx="25" cy="25" r="23" fill="rgba(255,233,173,.22)"/></svg></span>
+</figure>
+
+<ul class="points">
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-quill"/></svg><div class="bi"><p class="hi"><strong>रचनाकार एवं निर्माण स्थल:</strong> बीकानेर के राजा कल्याणमल के सुपुत्र पृथ्वीराज राठौड़ ने अपनी इस कालजयी पुस्तक की रचना गागरोन के इसी दुर्ग में रहते हुए की थी।</p><p class="en"><strong>Author &amp; birthplace of text:</strong> Prithviraj Rathore (son of Kalyanmal of Bikaner) composed this celebrated book right inside Gagron Fort.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-quill"/></svg><div class="bi"><p class="hi"><strong>रचना काल एवं 'पाँचवाँ वेद - 19वाँ पुराण' की संज्ञा:</strong> इस ग्रंथ की रचना लगभग 1577 ई. में हुई; इसकी अद्वितीय साहित्यिक गरिमा को देखकर कवि दुरसा आढ़ा ने इसे 'पाँचवाँ वेद' तथा '19वाँ पुराण' की संज्ञा [विशेष दर्जा] दी।</p><p class="en"><strong>Date &amp; high praise:</strong> Composed around 1577 CE; Dursa Adha honored this text by calling it the 'Fifth Veda' and the '19th Puran'.</p></div></li>
+<li class="pt"><svg class="mk" aria-hidden="true"><use href="#i-quill"/></svg><div class="bi"><p class="hi"><strong>कर्नल टॉड का प्रसिद्ध विचार:</strong> इस रचना को पढ़ने के बाद इतिहासकार कर्नल जेम्स टॉड ने यह कहा था कि शायद [संभवतः] महाराणा प्रताप ने अकबर की अधीनता [प्रभुत्व] स्वीकार कर ली थी।</p><p class="en"><strong>Colonel Tod's remark:</strong> After reading this work, Colonel Tod remarked that Maharana Pratap had perhaps accepted Akbar's suzerainty.</p></div></li>
+<li class="box corr"><svg class="mk" aria-hidden="true"><use href="#i-stamp"/></svg><span class="box-tag">ऐतिहासिक एवं वर्तनी सुधार (तीनों मुख्य बिंदु)</span><div class="bi"><p class="hi"><strong>ऐतिहासिक एवं वर्तनी सुधार (तीनों मुख्य बिंदु):</strong> (1) <strong>शुद्ध वर्तनी:</strong> ग्रंथ का मानक नाम <strong>'वेलि क्रिसन रुक्मणी री'</strong> है (किताबों में 'रूकमणी' टाइपिंग त्रुटि मिलती है)। (2) <strong>रचना वर्ष:</strong> प्रामाणिक साहित्यिक शोध (एल.पी. तेस्सितोरी आदि) के अनुसार इसकी रचना <strong>1580 ई. (विक्रम संवत् 1637)</strong> में हुई थी (कुछ पुस्तकों में लगभग 1577 ई. लिखा है)। (3) <strong>कर्नल टॉड का वास्तविक कथन:</strong> कर्नल जेम्स टॉड ने 'वेलि क्रिसन रुक्मणी री' की प्रशंसा में कहा था कि पृथ्वीराज राठौड़ के काव्य में <strong>"दस हजार घोड़ों का बल"</strong> है। वहीं "महाराणा प्रताप द्वारा अकबर की अधीनता" वाली बात पृथ्वीराज राठौड़ ('पीथल') व महाराणा प्रताप ('पाथल') के प्रसिद्ध पत्र-दोहों के प्रसंग से जुड़ी है, न कि श्रीकृष्ण-रुक्मणी विवाह ग्रंथ से।</p><p class="en"><strong>Historical &amp; Spelling Corrections:</strong> (1) Accurate title spelling is 'Veli Krisan Rukmani Ri'. (2) Standard literary date is 1580 CE (VS 1637) rather than 1577 CE. (3) Colonel James Tod actually praised Prithviraj Rathore's poetic work as possessing "the strength of ten thousand horses"; the Maharana Pratap submission episode relates to the famous Peethal-Pathal letters, not Krishna-Rukmini's marriage epic.</p></div><span class="corr-foot">किताबों में गलती / ऐतिहासिक तथ्यों के आधार पर सुधारा गया — छात्र भी अवश्य जांच लें।<br>Errors in books corrected using verified historical facts — students should also verify.</span></li>
+<li class="box trick"><svg class="mk" aria-hidden="true"><use href="#i-sparkle"/></svg><span class="box-tag">स्मरण ट्रिक (Memory Trick)</span><p class="rhyme">"1577/1580 में गागरोन के पृथ्वी ने दुरसा से 5 वेद-19 पुराण पाए, जिसे पढ़कर टॉड ने 10 हजार घोड़ों का बल बताया"</p><p class="hi">→ गागरोन दुर्ग, पृथ्वीराज राठौड़, दुरसा आढ़ा (5वाँ वेद, 19वाँ पुराण), कर्नल टॉड।</p><p class="en"><strong>Trick:</strong> Connects 1577/1580 CE, Gagron, Prithviraj Rathore, Dursa Adha (5th Veda, 19th Puran), and Colonel Tod effortlessly.</p></li>
+<li class="box extra"><svg class="mk" aria-hidden="true"><use href="#i-star"/></svg><span class="box-tag">अतिरिक्त परीक्षा ज्ञान (Extra Knowledge)</span><div class="bi"><p class="hi">डिंगल भाषा में रचित इस ग्रंथ में श्रीकृष्ण-रुक्मणी विवाह का वर्णन है; राजस्थानी साहित्य में पृथ्वीराज राठौड़ को <strong>'पीथल'</strong> तथा महाराणा प्रताप को <strong>'पाथल'</strong> नाम से अमर ख्याति मिली है।</p><p class="en">Written in Dingal, this epic depicts Krishna and Rukmini's wedding; in Rajasthani lore, Prithviraj Rathore and Maharana Pratap are immortalized as 'Peethal' and 'Pathal'.</p></div></li>
+</ul>
+</section>
+</section>
+</main>
+
+<!-- ═════════ फुटर ═════════ -->
+<footer class="foot">
+<div class="foot-inner">
+<div class="foot-diyas" aria-hidden="true">
+<svg viewBox="0 0 24 24"><use href="#i-diya"/></svg>
+<svg viewBox="0 0 24 24" class="flick"><use href="#i-diya"/></svg>
+<svg viewBox="0 0 24 24" style="width:38px;height:38px"><use href="#i-lotus"/></svg>
+<svg viewBox="0 0 24 24" class="flick" style="animation-delay:.6s"><use href="#i-diya"/></svg>
+<svg viewBox="0 0 24 24"><use href="#i-diya"/></svg>
+</div>
+<div class="bi">
+<p class="hi">⚠️ <strong>सुरक्षा निर्देश:</strong> सुरक्षा के लिए केवल हमारे आधिकारिक Telegram चैनल (<a href="https://t.me/ReadingWithAbhishek912" target="_blank" rel="noopener">t.me/ReadingWithAbhishek912</a>) से डाउनलोड किए गए HTML का ही उपयोग करें; किसी अन्य स्रोत या व्यक्ति से प्राप्त HTML को न खोलें, उसमें वायरस या फ़ोन हैक होने का ख़तरा हो सकता है।</p>
+<p class="en"><strong>Security Notice:</strong> For safety, only use HTML downloaded from our official Telegram channel; do not open HTML obtained from any other source or person, as it may carry risks of viruses or phone hacking.</p>
+</div>
+<div class="foot-note bi">
+<p class="hi"><strong>नोट- अस्वीकरण (Disclaimer):</strong> इस वीडियो या html में दी गई जानकारी पूरी तरह से रिसर्च पर आधारित है, फिर भी हम इसकी शत-प्रतिशत सटीकता का दावा नहीं करते। इसे देखने के बाद किए गए किसी भी कार्य या उससे होने वाली हानि के लिए यह चैनल या क्रिएटर उत्तरदायी नहीं है।</p>
+<p class="en"><strong>Note - Disclaimer:</strong> The information provided in this video or HTML is completely based on research, yet we do not claim 100% accuracy. This channel or creator is not responsible for any action taken or loss incurred after viewing it.</p>
+</div>
+</div>
+</footer>
+
+<button type="button" class="toTop" id="toTop" aria-label="ऊपर जाएँ"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+
+<script>
+(function(){
+'use strict';
+var root=document.documentElement,body=document.body;
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function read(k){try{return localStorage.getItem(k)}catch(e){return null}}
+/* थीम */
+var themeBtns=document.querySelectorAll('[data-set-theme]');
+function setTheme(t){root.setAttribute('data-theme',t);store('gagron-theme',t);
+ themeBtns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-set-theme')===t?'true':'false')});}
+themeBtns.forEach(function(b){b.addEventListener('click',function(){setTheme(b.getAttribute('data-set-theme'))})});
+var savedT=read('gagron-theme');
+if(savedT&&['darbar','pothi','emerald','night'].indexOf(savedT)>-1)setTheme(savedT);
+/* अक्षर आकार */
+var fs=parseInt(read('gagron-fs'),10);if(!(fs>=14&&fs<=22))fs=17;
+function applyFs(){root.style.setProperty('--fs',fs+'px');store('gagron-fs',String(fs))}
+applyFs();
+document.getElementById('fontMinus').addEventListener('click',function(){fs=Math.max(14,fs-1);applyFs()});
+document.getElementById('fontPlus').addEventListener('click',function(){fs=Math.min(22,fs+1);applyFs()});
+/* एनिमेशन चालू/बंद */
+var animBtn=document.getElementById('animToggle'),animTxt=animBtn.querySelector('span');
+var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var animOff=read('gagron-anim')==='off'||(read('gagron-anim')===null&&reduced);
+function applyAnim(){body.classList.toggle('no-anim',animOff);animBtn.setAttribute('aria-pressed',animOff?'true':'false');animTxt.textContent=animOff?'एनिमेशन : बंद':'एनिमेशन : चालू';}
+applyAnim();
+animBtn.addEventListener('click',function(){animOff=!animOff;store('gagron-anim',animOff?'off':'on');applyAnim()});
+/* प्रिंट */
+document.getElementById('printBtn').addEventListener('click',function(){window.print()});
+/* ऊपर-जाएँ */
+var toTop=document.getElementById('toTop'),ticking=false;
+function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(function(){toTop.classList.toggle('show',window.scrollY>700);ticking=false})}}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+/* सजावटी स्वर्ण-रेखा (कंटेंट कभी नहीं छिपता — प्रिंट-सुरक्षित) */
+if('IntersectionObserver' in window){
+ root.classList.add('js');
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('lit');io.unobserve(e.target)}})},{threshold:.2});
+ document.querySelectorAll('.sec-head').forEach(function(h){io.observe(h)});
+}
+})();
+</script>
+</body>
+</html>
